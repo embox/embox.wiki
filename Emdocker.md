@@ -16,23 +16,20 @@ Docker for Mac (Docker.app) is alternative for Docker Toolbox. Try to use Docker
 If you end up with Docker for Mac, make sure Docker Toolbox and Docker for Mac are not interfer. The simpliest way is to uninstall Docker Toolbox completely, as described in https://forums.docker.com/t/solved-how-to-cleanly-uninstall-docker-toolbox/13411
 
 After that:
+
 1. Install VirtualBox: https://www.virtualbox.org/wiki/Downloads
+
 2. Launch Docker.app.
+
 3. Unless you already have set up a default Docker machine, run:
-```
-docker-machine create --driver virtualbox default
-```
+
+         docker-machine create --driver virtualbox default
+
 4. Run
-```
-docker-machine start default
-```
+
+         docker-machine start default
 
 Complete instructions for Docker for Mac can be found [here](Emdocker-on-Mac.md).
-
-### Pull emdocker image
-```
-$ docker pull embox/emdocker
-```
 
 ## Using
 
@@ -45,23 +42,21 @@ $ docker pull embox/emdocker
         docker-machine start default
 
 * Start docker container with
-```
-$ ./scripts/docker/docker_start.sh
-```
+
+        ./scripts/docker/docker_start.sh
+
 * Source bash docker utillities
-```
-$ . ./scripts/docker/docker_rc.sh
-```
+
+        . ./scripts/docker/docker_rc.sh
+
 This mostly defines `dr` (from docker run) alias. Every command prepended with `dr` will be executed in container. Now you're ready to test you new shiny environment, like
-```
-$ dr echo I am alive!
-```
+         dr echo I am alive!
+
 * That's all! Now you can build and test embox in the contaner. Just remember to type `dr`. For example, reassembling main README:
-```
-$ dr make confload-x86/qemu
-$ dr make
-$ dr ./scripts/qemu/auto_qemu -s -S
-```
+
+         dr make confload-x86/qemu
+         dr make
+         dr ./scripts/qemu/auto_qemu -s -S
 
 ### Stop
 
@@ -87,9 +82,8 @@ To fix this, `./scripts/docker/gdbhostwrapper` introduced to passthrough singals
 #### Eclipse
 
 Eclipse already have some emdocker support. However, it requires PATH to include embox's `scripts/docker` directory. So recommended way to start Eclipse is from embox root directory like
-```
-$ PATH=$PATH:$PWD/scripts/docker/ PATH/TO/eclipse &
-```
+
+    PATH=$PATH:$PWD/scripts/docker/ PATH/TO/eclipse &
 
 Support includes:
 
