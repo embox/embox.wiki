@@ -1,24 +1,49 @@
 # Emdocker
 Build & test environment on docker. Allows to setup fully working development environment in one command.
 
-Specific instructions for Mac can be found [here](Emdocker-on-Mac.md).
-
-## Setup
-
-* Install docker.  Please refer to docker official installation instructions.
- * Linux: https://docs.docker.com/linux/step_one/
- * MacOS: https://docs.docker.com/mac/step_one/
- * Windows: https://docs.docker.com/windows/step_one/
+### Install Docker
+Please refer to Docker installation instructions:
+ * MacOS, Windows and may be Linux: https://docs.docker.com/engine/getstarted/step_one/
+ * Linux: your distribution manual
  * FreeBSD: https://wiki.freebsd.org/Docker
 
-* Pull emdocker image
+On MacOS/Windows, consider using Docker Toolbox at first.
+
+#### Docker for Mac
+
+Docker for Mac (Docker.app) is alternative for Docker Toolbox. Try to use Docker Toolbox at first.
+
+If you end up with Docker for Mac, make sure Docker Toolbox and Docker for Mac are not interfer. The simpliest way is to uninstall Docker Toolbox completely, as described in https://forums.docker.com/t/solved-how-to-cleanly-uninstall-docker-toolbox/13411
+
+After that:
+1. Install VirtualBox: https://www.virtualbox.org/wiki/Downloads
+2. Launch Docker.app.
+3. Unless you already have set up a default Docker machine, run:
+```
+docker-machine create --driver virtualbox default
+```
+4. Run
+```
+docker-machine start default
+```
+
+Complete instructions for Docker for Mac can be found [here](Emdocker-on-Mac.md).
+
+### Pull emdocker image
 ```
 $ docker pull embox/emdocker
 ```
 
 ## Using
 
+### Start
+
 * Open terminal, change directory to embox project root.
+* On MacOS, make sure that you Docker machine is up and running:
+
+        docker-machine ls
+        docker-machine start default
+
 * Start docker container with
 ```
 $ ./scripts/docker/docker_start.sh
@@ -37,12 +62,29 @@ $ dr make confload-x86/qemu
 $ dr make
 $ dr ./scripts/qemu/auto_qemu -s -S
 ```
-### gdb
+
+### Stop
+
+* Show active Docker containers:
+
+        docker ps
+
+* Kill and remove your container (will not delete the image):
+
+        docker rm -f YOUR_CONTAINER_ID
+
+* On MacOS, you could stop the Docker machine also:
+
+        docker-machine stop default
+
+### Notes on using
+
+#### gdb
 Few notes on gdb (client). Bare `dr gdb` will not work all the time, because this will handle signal wrong way, closing the container wrapper instead of signaling to gdb. Particullary, `Ctrl+C` will not interrupt application and invoke gdb REPL.
 
 To fix this, `./scripts/docker/gdbhostwrapper` introduced to passthrough singals to gdb running in container. Just use it as gdb starter script on host computer, from any environment like shell or Eclipse.
 
-### Eclipse
+#### Eclipse
 
 Eclipse already have some emdocker support. However, it requires PATH to include embox's `scripts/docker` directory. So recommended way to start Eclipse is from embox root directory like
 ```
