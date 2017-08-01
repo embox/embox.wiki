@@ -42,6 +42,7 @@ $ make # Build embox
 ...
 Build complete
 $ vagrant rsync # Sync the tree to Vagrant instance
+$ vagrant ssh # Get into vagrant machine shell
 ubuntu@ubuntu-xenial:/embox$ ./scripts/xen/run_xen # Start new xen domain and attach console
 Parsing config from /tmp/xen_embox.cfg
 ... 
