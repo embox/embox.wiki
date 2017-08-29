@@ -23,3 +23,18 @@ The board has integrated debugger that allows to program it with single USB-A-US
 
 N.B. Invoking host `gdb` should be enough for loading embox firmware but for real debuging `gdb-multiarch` (Ubuntu) or `arm-none-eabi-gdb` (Debian, Arch) are required.
 N.B. You can invoke `openocd` without `sudo` when you are in `plugdev` group.
+
+For stm32f7discovery
+
+http://www.carminenoviello.com/2015/07/13/started-stm32f746g-disco/
+
+sudo apt-get install libusb-1.0-0-dev libtool
+
+```
+git clone http://openocd.zylin.com/p/openocd.git openocd-stm32f7
+./bootstrap
+./configure --enable-stlink
+make
+```
+```cd tcl
+sudo ../src/openocd -f board/stm32f7discovery.cfg```
