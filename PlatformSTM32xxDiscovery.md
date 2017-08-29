@@ -25,7 +25,7 @@ N.B. Invoking host `gdb` should be enough for loading embox firmware but for rea
 
 N.B. You can invoke `openocd` without `sudo` when you are in `plugdev` group.
 
-For stm32f7discovery
+### For stm32f7discovery
 
 http://www.carminenoviello.com/2015/07/13/started-stm32f746g-disco/
 
