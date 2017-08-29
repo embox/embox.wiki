@@ -32,9 +32,12 @@ sudo apt-get install libusb-1.0-0-dev libtool
 
 ```
 git clone http://openocd.zylin.com/p/openocd.git openocd-stm32f7
+cd openocd-stm32f7
 ./bootstrap
 ./configure --enable-stlink
 make
 ```
-```cd tcl
-sudo ../src/openocd -f board/stm32f7discovery.cfg```
+```
+cd tcl
+sudo ../src/openocd -f board/stm32f7discovery.cfg
+```
