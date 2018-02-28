@@ -36,7 +36,7 @@ N.B. Invoking host `gdb` should be enough for loading embox firmware but for rea
 
 N.B. You can invoke `openocd` without `sudo` when you are in `plugdev` group.
 
-### Building OpenOCD from sources.
+### Building OpenOCD from sources
 
 First of all, it is required to install the following packages:
 ```
