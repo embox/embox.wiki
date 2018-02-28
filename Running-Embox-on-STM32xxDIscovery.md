@@ -1,6 +1,6 @@
 The board has integrated debugger that allows to program it with single USB-A-USB-mini-B wire. You can run and test Embox after few quite simple steps. Please, read it all before doing anything.
  * Install OpenOCD v0.6.0 or later (see [here](https://github.com/embox/embox/wiki/Running-Embox-on-STM32xxDIscovery#building-openocd-from-sources)). NOTE: STM32F7 requires OpenOCD >= 0.10.0
- * Configure and compile with *arm/stm32xx* template. Now supported:
+ * Configure and compile with *arm/stm32xx* template. Currently supported templates:
     * arm/stm32f7cube for stm32f7discovery
     * arm/stm32f4cube for stm32f4discovery
     * arm/stm32f3cube for stm32f3discovery
