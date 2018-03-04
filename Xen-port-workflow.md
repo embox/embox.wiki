@@ -54,3 +54,32 @@ ubuntu@ubuntu-xenial:/embox$ exit # or press Ctrl + D. Machine will remain runni
 
 Typing constantly `vagrant ssh`, `run_xen`, `xl destory` could be tediously, so I'd recommend open vagrant ssh session in separate terminal window and start `
 tmux` session there.
+
+### Debugging
+
+Xen domain debugging performed with `gdbsx` that will provide gdb-server (http://www-archive.xenproject.org/files/xensummit_intel09/xen-debugging.pdf)
+
+Vagrant have setup for port forwarding `1234` that should be used for gdbsx.
+
+To pause embox on startup, pass `-p` to `run_xen` (it will be bypassed to `xl create`)
+
+In whole, debugging session looks like
+```
+# 1st vagrant shell
+ubuntu@ubuntu-xenial:/embox$ ./scripts/xen/run_xen -p
+
+# 2nd vagrant shell
+ubuntu@ubuntu-xenial:/embox$ gdbsx -a <numeric-dom-id> 32 1234
+
+# host shell
+$ gdb build/base/bin/embox
+(gdb) target remote :1234
+(gdb) cont
+```
+
+Constantly restarting xen and gdbsx can be tedious. There is a convenience script `./scripts/xen/gdbsxloop` that will
+1. start `run_xen -p`
+2. start gdbsx with proper dom-id
+3. wait for exit from xen console (with `Ctrl+P`)
+4. stop the domain, kill the gdbsx
+4. go to (1.) if there is `gdbsx.lck` in current directory.
