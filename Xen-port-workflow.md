@@ -76,6 +76,7 @@ $ gdb build/base/bin/embox
 (gdb) target remote :1234
 (gdb) cont
 ```
+#### gdbsxloop (convenience debugging script)
 
 Constantly restarting xen and gdbsx can be tedious. There is a convenience script `./scripts/xen/gdbsxloop` that will
 1. start `run_xen -p`
@@ -83,3 +84,9 @@ Constantly restarting xen and gdbsx can be tedious. There is a convenience scrip
 3. wait for exit from xen console (with `Ctrl+P`)
 4. stop the domain, kill the gdbsx
 4. go to (1.) if there is `gdbsx.lck` in current directory.
+
+#### interrupting the domain
+`ctrl+c` in gdb doesn't make domain to interrupt. To get back to debugging section while domain is running, use 
+```
+# xl pause embox
+```
