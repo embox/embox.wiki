@@ -19,7 +19,7 @@ where `server` is SIP server (e.g. sip.linphone.org), `username` and `password` 
 00:00:12.911    pjsua_acc.c  ....Keep-alive timer started for acc 0, destination:91.121.209.194:5060, interval:15s
 ```
 
-5. Finally, you can make a call to Embox using a SIP phone (linphone, pjsua, or some another).
+5. Finally, you can make a call to Embox using a SIP phone (pjsua or some another).
 Insert speakers to CN10 out and speak to the MEMS microphones (Micro Left and Micro Right located beside the display).
 
 #### Record and play your voice
