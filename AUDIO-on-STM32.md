@@ -20,7 +20,7 @@ where `server` is SIP server (e.g. sip.linphone.org), `username` and `password` 
 ```
 
 5. Finally, you can make a call to Embox using a SIP phone (linphone, pjsua, or some another).
-Insert headphones to CN10 out and speak to the MEMS microphones (Micro Left and Micro Right located beside the display).
+Insert speaker to CN10 out and speak to the MEMS microphones (Micro Left and Micro Right located beside the display).
 
 #### Record and play your voice
 
