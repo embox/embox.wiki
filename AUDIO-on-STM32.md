@@ -4,11 +4,9 @@
 
 1. Configure Embox with `make confload-platform/pjsip/stm32f7cube`.
 
-2. Edit file `platform/pjsip/cmds/Mybuild` and type the following:
+2. Edit configuration file `conf/mods.config` and type the following:
 ```
-    option string sip_domain = "server"
-    option string sip_user = "username"
-    option string sip_passwd = "password"
+include platform.pjsip.cmd.simple_pjsua_imported(sip_domain="server", sip_user="username", sip_passwd="password")
 ```
 where `server` is SIP server (e.g. sip.linphone.org), `username` and `password` are your account on the specified server.
 
