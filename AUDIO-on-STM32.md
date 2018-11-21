@@ -19,8 +19,14 @@ where `server` is SIP server (e.g. sip.linphone.org), `username` and `password` 
 00:00:12.911    pjsua_acc.c  ....Keep-alive timer started for acc 0, destination:91.121.209.194:5060, interval:15s
 ```
 
-5. Finally, you can make a call to Embox using a SIP phone (pjsua or some another).
+5. Finally, you can make a call to Embox using a SIP phone (pjsua or some another, see [notes](https://github.com/embox/embox/wiki/AUDIO-on-STM32/note-linphone) if you are using linphone).
 Insert speakers to CN10 out and speak to the MEMS microphones (Micro Left and Micro Right located beside the display).
+
+##### NOTE: Linphone
+If you are using linphone, probably you will need some of the following things:
+* Set up UPD (SIP)
+* If you cannot register on a SIP server due to you are behind NAT, use `Behind NAT/ Firewall (use uPnP)`, read more [here](http://www.linphone.org/news/13/26/Linphone-UPnP.html).
+* Disable all codecs except PCMU and PCMA
 
 #### Record and play your voice
 
