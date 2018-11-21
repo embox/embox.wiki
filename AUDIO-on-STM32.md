@@ -24,7 +24,7 @@ Insert speakers to CN10 out and speak to the MEMS microphones (Micro Left and Mi
 
 ##### NOTE: Linphone
 If you are using linphone, probably you will need some of the following things:
-* Set up UPD (SIP)
+* Set up UDP (SIP)
 * If you cannot register on a SIP server due to you are behind NAT, use `Behind NAT/ Firewall (use uPnP)`, read more [here](http://www.linphone.org/news/13/26/Linphone-UPnP.html).
 * Disable all codecs except PCMU and PCMA
 
