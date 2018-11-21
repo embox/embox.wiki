@@ -12,7 +12,7 @@ where `server` is SIP server (e.g. sip.linphone.org), `username` and `password` 
 
 3. Build Embox with `make` and load into STM32F7-Discovery. You can see how to load Embox into STM32 board [here](https://github.com/embox/embox/wiki/Running-Embox-on-STM32xxDiscovery).
 
-4. In Embox type "simple_pjsua_imported". After command execution, you will something like this:
+4. In Embox type "simple_pjsua_imported". After command execution, you will see something the following:
 ```
 00:00:12.870    pjsua_acc.c  ....SIP outbound status for acc 0 is not active
 00:00:12.884    pjsua_acc.c  ....sip:alexk2222@sip.linphone.org: registration success, status=200 (Registration succes
