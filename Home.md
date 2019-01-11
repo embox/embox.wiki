@@ -6,7 +6,7 @@ Embox is a multitasking operating system and supports different priority levels,
 
 Embox provides POSIX-compatible layer, which allows to use a lot of existing Linux software. For example, Qt embedded, SSH server — Dropbear, PJSIP.
 
-Embox development process is usual and pretty common for all platforms including resources restricted platforms such as MCUs because of using standard toolset. Usually, it's only required to change the architecture dependent part in your configuration file.
+Embox development process is usual and pretty common for all platforms including resources restricted platforms such as MCUs because of using standard toolset.
 
 Embox has low resources requirements because it is designed as a modular and configurable project. During the configuration stage, one can choose which modules will be included in the final image.
 
