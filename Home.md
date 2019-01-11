@@ -4,7 +4,7 @@ Embox is a cross-platform operating system. All arch-dependent code is extracted
 
 Embox is a multitasking operating system and supports different priority levels, preemptive and cooperative multitasking, priority inheritance and different synchronization primitives. 
 
-Embox provides POSIX-compatible layer, which allows to use a lot of existing Linux software, for examples: Qt embedded, server SSH — Dropbear, PJSIP.
+Embox provides POSIX-compatible layer, which allows to use a lot of existing Linux software, for example: Qt embedded, server SSH — Dropbear, PJSIP.
 
 Embox development process is usual for all platforms including resources restricted platforms such as MCUs because using a standard toolset.
 
