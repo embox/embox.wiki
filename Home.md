@@ -1,4 +1,4 @@
-Embox is a real-time operating systems aims to embedded systems.
+Embox is a real-time operating system for embedded systems.
 
 Embox is a cross-platform operating system. All arch-dependent code is extracted into separate modules. It makes porting process to a new platform easy. Now Embox supports following architectures: SPARC, Microblaze, ARM, MIPS, PPC, x86, E2k.
 
