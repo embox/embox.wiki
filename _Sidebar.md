@@ -1,5 +1,3 @@
-## General Topics
-
 ### Overview
 * [[Quick Start]]
 
