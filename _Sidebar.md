@@ -2,7 +2,7 @@
 * [[Quick Start]]
 
 ### Development
-* [[Contributing]]
+* Contributing
     * [[Contributing: Git cheatsheet]]
     * [[Contributing: Git commit message agreements]]
     * [[Contributing: Git workflow]]
@@ -10,8 +10,9 @@
 * [[Code Style]]
 
 ### Platforms
-* [[Running Embox on QEMU emulated Raspberry Pi]]
-* [[Running Embox on STM32xxDiscovery]]
+* ARM
+    * [[Running Embox on QEMU emulated Raspberry Pi]]
+    * [[Running Embox on STM32xxDiscovery]]
 
 ### Samples
 * [[AUDIO on STM32]]
