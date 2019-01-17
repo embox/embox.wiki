@@ -14,7 +14,7 @@
     * [[Running Embox on QEMU emulated Raspberry Pi]]
     * [[Running Embox on STM32xxDiscovery]]
 
-### Samples
+### Examples
 * [[AUDIO on STM32]]
 
 ### Misc
