@@ -12,7 +12,8 @@
 ### [[Supported platforms]]
 * ARM
     * [[Running Embox on QEMU emulated Raspberry Pi]]
-    * [[Running Embox on STM32xxDiscovery]]
+    * [[Running Embox on STM32xx]]
+    * [[Platform STM32Discovery]]
 
 ### Examples
 * [[AUDIO on STM32]]
