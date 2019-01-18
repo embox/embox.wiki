@@ -14,7 +14,7 @@ supported.
 
 * This development board contains at91sam7 controller and simple peripheral. It is very cheap and easy to development start. More details [PlatformOlimexSam7 here]
 * Embox supports [Lego Mindstorms NXT](http://en.wikipedia.org/wiki/Lego_Mindstorms). More Details [PlatformLegoNxt here]  
-* This development board contains Cortex-M3 and integrated debugger. More details [PlatformStm32Discovery here]
+* This development board contains Cortex-M3 and integrated debugger. More details [[Platform Stm32Discovery]]
 
 ## x86
 
