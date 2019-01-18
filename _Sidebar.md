@@ -9,7 +9,7 @@
     * [[Contributing: PR checklist]]
 * [[Code Style]]
 
-### Platforms
+### [[Supported platforms]]
 * ARM
     * [[Running Embox on QEMU emulated Raspberry Pi]]
     * [[Running Embox on STM32xxDiscovery]]
