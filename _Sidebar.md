@@ -17,7 +17,7 @@
     * [[Platform STM32F4Discovery]]
     * [[Platform STM32Discovery]]
     * [[Running Embox on STM32xxDiscovery]]
-  * [[Platform BeagleBoard Sd]]
+  * [[Platform BeagleBoard]]
 * x86
   * [[QEMU x86 simulator]]
   * [[Bochs simulator]]
