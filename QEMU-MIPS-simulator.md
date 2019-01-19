@@ -1,0 +1,1 @@
+<img src="https://github.com/embox/embox/wiki/images/platforms/duinomite.jpg" width="320" height="240" align="right">
