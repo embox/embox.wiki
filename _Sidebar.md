@@ -14,7 +14,7 @@
   * Raspberry Pi
     * [[Running Embox on QEMU emulated Raspberry Pi]]
   * STM32xx boards
-    * [[Platform STM32F4 Discovery]
+    * [[Platform STM32F4 Discovery]]
     * [[Platform STM32Discovery]]
     * [[Running Embox on STM32xxDiscovery]]
   * [[Platform BeagleBoard Sd]]
