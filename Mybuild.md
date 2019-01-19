@@ -50,7 +50,7 @@ To summarize, the build process can be represented as follows:
 <img src="https://github.com/embox/embox/wiki/images/Mybuild/mybuild-workflow.png"/>
 
 ## What's next?
-The complete language reference for my- and config-files is available [Mybuild Language Reference].
+The complete language reference for my- and config-files is available [[Mybuild Language Reference]].
 
 To get more detailed understanding of how Mybuild actually builds the project please check [[Mybuild Build Sequence]].
 
