@@ -21,7 +21,7 @@
 * x86
   * [[QEMU x86 simulator]]
   * [[Bochs simulator]]
-  * [[Platform bifferboard]]
+  * [[Platform Bifferboard]]
   * [[Platform PC]]
 * MIPS
   * [[QEMU MIPS simulator]]
