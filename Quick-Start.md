@@ -36,6 +36,8 @@ And than you should prepend every command with `dr` to execute it inside the doc
 ```
 to configure and build default template for x86.
 
+If you have any questions, you can read more about our docker [here](https://github.com/embox/embox/wiki/Emdocker) and [Docker on Mac](https://github.com/embox/embox/wiki/Emdocker-on-Mac).
+
 After docker installation you can skip the section "Environment Settings" below and go directly to the section “Build and run on QEMU”.
 
 ## Enviroment Settings
