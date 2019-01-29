@@ -13,7 +13,7 @@
 * ARM
   * Raspberry Pi
     * [[Running Embox on QEMU emulated Raspberry Pi]]
-  * STM32xx boards
+  * STM32
     * [[Platform STM32F4Discovery]]
     * [[Platform STM32Discovery]]
     * [[Running Embox on STM32xxDiscovery]]
