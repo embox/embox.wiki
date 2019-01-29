@@ -15,8 +15,8 @@
     * [[Running Embox on QEMU emulated Raspberry Pi]]
   * STM32
     * [[STM32VLDISCOVERY]]
-    * [[STM32F3Discovery]]
-    * [[STM32F4Discovery]]
+    * [[STM32F3DISCOVERY]]
+    * [[STM32F4DISCOVERY]]
     * [[32F746GDISCOVERY]]
     * [[Platform STM32F4Discovery]]
     * [[Platform STM32Discovery]]
