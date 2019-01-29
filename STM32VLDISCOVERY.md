@@ -1,11 +1,10 @@
 
 <img src="https://github.com/embox/embox/wiki/images/platforms/stm32discovery.jpg" width="320" height="240" align="right">
 
-The board has integrated debugger that allows to program it with single USB-A-USB-mini-B wire. You can run and test Embox after few quite simple steps. Please, read it all before doing anything.
+The board has integrated debugger that allows to program it with single USB-A-USB-mini-B wire. You can run and test Embox after a few quite simple steps. Please, read it all before doing anything.
 
- * Install OpenOCD v0.6.0 or later.
  * Configure and compile with *arm/stm32_vl* template.
- * In command line run
+ * Flash and run Embox image:
  ```
  $ sudo openocd -f /usr/share/openocd/scripts/board/stm32vldiscovery.cfg
  ```
@@ -18,4 +17,4 @@ The board has integrated debugger that allows to program it with single USB-A-US
  (gdb) monitor reset
  ```
 
-For complete guide for using Embox and Eclipse please refer [PlatformStm32DiscoveryFull this link]
+You can refer our [guide](https://github.com/embox/embox/wiki/How-to-flash-and-run-STM32-boards) for more details.
