@@ -1,5 +1,11 @@
+ * Install [OpenOCD](http://openocd.org/).
+ * Connect to your board with `openocd`:
 
-Load Embox with usual gdb commands:
+ ```
+ $ sudo openocd -f /usr/share/openocd/scripts/board/stm32XXdiscovery.cfg
+ ```
+
+ * Load Embox with usual gdb commands:
 
  ```
  $ arm-none-eabi-gdb build/base/bin/embox
@@ -8,8 +14,9 @@ Load Embox with usual gdb commands:
  (gdb) load
  (gdb) monitor reset
  ```
+That's all. Now you Embox image loaded and you will be able to use it. For example, connect to serial port.
 
-* You can use minicom:
+* You can use minicom to connect to your board serial port:
 ```
 sudo minicom -D /dev/tty<XXX>
 ```
