@@ -1,7 +1,7 @@
 
 <img src="https://github.com/embox/embox/wiki/images/platforms/stm32discovery.jpg" width="320" height="240" align="right">
 
-The board has integrated debugger that allows to program it with single USB-A-USB-mini-B wire. You can run and test Embox after a few quite simple steps. Please, read it all before doing anything.
+The board has integrated debugger that allows to program it with single USB-A-USB-mini-B wire. You can run and test Embox after a few quite simple steps.
 
  * Configure and compile with *arm/stm32_vl* template.
  * Flash and run Embox image:
