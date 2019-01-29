@@ -14,6 +14,10 @@
   * Raspberry Pi
     * [[Running Embox on QEMU emulated Raspberry Pi]]
   * STM32
+    * [[STM32VLDISCOVERY]]
+    * [[STM32F3Discovery]]
+    * [[STM32F4Discovery]]
+    * [[32F746GDISCOVERY]]
     * [[Platform STM32F4Discovery]]
     * [[Platform STM32Discovery]]
     * [[Running Embox on STM32xxDiscovery]]
@@ -28,7 +32,11 @@
   * [[Platform duinomite]]
 
 ### Examples
-* [[AUDIO on STM32]]
+* Audio
+  * [[AUDIO on STM32]]
+* Graphics
+  * [[QT]]
+  * [[Nuklear]]
 
 ### Misc
 * [[Emdocker]]
