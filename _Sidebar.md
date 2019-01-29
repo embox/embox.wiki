@@ -14,6 +14,7 @@
   * Raspberry Pi
     * [[Running Embox on QEMU emulated Raspberry Pi]]
   * STM32
+    * [[How to flash and run STM32 boards]]
     * [[STM32VLDISCOVERY]]
     * [[STM32F3DISCOVERY]]
     * [[STM32F4DISCOVERY]]
