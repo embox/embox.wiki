@@ -19,3 +19,19 @@ The board has integrated debugger that allows to program it with single USB-A-US
  ```
 
 You can refer our How-to-flash [guide](https://github.com/embox/embox/wiki/How-to-flash-and-run-STM32-boards) for more details.
+
+### Extension base board: Networking, SD card, etc.
+
+<img src="https://www.terraelectronica.ru/images/icatalog/big/d/dm-stf4bb.png" width="240" align="right">
+
+We are using an extension board with this board. It will allow you to try more stuff with Embox, e.g. networking.
+
+To start using Embox, you can just plug serial cable into your STM32F4DISCOVERY board and your PC and flash Embox as described above. Now you are able to use Embox networking, e.g. `ping`, `telnetd` or `httpd`.
+
+### More examples
+
+You can refer the following templates for more examples:
+
+* `platform/pjsip/stm32f4cube` - PJSIP (Voice-Over-IP) example.
+* `platform/stm32f4_multibots/nrf24` - an example of simple robot with light and IR sensors, motors and NRF24 radio module.
+* to be continued...
