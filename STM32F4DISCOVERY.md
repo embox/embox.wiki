@@ -1,17 +1,21 @@
-<img src="https://github.com/embox/embox/wiki/images/platforms/stm32f4_discovery.jpg" width="320" height="240" align="right">
+<img src="https://www.st.com/content/ccc/fragment/product_related/rpn_information/board_photo/17/e9/78/47/7c/f4/42/e1/stm32f4_discovery.jpg/files/stm32f4_discovery.jpg/_jcr_content/translations/en.stm32f4_discovery.jpg" width="320" align="right">
 
-The board has integrated debugger that allows to program it with single USB-A-USB-mini-B wire. You can run and test Embox after few quite simple steps. Please, read it all before doing anything.
- * Install OpenOCD v0.6.0 or later.
- * Configure and compile with *arm/stm32_f4* template.
- * In command line run
-```
-    $ sudo openocd -f /usr/share/openocd/scripts/board/stm32f4discovery.cfg
-```
+[STM32F4DISCOVERY](https://www.st.com/en/evaluation-tools/stm32f4discovery.html) has STM32F407VGT6 microcontroller featuring 32-bit ARM®Cortex®-M4 with FPU core, 1-Mbyte Flash memory, 192-Kbyte RAM.
+
+The board has integrated debugger that allows to program it with single USB-A-USB-mini-B wire. You can run and test Embox after a few quite simple steps.
+
+ * Configure and compile with `arm/stm32f4cube` template.
+ * Connect with OpenOCD:
+ ```
+ $ sudo openocd -f /usr/share/openocd/scripts/board/stm32f4discovery.cfg
+ ```
  * Load Embox with usual gdb commands
-```
-    $ gdb build/base/bin/embox
-    (gdb) target extended-remote :3333
-    (gdb) monitor halt
-    (gdb) load
-    (gdb) monitor reset
-```
+ ```
+ $ arm-none-eabi-gdb build/base/bin/embox
+ (gdb) target extended-remote :3333
+ (gdb) monitor halt
+ (gdb) load
+ (gdb) monitor reset
+ ```
+
+You can refer our How-to-flash [guide](https://github.com/embox/embox/wiki/How-to-flash-and-run-STM32-boards) for more details.
