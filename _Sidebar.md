@@ -19,7 +19,6 @@
     * [[STM32F3DISCOVERY]]
     * [[STM32F4DISCOVERY]]
     * [[32F746GDISCOVERY]]
-    * [[Running Embox on STM32xxDiscovery]]
   * [[Platform BeagleBoard]]
 * x86
   * [[QEMU x86 simulator]]
