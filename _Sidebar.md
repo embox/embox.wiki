@@ -18,8 +18,6 @@
     * [[STM32F3DISCOVERY]]
     * [[STM32F4DISCOVERY]]
     * [[32F746GDISCOVERY]]
-    * [[Platform STM32F4Discovery]]
-    * [[Platform STM32Discovery]]
     * [[Running Embox on STM32xxDiscovery]]
   * [[Platform BeagleBoard]]
 * x86
