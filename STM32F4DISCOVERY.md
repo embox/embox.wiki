@@ -26,12 +26,22 @@ You can refer our How-to-flash [guide](https://github.com/embox/embox/wiki/How-t
 
 We are using an extension board with this board. It will allow you to try more stuff with Embox, e.g. networking.
 
-To start using Embox, you can just plug serial cable into your STM32F4DISCOVERY board and your PC and flash Embox as described above. Now you are able to use Embox networking, e.g. `ping`, `telnetd` or `httpd`.
+To start using Embox, you can just plug serial cable into your STM32F4DISCOVERY board and your PC and flash Embox as described above. Now you are able to connect with minicom:
+
+```
+sudo minicom -D /dev/ttyUSB0
+```
+
+### POSIX support
+
+As for any other template in Embox, you are able to use POSIX libraries, e.g. pthreads. You can refer to our [Quick Start guide](https://github.com/embox/embox/wiki/Quick-Start) to get started with development under Embox.
+
+### Networking
+
+You are able to use `ping`, `telnetd` and `httpd` with this template. Just plug in Ethernet cable in the base board and your PC. You can also edit `conf/start_script.inc` and re-build Embox to set up another IP address of the board if required.
+
+### Sound
+We have ported [PJSIP](https://www.pjsip.org/) to Embox. Read more about PJSIP and audio playing/recording [here](https://github.com/embox/embox/wiki/AUDIO-on-STM32).
 
 ### More examples
-
-You can refer the following templates for more examples:
-
-* `platform/pjsip/stm32f4cube` - PJSIP (Voice-Over-IP) example.
-* `platform/stm32f4_multibots/nrf24` - an example of simple robot with light and IR sensors, motors and NRF24 radio module.
-* to be continued...
+You can try an example of a simple robot with light and IR sensors, motors and NRF24 radio module. Template `platform/stm32f4_multibots/nrf24`.
