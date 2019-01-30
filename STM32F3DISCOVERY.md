@@ -20,4 +20,10 @@ The board has integrated debugger that allows to program it with single USB-A-US
 
 You can refer our How-to-flash [guide](https://github.com/embox/embox/wiki/How-to-flash-and-run-STM32-boards) for more details.
 
+### POSIX support
+
+As for any other template in Embox, you are able to use POSIX libraries, e.g. pthreads. You can refer to our [Quick Start guide](https://github.com/embox/embox/wiki/Quick-Start) to get started with development under Embox.
+
+### More examples
+
 You can also try templates `platform/stm32f3_agents` and `platform/stm32f3_sensors` to see how to use sensors (gyro, accelerometer, etc.) and control servo and motors with Embox.
