@@ -13,7 +13,7 @@
 * ARM
   * Raspberry Pi
     * [[Running Embox on QEMU emulated Raspberry Pi]]
-  * STM32
+  * [[STM32 MCU Eval Tools]]
     * [[How to flash and run STM32 boards]]
     * [[STM32VLDISCOVERY]]
     * [[STM32F3DISCOVERY]]
