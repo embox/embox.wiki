@@ -25,7 +25,7 @@ where:
 
 On success, the number of bytes written is returned. Otherwise negative error code is returned.
 
-### I2C Scanning bus
+### Scanning available I2C buses
 Calling `i2c_bus_write()` with `sz == 0` can be used to check if device is available.
 
 ## I2C adapters
