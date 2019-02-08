@@ -1,5 +1,5 @@
 ## User space API
-### I2C Read from a device
+### Read operation
 Use `i2c_bus_read()` to read from I2C device:
 ```
 ssize_t i2c_bus_read(int id, uint16_t addr, uint8_t *ch, size_t sz);
@@ -12,7 +12,7 @@ where:
 
 On success, the number of bytes read is returned. Otherwise negative error code is returned.
 
-### I2C Write to a device
+### Write operation
 Use `i2c_bus_write()` to write to I2C device:
 ```
 ssize_t i2c_bus_write(int id, uint16_t addr, const uint8_t *ch, size_t sz);
