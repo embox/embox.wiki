@@ -9,6 +9,9 @@
     * [[Contributing: PR checklist]]
 * [[Code Style]]
 
+### Subsystems
+* [[I2C]]
+
 ### [[Supported platforms]]
 * ARM
   * Raspberry Pi
