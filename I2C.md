@@ -26,7 +26,7 @@ where:
 On success, the number of bytes written is returned. Otherwise negative error code is returned.
 
 ### I2C Scanning bus
-Use `i2c_bus_write()` with `sz == 0` can be used to check if device is available.
+Calling `i2c_bus_write()` with `sz == 0` can be used to check if device is available.
 
 ## I2C adapters
 To add I2C support for a new platform you have to add `struct i2c_adapter` and pass it to `i2c_bus_register()`. Operations are described in `struct i2c_algorithm` as `i2c_master_xfer` routine. One of arguments is pointer to i2c_msg structure. Direction of operation  (read/write) is coded in `flags` field from i2c_msg. If flag `I2C_M_RD` set than this is read operation otherwise write.
