@@ -4,11 +4,11 @@ Use `i2c_bus_read()` to read from I2C device:
 ```
 ssize_t i2c_bus_read(int id, uint16_t addr, uint8_t *ch, size_t sz);
 ```
-, where:
-* id - bus number;
-* addr - chip address on bus;
-* ch - buffer for reading
-* sz - buffer size
+where:
+* id -- bus number;
+* addr -- chip address on bus;
+* ch -- buffer for reading
+* sz -- buffer size
 
 On success, the number of bytes read is returned. Otherwise negative error code is returned.
 
@@ -17,11 +17,11 @@ Use `i2c_bus_write()` to write to I2C device:
 ```
 ssize_t i2c_bus_write(int id, uint16_t addr, const uint8_t *ch, size_t sz);
 ```
-, where:
-* id - bus number;
-* addr - chip address on bus;
-* ch - buffer for writing
-* sz - buffer size
+where:
+* id -- bus number;
+* addr -- chip address on bus;
+* ch -- buffer for writing
+* sz -- buffer size
 
 On success, the number of bytes written is returned. Otherwise negative error code is returned.
 
