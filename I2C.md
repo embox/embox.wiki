@@ -33,5 +33,5 @@ To add I2C support for a new platform you have to add `struct i2c_adapter` and p
 
 ### Supported I2C adapters
 
-* STM32Fxx
+* [[STM32 MCU Eval Tools]]
 * i.MX6
