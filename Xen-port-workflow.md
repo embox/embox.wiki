@@ -14,14 +14,18 @@ Vagrant simplifes synchronization of project tree to VM instance. Last one could
 
 ## Initialization
 
-### Initialize Vagrant VM:
-```
-$ vagrant up xen
-```
-
-If you have no `vagrant-reload` plugin installed, you'll be asked for. In critial case you'll get error regarding `reload` provisioner. You should run 
+### First-time initialization
+Vagrant provisioner requires `vagrant-reload` plugin installed. To avoid possible issues, install the plugin before running the sequence.
 ```sh 
 $ vagrant plugin install vagrant-reload
+```
+It's recommended to re-install the plugin after vagrant update.
+
+### Initialize Vagrant VM
+Run virtual machine that will host xen hypervisor. It will host Embox for running and debugging.
+
+```
+$ vagrant up xen
 ```
 
 The `vagrant up` will not harm running machine and will start it if it's down for some reason.
