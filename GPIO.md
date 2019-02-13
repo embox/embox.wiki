@@ -1,62 +1,61 @@
 ### User API
 
-File `drivers/gpio/gpio.h`
+File `drivers/gpio/gpio.h`:
 
-**1.** `int gpio_setup_mode(unsigned short port, gpio_mask_t pins, int mode)`
+* `int gpio_setup_mode(unsigned short port, gpio_mask_t pins, int mode)`
 
-Setup mode for the specified pins at GPIO port. You should to check return value of this function to make sure the specified port is available.
+   Setup mode for the specified pins at GPIO port. You should to check return value of this function to make sure the specified port is available.
 
-Parameters:
-* port -- combination of GPIO port and GPIO controller number.
+   Parameters:
+    * port -- combination of GPIO port and GPIO controller number.
 
-  For example, it can be `GPIO_CHIP0 | GPIO_PORT_B`. But currently, we use only one GPIO controller,
-  so usually, you can just write `GPIO_PORT_B` instead.
-* pins -- mask of pins for which `mode` will be set up
-* mode -- `GPIO_MODE_OUTPUT` for output, `GPIO_MODE_INPUT` for input,  `GPIO_MODE_INT_MODE_RISING` if you want to use interrupts, etc. (see drivers/gpio/gpio.h)
+        For example, it can be `GPIO_CHIP0 | GPIO_PORT_B`. But currently, we use only one GPIO controller, so usually, you can just write `GPIO_PORT_B` instead.
+    * pins -- mask of pins for which `mode` will be set up
+    * mode -- `GPIO_MODE_OUTPUT` for output, `GPIO_MODE_INPUT` for input,  `GPIO_MODE_INT_MODE_RISING` if you want to use interrupts, etc. (see drivers/gpio/gpio.h)
 
-Return value:
-* 0 on success. Negative value will be returned in case if the corresponding GPIO port is not presented.
+    Return value:
+    *  0 on success. Negative value will be returned in case if the corresponding GPIO port is not presented.
 
-**2.** `void gpio_set(unsigned short port, gpio_mask_t pins, char level)`
+* `void gpio_set(unsigned short port, gpio_mask_t pins, char level)`
 
-Set up the selected pins into high or low states.
+    Set up the selected pins into high or low states.
 
-Parameters:
-* port -- combination of GPIO port and GPIO controller number (usually, `GPIO_PORT_A`, `GPIO_PORT_B`, etc.)
-* pins -- mask of pins for which `mode` will be set up
-* level -- boolean value. When it is non-zero the pins will be set up high. You can also use these macros `GPIO_PIN_LOW` and `GPIO_PIN_HIGH` as level value.
+    Parameters:
+    * port -- combination of GPIO port and GPIO controller number (usually, `GPIO_PORT_A`, `GPIO_PORT_B`, etc.)
+    * pins -- mask of pins for which `mode` will be set up
+    * level -- boolean value. When it is non-zero the pins will be set up high. You can also use these macros `GPIO_PIN_LOW` and `GPIO_PIN_HIGH` as level value.
 
-**3.** `void gpio_toggle(unsigned short port, gpio_mask_t pins)`
+* `void gpio_toggle(unsigned short port, gpio_mask_t pins)`
 
-Invert state of the specified pins (that is, toggles them).
+    Invert state of the specified pins (that is, toggles them).
 
-Parameters:
-* port -- combination of GPIO port and GPIO controller number (usually, `GPIO_PORT_A`, `GPIO_PORT_B`, etc.)
-* pins -- mask of pins which will be toggled.
+    Parameters:
+    * port -- combination of GPIO port and GPIO controller number (usually, `GPIO_PORT_A`, `GPIO_PORT_B`, etc.)
+    * pins -- mask of pins which will be toggled.
 
-**4.** `gpio_mask_t gpio_get(unsigned short port, gpio_mask_t pins)`
+* `gpio_mask_t gpio_get(unsigned short port, gpio_mask_t pins)`
 
-Get state of he specified pins.
+    Get state of he specified pins.
 
-Parameters:
-* port -- combination of GPIO port and GPIO controller number (usually, `GPIO_PORT_A`, `GPIO_PORT_B`, etc.)
-* pins -- mask of pins for which state will be returned
+    Parameters:
+    * port -- combination of GPIO port and GPIO controller number (usually, `GPIO_PORT_A`, `GPIO_PORT_B`, etc.)
+    * pins -- mask of pins for which state will be returned
 
-Return value:
-* Mask of pins states.
+    Return value:
+    * Mask of pins states.
 
-**5.** `int gpio_irq_attach(unsigned short port, gpio_mask_t pins, irq_handler_t pin_handler, void *data)`
+* `int gpio_irq_attach(unsigned short port, gpio_mask_t pins, irq_handler_t pin_handler, void *data)`
 
-Attach interrupt handler to the specified port and pins. These port and pins must be configured with `gpio_setup_mode` firstly to allow interrupts. Then, when GPIO interrupt happens, pin_handler will be called.
+    Attach interrupt handler to the specified port and pins. These port and pins must be configured with `gpio_setup_mode` firstly to allow interrupts. Then, when GPIO interrupt happens, pin_handler will be called.
 
-Parameters:
-* port -- combination of GPIO port and GPIO controller number (usually, `GPIO_PORT_A`, `GPIO_PORT_B`, etc.)
-* pins -- mask of pins for which irq handler will be registered
-* pin_handler -- interrupt handler
-* data -- data that will be passed to pin_handler
+    Parameters:
+    * port -- combination of GPIO port and GPIO controller number (usually, `GPIO_PORT_A`, `GPIO_PORT_B`, etc.)
+    * pins -- mask of pins for which irq handler will be registered
+    * pin_handler -- interrupt handler
+    * data -- data that will be passed to pin_handler
 
-Return value:
-* 0 on success.
+    Return value:
+    * 0 on success.
 
 #### Examples
 
@@ -91,7 +90,7 @@ int main(int argc, char *argv[]) {
 
 ### Driver API
 
-File `drivers/gpio/gpio_driver.h`
+File `drivers/gpio/gpio_driver.h`:
 
 Each GPIO driver should define structure:
 
@@ -105,15 +104,16 @@ struct gpio_chip {
 ```
 
 Fields description:
-* setup_mode -- corresponds to gpio_setup_mode from User API
-* set -- corresponds to gpio_set from User API
-* get -- corresponds to gpio_get from User API
-* nports - number of GPIOs in this GPIO controller. For example, if controller provides GPIOA, GPIOB, GPIOC, then nports must be equal 3.
 
-**1.** `int gpio_register_chip(struct gpio_chip *gpio_chip, unsigned char chip_id)`
+    * setup_mode -- corresponds to gpio_setup_mode from User API
+    * set -- corresponds to gpio_set from User API
+    * get -- corresponds to gpio_get from User API
+    * nports - number of GPIOs in this GPIO controller. For example, if controller provides GPIOA, GPIOB, GPIOC, then nports must be equal 3.
 
-Register controller in a global GPIO controllers array.
+* `int gpio_register_chip(struct gpio_chip *gpio_chip, unsigned char chip_id)`
 
-**2.** `void gpio_handle_irq(struct gpio_chip *gpio_chip, unsigned int irq_nr, unsigned char port, gpio_mask_t changed_pins)`
+    Register controller in a global GPIO controllers array.
 
-This function notify global GPIO module about interrupt. Usually, it should be called from the driver's internal interrupt handler.
+* `void gpio_handle_irq(struct gpio_chip *gpio_chip, unsigned int irq_nr, unsigned char port, gpio_mask_t changed_pins)`
+
+    This function notify global GPIO module about interrupt. Usually, it should be called from the driver's internal interrupt handler.
