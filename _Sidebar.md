@@ -11,6 +11,7 @@
 
 ### Subsystems
 * [[I2C]]
+* [[GPIO]]
 
 ### [[Supported platforms]]
 * ARM
