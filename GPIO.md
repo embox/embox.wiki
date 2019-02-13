@@ -63,6 +63,7 @@ Return value:
 * Toggle LED with button on STM32F4-Discovery
 ```
 #include <unistd.h>
+#include <kernel/irq.h>
 #include <drivers/gpio/gpio.h>
 
 #define LED4_PIN        (1 << 12)
@@ -81,8 +82,7 @@ int main(int argc, char *argv[]) {
         return -1;
     }
 
-    while (1)
-        ;
+    sleep(30);
 
     return 0;
 }
