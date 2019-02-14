@@ -117,3 +117,10 @@ Fields description:
 * `void gpio_handle_irq(struct gpio_chip *gpio_chip, unsigned int irq_nr, unsigned char port, gpio_mask_t changed_pins)`
 
     This function notify global GPIO module about interrupt. Usually, it should be called from the driver's internal interrupt handler.
+
+### Supported controllers
+
+* [[STM32 MCU Eval Tools]]
+* [[i.MX6]]
+* Qemu ARM OMAP3 Overo
+* [Bifferboard](https://github.com/embox/embox/wiki/Platform-Bifferboard)
