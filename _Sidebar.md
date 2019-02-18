@@ -36,6 +36,7 @@
 ### Examples
 * Audio
   * [[AUDIO on STM32]]
+* [[GY 30 I2C light sensor on STM32]]
 * Graphics
   * [[QT]]
   * [[Nuklear]]
