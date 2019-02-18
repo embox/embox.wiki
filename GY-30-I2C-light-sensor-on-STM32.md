@@ -14,5 +14,6 @@ Here will show how to use this sensor with STM32F4-Discovery board.
    * Finally, add gy_30 command to access gy-30: `include embox.cmd.sensors.gy_30`
 
 * Build and flash Embox, then connect with minicom. Refer to our [guide](https://github.com/embox/embox/wiki/STM32F4DISCOVERY) again.
+* Connect the sensor sensor to I2C1 bus (GND, VCC, SCL, SDA). You can find corresponding pins in the config file `src/drivers/i2c/adapters/stm32/i2c_conf_f4.h`
 * Run `gy_30 -h` for help or `gy_30 -s 1 -m continuous_hres` to see value in Lux printing every second on the screen.
 
