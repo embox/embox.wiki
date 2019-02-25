@@ -6,7 +6,11 @@
 
 2. Edit configuration file `conf/mods.config` and type the following:
 ```
-include platform.pjsip.cmd.simple_pjsua_imported(sip_domain="server", sip_user="username", sip_passwd="password")
+include platform.pjsip.cmd.simple_pjsua_imported(
+    sip_domain="server",
+    sip_user="username",
+    sip_passwd="password"
+)
 ```
 where `server` is SIP server (e.g. sip.linphone.org), `username` and `password` are your account on the specified server.
 
