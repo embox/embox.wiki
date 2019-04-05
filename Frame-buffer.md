@@ -3,7 +3,8 @@ Header file: `#include <drivers/video/fb.h>`
 
 Basic usage:
 ```
-struct fb_info *fb = fb_lookup(0); /* If your config has single display, then lookup fb with id=0 */
+/* If your config has single display, then lookup fb with id=0 */
+struct fb_info *fb = fb_lookup(0);
 ```
 Screen resolution and other info can be obtained from `fb->var`:
 ```
