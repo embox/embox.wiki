@@ -100,7 +100,8 @@ static struct fb_ops example_fb_ops = {
 
 Finally, framebuffer is created by following call:
 ```
-struct fb_info *new_fb = fb_create(&example_ops, screen_base, screen_size /* in bytes */);
+struct fb_info *new_fb =
+	fb_create(&example_ops, screen_base, screen_size /* in bytes */);
 ```
 
 After that applications can obtain this framebuffer with `fb_lookup()`.
