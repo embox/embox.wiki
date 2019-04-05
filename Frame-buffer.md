@@ -65,9 +65,11 @@ extern int pix_fmt_convert(void *src, void *dst, int n,
 # Examples
 
 * Basic example of direct access to frame buffer
+
  `src/cmds/testing/fb_direct_access/fb_direct_access.c`
 
 * Simple OpenGL scene
+
  `platform/mesa/cmds/osdemo_fb/osdemo_fb.c`
 
 # Driver API
