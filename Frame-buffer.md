@@ -43,7 +43,7 @@ In those names colors appear from least significant byte to most significant. Fo
 
 ```
   Byte 0       Byte 1        Byte 2       Byte 3        Byte 4
-[ 8 bit red ][ 8 bit green][ 8 bit blue][ 8 bit alpha][ 8 bit red for the next pixel ] ...
+[ 8 bit red ][ 8 bit green][ 8 bit blue][ 8 bit alpha][ 8 bit red for the next pixel ]
 ```
 
 RGB888 and BGR888 are interpreted as 4-byte values, but last byte is ignored.
