@@ -12,6 +12,7 @@
 ### Subsystems
 * [[I2C]]
 * [[GPIO]]
+* [[Frame buffer]]
 
 ### [[Supported platforms]]
 * ARM
