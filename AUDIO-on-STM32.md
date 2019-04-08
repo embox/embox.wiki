@@ -23,7 +23,7 @@ where `server` is SIP server address (e.g. `sip.linphone.org`), `username` and `
 00:00:12.911    pjsua_acc.c  ....Keep-alive timer started for acc 0, destination:91.121.209.194:5060, interval:15s
 ```
 
-5. Finally, you can make a call to Embox using a SIP phone (pjsua or some another, see [notes](https://github.com/embox/embox/wiki/AUDIO-on-STM32/#note-linphone) if you are using linphone).
+5. Finally, you can make a call to Embox using a SIP phone (pjsua or some another, see [NOTE: Linphone](https://github.com/embox/embox/wiki/AUDIO-on-STM32/#note-linphone) below if you are using linphone).
 Insert speakers to CN10 out and speak to the MEMS microphones (Micro Left and Micro Right located beside the display).
 
    For example, to make a call from to some linphone account do:
