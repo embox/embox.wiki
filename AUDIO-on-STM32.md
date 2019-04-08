@@ -12,7 +12,7 @@ include platform.pjsip.cmd.simple_pjsua_imported(
     sip_passwd="password"
 )
 ```
-where `server` is SIP server (e.g. sip.linphone.org), `username` and `password` are your account on the specified server.
+where `server` is SIP server address (e.g. `sip.linphone.org`), `username` and `password` are your account on the specified server.
 
 3. Build Embox with `make` and load into STM32F7-Discovery. You can see how to load Embox into STM32 board [here](https://github.com/embox/embox/wiki/Running-Embox-on-STM32xxDiscovery).
 
@@ -26,10 +26,10 @@ where `server` is SIP server (e.g. sip.linphone.org), `username` and `password` 
 5. Finally, you can make a call to Embox using a SIP phone (pjsua or some another, see [notes](https://github.com/embox/embox/wiki/AUDIO-on-STM32/#note-linphone) if you are using linphone).
 Insert speakers to CN10 out and speak to the MEMS microphones (Micro Left and Micro Right located beside the display).
 
- For example, to make a call from to some linphone account do:
-```
-embox>simple_pjsua_imported sip:some_account@sip.linphone.org
-```
+   For example, to make a call from to some linphone account do:
+   ```
+    embox>simple_pjsua_imported sip:some_account@sip.linphone.org
+   ```
 
 
 ##### NOTE: Linphone
