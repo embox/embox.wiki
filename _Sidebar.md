@@ -13,6 +13,7 @@
 * [[I2C]]
 * [[GPIO]]
 * [[Frame buffer]]
+* [[Flash devices]]
 
 ### [[Supported platforms]]
 * ARM
