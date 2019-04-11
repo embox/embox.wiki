@@ -24,7 +24,7 @@ struct fb_var_screeninfo *var = &fb->var;
 Frame data is mapped as to address `fb->screen_base`.
 
 ```
-/* Write white pixel with coords (i, j), assume format is 32-big RGB */
+/* Write white pixel with coords (i, j), assume format is 32-bit RGB */
 ((uint32_t *) fb->screen_base)[ j * fb->var.xres + i ] = 0xffffffff;
 ```
 
@@ -48,7 +48,7 @@ In those names colors appear from least significant byte to most significant. Fo
 
 RGB888 and BGR888 are interpreted as 4-byte values, but last byte is ignored.
 
-Following functions con be used to work with pixel formats
+Following functions can be used to work with pixel formats
 
 ```
 extern int pix_fmt_has_alpha(enum pix_fmt fmt);
