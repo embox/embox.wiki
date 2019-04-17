@@ -45,8 +45,8 @@ struct fb_info *fbi = fb_lookup(0);
 
 fps_enable_swap(fbi);
 
-while(1) {
-        uint8_t current_frame = fps_current_frame_fbi);
+while (1) {
+        uint8_t *current_frame = fps_current_frame_fbi);
         draw_something(current_frame);
         fps_print(fbi);
         /* Move content of the back buffer to screen */
@@ -66,8 +66,8 @@ struct fb_info *fbi = fb_lookup(0);
 fps_set_base_frame(fbi, some_addr_1);
 fps_set_back_frame(fbi, some_addr_2);
 
-while(1) {
-        uint8_t current_frame = fps_current_frame_fbi);
+while (1) {
+        uint8_t *current_frame = fps_current_frame_fbi);
         draw_something(current_frame);
         fps_print(fbi);
 
