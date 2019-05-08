@@ -49,6 +49,7 @@
 * [[Emdocker on MAC]]
 * [[QEMUWithUSBFlashDrive]]
 * [[Xen port workflow]]
+* [[Troubleshooting]]
 
 ### [[Mybuild]] - build system
 * [[Mybuild Build sequence]]
