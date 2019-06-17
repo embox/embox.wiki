@@ -2,6 +2,10 @@
 
 #### PJSIP
 
+Embox is able to run PJSIP on STM32F7-Discovery board with about 460 Kb RAM and 1Mb ROM.
+
+Demo video  is [here](https://www.youtube.com/watch?v=W6wuEIZJf8o).
+
 1. Configure Embox with `make confload-platform/pjsip/stm32f7cube`.
 
 2. Edit configuration file `conf/mods.config` and type the following:
