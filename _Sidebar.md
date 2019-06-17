@@ -42,6 +42,7 @@
 * Graphics
   * [[QT]]
   * [[Nuklear]]
+  * [[OpenCV on STM32]]
 ### Libraries
 * [[FPS]]
 ### Misc
