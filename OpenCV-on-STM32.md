@@ -19,7 +19,7 @@ Brief instruction:
 		--only-section=.data
 ```
 
-3. Now load `tmp.bin` to QSPI memory. Currently there's no easy way to do it with Embox itself, but you can use some third-party scripts etc.
+3. Now load `tmp.bin` to QSPI memory. Refer to https://github.com/embox/embox/wiki/32F746GDISCOVERY#loading-files-to-qspi for more details
 
 4. Build simple config with `goto` command, write it to regular flash memory
 
