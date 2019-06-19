@@ -21,6 +21,6 @@ Brief instruction:
 
 3. Now load `tmp.bin` to QSPI memory. Refer to https://github.com/embox/embox/wiki/32F746GDISCOVERY#loading-files-to-qspi for more details
 
-4. Build simple config with `goto` command, write it to regular flash memory
+4. Use `goto` command, write it to regular flash memory. Target address is a second 32-bit word of the binary image.
 
 5. Jump to `<start>` symbol of opencv template, this address is stored at the second word of `tmp.bin`
