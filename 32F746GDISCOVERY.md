@@ -39,3 +39,37 @@ We have ported [PJSIP](https://www.pjsip.org/) to Embox, so you can try to call 
 
 ### Graphics
 You can use [Nuklear](https://github.com/vurtun/nuklear) gui library. Try template `platform/nuklear/stm32f7`.
+
+### Loading files to QSPI
+
+That's what command `qspi_load` is used for. It uses TFTP protocol to load files via ethernet. This command is included in template `arm/stm32f7cube`.
+
+#### Configuring host
+For most GNU/Linux distributions there are tftpd or tftpd-hpa packages, so just install one of them from your repos, for example
+```
+    sudo apt install tftpd-hpa
+```
+
+Sometimes you have to manually start this service like this:
+
+```
+    systemctl start tftpd.service
+```
+Root directory probably will be /var/lib/tftpboot or /srv/tftp, copy file to this directory.
+
+#### Configuring STM32F7Discovery
+
+1. Load template for `stm32f7cube`:
+```
+    make confload-arm/stm32f7cube
+```
+2. Build it and load to stm32f7 (look start of this page for details)
+3. In Embox console execute following command (assume host has IP 192.168.2.1 and file name is `target_file.bin`)
+```
+    embox> qspi_loader target_file.bin 192.168.2.1
+```
+
+When command is finished, you can check content of QSPI memory by following command
+```
+    embox> mem -a 0x90000000
+```
