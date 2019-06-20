@@ -15,7 +15,7 @@ Brief instruction:
 ```
 	arm-none-eabi-objcopy -O binary build/base/bin/embox tmp.bin \
 		--only-section=.text --only-section=.rodata \
-		--only-section='.ARM.ex* \
+		--only-section='.ARM.ex*' \
 		--only-section=.data
 ```
 
