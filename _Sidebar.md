@@ -58,5 +58,5 @@
 * [[Mybuild internals overview]]
   * [[Make language extensions]]
   * [[Mybuild framework]]
-*[[Mybuild: LDS user-defined sections]]
+* [[Mybuild: LDS user-defined sections]]
 
