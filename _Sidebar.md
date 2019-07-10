@@ -40,7 +40,7 @@
   * [[AUDIO on STM32]]
 * [[GY 30 I2C light sensor on STM32]]
 * Graphics
-  * [[QT]]
+  * [[QT on STM32]]
   * [[Nuklear]]
   * [[OpenCV on STM32]]
 ### Libraries
