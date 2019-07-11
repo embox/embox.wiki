@@ -1,6 +1,6 @@
 # Running OpenCV on STM32F7Discovery
 
-This section describes some experimental stuff, so there are chances that something doesn't work as expected. Feel free to create new issues, we'll try to figure it out.
+This section describes some experimental stuff, so there are chances that something doesn't work as expected. Feel free to create new [issues](https://github.com/embox/embox/issues), we'll try to figure it out.
 
 Currently OpenCV works with [STM32F746GDISCOVERY](https://www.st.com/en/evaluation-tools/32f746gdiscovery.html) and [STM32F769IDISCOVERY](https://www.st.com/en/evaluation-tools/32f769idiscovery.html).
 
