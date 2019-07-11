@@ -15,7 +15,7 @@ This board has enough flash memory for OpenCV, so it's pretty easy to run a simp
  	make
 ```
 
-2. Load Embox with openocd (more details on [another wiki page](https://github.com/embox/embox/wiki/32F746GDISCOVERY))
+2. Load Embox with openocd (more details on [another wiki page](https://github.com/embox/embox/wiki/STM32F7DISCOVERY))
 
 3. Run `edges 20` on Embox console
 
@@ -39,7 +39,7 @@ Brief instruction:
 		--only-section=.data
 ```
 
-3. Now load `tmp.bin` to QSPI memory. Refer to https://github.com/embox/embox/wiki/32F746GDISCOVERY#loading-files-to-qspi for more details
+3. Now load `tmp.bin` to QSPI memory. Refer to https://github.com/embox/embox/wiki/STM32F7DISCOVERY#loading-files-to-qspi for more details
 
 4. Use `goto` command, jump to target memory address. Target address is a second 32-bit word of the binary image (you can find it out with `mem -a 0x90000004`).
 
