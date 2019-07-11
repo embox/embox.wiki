@@ -24,7 +24,7 @@
     * [[STM32VLDISCOVERY]]
     * [[STM32F3DISCOVERY]]
     * [[STM32F4DISCOVERY]]
-    * [[32F746GDISCOVERY]]
+    * [[STM32F7DISCOVERY]]
   * [[Platform BeagleBoard]]
 * x86
   * [[QEMU x86 simulator]]
