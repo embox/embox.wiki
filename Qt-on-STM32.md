@@ -4,7 +4,7 @@ This section describes some experimental stuff, so there are chances that someth
 
 In this demo we run `moveblocks` Qt animation example on [32F746GDISCOVERY](https://github.com/embox/embox/wiki/STM32F7DISCOVERY).
 
-Look the video on [Youtube](https://www.youtube.com/watch?v=_BpWQCtW02M).
+Watch the video on [Youtube](https://www.youtube.com/watch?v=_BpWQCtW02M).
 
 Brief instruction:
 
