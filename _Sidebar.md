@@ -37,6 +37,7 @@
 
 ### Examples
 * Audio
+  * [[PJSIM on STM32]]
   * [[AUDIO on STM32]]
 * [[GY 30 I2C light sensor on STM32]]
 * Graphics
