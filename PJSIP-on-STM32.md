@@ -45,11 +45,11 @@ If you are using linphone, probably you will need some of the following things:
 1. `make confload-platform/pjsip/stm32746g && make -j4`
 2. In Embox type the following to record your voice:
 ```
-record -r 16000 -c 2 -d 10000 -m C0000000
+record -r 16000 -c 2 -d 10000 -m 60000000
 ```
 This command will create stereo 16000 Hz WAV with 10 s duration.
 
 Play this WAV with:
 ```
-play -m C0000000
+play -m 60000000
 ```
