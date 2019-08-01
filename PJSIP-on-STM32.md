@@ -1,4 +1,4 @@
-#### Running Qt on STM32F7Discovery
+#### Running PJSIP on STM32F7Discovery
 
 Embox is able to run PJSIP on STM32F7-Discovery board with about 460 Kb RAM and 1Mb ROM.
 
