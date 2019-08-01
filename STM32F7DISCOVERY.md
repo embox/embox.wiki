@@ -13,7 +13,7 @@ The board has integrated debugger that allows to program it with single USB-A-US
 
 You can run and test Embox after a few quite simple steps.
 
- * Configure and compile with `arm/stm32f7cube` for 32F746GDISCOVERY or `arm/stm32f769i` for 32F769IDISCOVERY template.
+ * Configure and compile with `arm/stm32f764g-discovery` for 32F746GDISCOVERY or `arm/stm32f769i-discovery` for 32F769IDISCOVERY template.
  * Connect with OpenOCD:
  ```
  $ sudo openocd -f /usr/share/openocd/scripts/board/stm32f7discovery.cfg
@@ -51,7 +51,7 @@ You can use [Nuklear](https://github.com/vurtun/nuklear) gui library. Try templa
 
 ### Loading files to QSPI
 
-That's what command `qspi_load` is used for. It uses TFTP protocol to load files via ethernet. This command is included in template `arm/stm32f7cube`.
+That's what command `qspi_load` is used for. It uses TFTP protocol to load files via ethernet. This command is included in template `arm/stm32f764g-discovery`.
 
 #### Configuring host
 For most GNU/Linux distributions there are tftpd or tftpd-hpa packages, so just install one of them from your repos, for example
@@ -68,17 +68,17 @@ Root directory probably will be /var/lib/tftpboot or /srv/tftp, copy file to thi
 
 #### Configuring STM32F7Discovery
 
-1. Load template for `stm32f7cube`:
+1. Load template for `stm32f764g-discovery`:
 ```
-    make confload-arm/stm32f7cube
+    make confload-arm/stm32f764g-discovery
 ```
 2. Build it and load to stm32f7 (look start of this page for details)
-3. In Embox console execute following command (assume host has IP 192.168.2.1 and file name is `target_file.bin`)
+3. In Embox console execute the following command (assume host has IP 192.168.2.1 and file name is `target_file.bin`)
 ```
     embox> qspi_loader target_file.bin 192.168.2.1
 ```
 
-When command is finished, you can check content of QSPI memory by following command
+When the command is finished, you can check the content of QSPI memory by the following command
 ```
-    embox> mem -a 0x90000000
+    embox> mem 0x90000000
 ```
