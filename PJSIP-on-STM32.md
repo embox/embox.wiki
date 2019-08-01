@@ -4,7 +4,7 @@ Embox is able to run PJSIP on STM32F7-Discovery board with about 460 Kb RAM and 
 
 Demo video  is [here](https://www.youtube.com/watch?v=W6wuEIZJf8o).
 
-1. Configure Embox with `make confload-platform/pjsip/stm32f7cube`.
+1. Configure Embox with `make confload-platform/pjsip/stm32746g`.
 
 2. Edit configuration file `conf/mods.config` and type the following:
 ```
@@ -42,7 +42,7 @@ If you are using linphone, probably you will need some of the following things:
 
 #### Record and play your voice
 
-1. `make confload-platform/pjsip/stm32f7cube && make -j4`
+1. `make confload-platform/pjsip/stm32746g && make -j4`
 2. In Embox type the following to record your voice:
 ```
 record -r 16000 -c 2 -d 10000 -m C0000000
