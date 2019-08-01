@@ -13,11 +13,11 @@ Brief instruction:
  	make confload-arm/qt-stm32f7discovery
  	make
 ```
-2. Extract readonly sections from ELF:
+2. Extract Qt sections from ELF and store them to `qt.bin`:
 ```
 arm-none-eabi-objcopy -O binary build/base/bin/embox qt.bin --only-section=.qt_text --only-section=.qt_rodata --only-section=.qt_data
 ```
-Get Embox ELF without Qt sections:
+Get Embox ELF without Qt sections and store it to `embox_qt`:
 ```
 arm-none-eabi-objcopy build/base/bin/embox embox_qt --remove-section=.qt_text --remove-section=.qt_rodata --remove-section=.qt_data --remove-section=.qt_bss
 ```
