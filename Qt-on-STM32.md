@@ -25,6 +25,11 @@ arm-none-eabi-objcopy build/base/bin/embox embox_qt --remove-section=.qt_text --
 You may see `warning: Empty loadable segment detected`, but it's normal.
 
 
-3. Now load `qt.bin` to QSPI memory. Refer to this [guide](https://github.com/embox/embox/wiki/STM32F7DISCOVERY#loading-files-to-qspi) for more details. Exit after qt.bin will be loaded to QSPI.
+3. Now load `qt.bin` to QSPI memory:
+* Build another Embox and use it to flash QSPI with `qt.bin`:
+  * Clone Embox once more to some another folder - `git clone https://github.com/embox/embox ~/git/embox_loader`
+  * `cd ~/git/embox_loader`
+  * Compile and flash Embox as usual. Refer to this [guide](https://github.com/embox/embox/wiki/How-to-flash-and-run-STM32-boards) for more details.
+* Load `qt.bin` to QSPI. Refer to this [guide](https://github.com/embox/embox/wiki/STM32F7DISCOVERY#loading-files-to-qspi) for more details. Exit after qt.bin will be loaded to QSPI.
 
-4. Now load and start embox_qt. Refer to this [guide](https://github.com/embox/embox/wiki/How-to-flash-and-run-STM32-boards) for more details.
+4. Now flash and start `embox_qt` as usual.
