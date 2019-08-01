@@ -10,9 +10,8 @@
  ```
  $ arm-none-eabi-gdb build/base/bin/embox
  (gdb) target extended-remote :3333
- (gdb) monitor halt
+ (gdb) monitor reset halt
  (gdb) load
- (gdb) monitor reset
  ```
 That's all. Now you Embox image loaded and you will be able to use it. For example, connect to serial port.
 
