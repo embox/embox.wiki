@@ -34,6 +34,7 @@
 * MIPS
   * [[QEMU MIPS simulator]]
   * [[Platform duinomite]]
+* [[Porting to a new architecture]]
 
 ### Examples
 * Audio
