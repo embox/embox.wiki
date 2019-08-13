@@ -59,7 +59,8 @@ Of course you need more platform-dependent parts (context switch/exception handl
 ```
 TARGET = embox
 ARCH = newarch
-CROSS_COMPILE = newarch- /* newarch-gcc newarch-ld etc will be called during compilation */
+CROSS_COMPILE = newarch- /* newarch-gcc newarch-ld etc will
+                          * be called during compilation */
 CFLAGS += -O0 -g
 LDFLAGS += -N -g
 ```
