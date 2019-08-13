@@ -2,7 +2,7 @@ This article describes minimal requirements for Embox to start on a new architec
 
 ## Creating modules for a new platform
 
-Let's assume that the new arch name is newarch.
+Let's assume that the new arch name is `newarch`.
 
 1. Create directory for it like this: `mkdir src/arch/newarch/`
 2. Create `src/arch/newarch/embox.lds.S`, this file should describe memory map for a kernel
