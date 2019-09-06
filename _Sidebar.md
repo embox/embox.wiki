@@ -45,6 +45,8 @@
   * [[QT on STM32]]
   * [[Nuklear]]
   * [[OpenCV on STM32]]
+* USB
+  * [[Using USB on qemu]] 
 ### Libraries
 * [[FPS]]
 ### Misc
