@@ -34,6 +34,8 @@
 * MIPS
   * [[QEMU MIPS simulator]]
   * [[Platform duinomite]]
+* RISC-V
+  * [[QEMU RISC-V simulator]]
 * [[Porting to a new architecture]]
 
 ### Examples
