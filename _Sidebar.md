@@ -57,7 +57,7 @@
 * [[QEMUWithUSBFlashDrive]]
 * [[Xen port workflow]]
 * [[Troubleshooting]]
-
+* [[NFS server]]
 ### [[Mybuild]] - build system
 * [[Mybuild Build sequence]]
 * [[Mybuild language reference]]
