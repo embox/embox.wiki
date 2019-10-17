@@ -35,14 +35,11 @@ build
 You can download appropriate version from [https://www.sifive.com/boards](https://www.sifive.com/boards) section "Prebuilt RISC‑V GCC Toolchain and Emulator" 
 
 ### Install on macOS
+You can install QEMU with support RISC-V as described on [officail qemu site](https://www.qemu.org/download/#macos)
 
-`brew install qemu`
+May be required to set up PATH environment or call qemu with full path.
 
-You should set up PATH environment or call qemu with full path:
-
-`/usr/local/Cellar/qemu/4.1.0/bin/qemu-system-riscv32 -nographic -machine sifive_e -kernel build/base/bin/embox`
-
-qemu supports 'risc-v' architecture from version 4.1.0
+qemu-system-riscv32 supports 'sifive_e' from version 4.1.0
 
 ## Build Embox
 
