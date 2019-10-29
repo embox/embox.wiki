@@ -12,6 +12,7 @@
 ### Subsystems
 * [[I2C]]
 * [[GPIO]]
+* [[MMC]]
 * [[Frame buffer]]
 * [[Flash devices]]
 
