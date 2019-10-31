@@ -4,11 +4,7 @@
 ```
 
 2. Then in another console run test
-  * Apply config for test:
-```
-source configs/default.sh
-```
-  * Get list of available tests:
+   * Get list of available tests:
 ```
     $ ./run.sh -h
        Usage: ./run.sh <testsuite> <test cases>
@@ -18,6 +14,10 @@ source configs/default.sh
     $ ./run.sh fs
       Availables testcase for testsuite fs:
       cd dd devfs echo pwd vfat
+```
+  * Apply config for test:
+```
+source configs/default.sh
 ```
   * Run the test:
 ```
