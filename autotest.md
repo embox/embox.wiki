@@ -1,4 +1,4 @@
-1. Run Embox in a separate console with of run_scripts/.For example:
+1. Run Embox in a separate console with of run_scripts/. For example:
 ```
 ./scripts/autotest/run_scripts/run_qemu_default.sh
 ```
