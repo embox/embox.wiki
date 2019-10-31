@@ -8,6 +8,7 @@
     * [[Contributing: Git workflow]]
     * [[Contributing: PR checklist]]
 * [[Code Style]]
+* [[Autotest]]
 
 ### Subsystems
 * [[I2C]]
@@ -15,7 +16,6 @@
 * [[MMC]]
 * [[Frame buffer]]
 * [[Flash devices]]
-* [[autotest]]
 
 ### [[Supported platforms]]
 * ARM
