@@ -15,6 +15,7 @@
 * [[MMC]]
 * [[Frame buffer]]
 * [[Flash devices]]
+* [[autotest]]
 
 ### [[Supported platforms]]
 * ARM
