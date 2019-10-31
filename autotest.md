@@ -6,14 +6,15 @@
 2. Then in another console run test
    * Get list of available tests:
 ```
-    $ ./run.sh -h
-       Usage: ./run.sh <testsuite> <test cases>
-    $ ./run.sh
+    $ ./scripts/autotest/run.sh -h
+      Usage: ./scripts/autotest/run.sh <testsuite> <test cases>
+      You can 'export TEST_PRINT_ALL=true' to make tests echo to console
+    $ ./scripts/autotest/run.sh 
       Available testsuites:
-      fs net
-    $ ./run.sh fs
-      Availables testcase for testsuite fs:
-      cd dd devfs echo pwd vfat
+      block_dev fs-devfs fs-nfs fs-ramfs fs-vfat net
+    $ ./scripts/autotest/run.sh fs-ramfs
+      Availables testcase for testsuite fs-ramfs:
+      cd dd echo pwd touch
 ```
   * Apply config for test:
 ```
@@ -21,5 +22,7 @@ source configs/default.sh
 ```
   * Run the test:
 ```
-    $ ./run.sh fs echo
+    $ ./scripts/autotest/run.sh fs-ramfs echo
 ```
+
+This test will be connected to Embox through TELNET and execute `scripts/autotest/testsuite/fs-ramfs/echo/test.exp`
