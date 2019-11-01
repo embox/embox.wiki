@@ -1,10 +1,11 @@
-It's required ot setup TEST_EMBOX_ROOT enviroment variable point to Embox root dirrectory
+It's required to setup TEST_EMBOX_ROOT environment variable point to Embox root directory
+
 ```export TEST_EMBOX_ROOT=~/git/embox```
 
 1. Run Embox in a separate console with of scripts/autotest/run_scripts/. For example:
-  ```
-  ./scripts/autotest/run_scripts/run_qemu_default.sh
-  ```
+   ```
+    ./scripts/autotest/run_scripts/run_qemu_default.sh
+   ```
 2. Then in another console run test
     * Get list of available tests:
     ```
