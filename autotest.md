@@ -2,6 +2,8 @@
 ```
 ./scripts/autotest/run_scripts/run_qemu_default.sh
 ```
+It's required ot setup TEST_EMBOX_ROOT enviroment variable point to Embox root dirrectory
+```export TEST_EMBOX_ROOT=~/git/embox```
 
 2. Then in another console run test
    * Get list of available tests:
