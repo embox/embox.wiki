@@ -60,6 +60,7 @@
 * [[Xen port workflow]]
 * [[Troubleshooting]]
 * [[NFS server]]
+* [[QEMU with GRUB2 and Syslinux]]
 ### [[Mybuild]] - build system
 * [[Mybuild Build sequence]]
 * [[Mybuild language reference]]
