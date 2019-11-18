@@ -51,6 +51,8 @@
   * [[OpenCV on STM32]]
 * USB
   * [[Using USB on qemu]] 
+* FS
+  * [[NFS server]]
 ### Libraries
 * [[FPS]]
 ### Misc
@@ -59,7 +61,6 @@
 * [[QEMUWithUSBFlashDrive]]
 * [[Xen port workflow]]
 * [[Troubleshooting]]
-* [[NFS server]]
 * [[QEMU with GRUB2 and Syslinux]]
 ### [[Mybuild]] - build system
 * [[Mybuild Build sequence]]
