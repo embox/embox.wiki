@@ -4,7 +4,7 @@
 
 The board has integrated debugger that allows to program it with single USB-A-USB-mini-B wire. You can run and test Embox after a few quite simple steps.
 
- * Configure and compile with `arm/stm32f3cube` template.
+ * Configure and compile with `arm/stm32f3-discovery` template.
  * Connect with OpenOCD:
  ```
  $ sudo openocd -f /usr/share/openocd/scripts/board/stm32f3discovery.cfg
