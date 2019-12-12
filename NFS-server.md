@@ -4,17 +4,19 @@
 
 In this tutorial we will install server on Ubuntu 16.04:
 
-         sudo apt-get install nfs-kernel-server
+         `sudo apt-get install nfs-kernel-server`
 
 ### Configuring the NFS Exports on the Host Server
 
-1. We can share any folder, but for example we will create a new one:
+1. We can share any folder, but for example, we will create a new one and grand all permissions:
 
-         mkdir /var/nfs
+         `mkdir /var/nfs_test`
+         `chmod 0777 /var/nfs_test`
+ 
          
 2. Open the NFS config file:
 
-         sudo nano /etc/exports
+         `sudo nano /etc/exports`
          
 3. The file has comments showing the general structure of each configuration line. The syntax is :
 
