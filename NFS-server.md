@@ -4,19 +4,19 @@
 
 In this tutorial we will install server on Ubuntu 16.04:
 
-         `sudo apt-get install nfs-kernel-server`
+         sudo apt-get install nfs-kernel-server
 
 ### Configuring the NFS Exports on the Host Server
 
 1. We can share any folder, but for example, we will create a new one and grand all permissions:
 
-         `mkdir /var/nfs_test`
-         `chmod 0777 /var/nfs_test`
+         mkdir /var/nfs_test
+         chmod 0777 /var/nfs_test
  
          
 2. Open the NFS config file:
 
-         `sudo nano /etc/exports`
+         sudo nano /etc/exports
          
 3. The file has comments showing the general structure of each configuration line. The syntax is :
 
@@ -24,7 +24,7 @@ In this tutorial we will install server on Ubuntu 16.04:
          
    We’ll need to create a line for each of the directories that we plan to share, our line:  
 
-         /var/nfs *(rw,fsid=1,subtree_check,anonuid=99,anongid=99,insecure)
+         /var/nfs_test *(rw,fsid=1,subtree_check,anonuid=99,anongid=99,insecure)
          
     * rw: This option gives the client computer both read and write access to the volume.
     * fsid=num|root|uuid: UUID is commonly used for fsid. However, Linux kernels below 2.6.20 do not understand UUID, so it is necessary
