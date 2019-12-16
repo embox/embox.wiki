@@ -54,6 +54,7 @@
   * [[Using USB on qemu]] 
 * FS
   * [[NFS server]]
+  * [[Samba]]
 ### Libraries
 * [[FPS]]
 ### Misc
