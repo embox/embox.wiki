@@ -44,11 +44,11 @@ qemu-system-riscv32 supports 'sifive_e' from version 4.1.0
 ## Build Embox
 
 Configure:
-`make confload-riscv/qemu-sifive-e `
+`make confload-riscv/qemu`
 
 Build:
 `make`
 
 ## Run Embox
-`~/Downloads/qemu-4.1.0/riscv32-softmmu/qemu-system-riscv32 -nographic -machine sifive_e -kernel build/base/bin/embox`
+`AUTOQEMU_PREFIX=~/Downloads/qemu-4.1.0/riscv32-softmmu/ ./scripts/qemu/auto_qemu`
 
