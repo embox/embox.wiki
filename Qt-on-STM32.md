@@ -29,7 +29,7 @@ You may see `warning: Empty loadable segment detected`, but it's normal.
 * Build another Embox and use it to flash QSPI with `qt.bin`:
   * Clone Embox once more to some another folder - `git clone https://github.com/embox/embox ~/git/embox_loader`
   * `cd ~/git/embox_loader`.
-  * Compile and flash Embox as usual (make confload-arm/stm32f764g-discovery && make`). Refer to this [guide](https://github.com/embox/embox/wiki/How-to-flash-and-run-STM32-boards) for more details.
+  * Compile and flash Embox as usual (`make confload-arm/stm32f764g-discovery && make`). Refer to this [guide](https://github.com/embox/embox/wiki/How-to-flash-and-run-STM32-boards) for more details.
 * Load `qt.bin` to QSPI. Refer to this [guide](https://github.com/embox/embox/wiki/STM32F7DISCOVERY#loading-files-to-qspi) for more details. Exit after qt.bin will be loaded to QSPI.
 
 4. Now flash and start `embox_qt` as usual.
