@@ -1,7 +1,7 @@
 ## Prerequisites
 In order to emulate the Raspberry Pi on QEMU you need a patched version of the emulator that supports the RPi machine. This patched version has been developed by Torlus and can be downloaded and installed with the following commands:
 
-    git clone -b rpi https://github.com/Torlus/qemu.git
+    git clone -b rpi https://github.com/embox/qemu.git
     cd qemu
     git submodule update --init pixman
     git submodule update --init dtc
