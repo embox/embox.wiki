@@ -1,4 +1,4 @@
-Embox supports some USB host controllers for QEMU: 'echi-pci' and 'ohci-pci'.  You have to add to the config file `include embox.driver.usb.hc.ehci_pci` or `include embox.driver.usb.hc.ohci_pci` to enable one of them. 'auto_qemu' script recognizes it while starting and add appropriate qemu options.
+Embox supports some USB host controllers for QEMU: 'echi-pci' and 'ohci-pci'.  You have to add to the config file `include embox.driver.usb.hc.ehci_pci` or `include embox.driver.usb.hc.ohci_pci` to enable one of them. './scripts/qemu/auto_qemu' script recognizes it while starting and add appropriate qemu options.
 
 ## Use image as a usb-mass-storage
 If you want to enable USB storage on 'qemu' you can just call `./scripts/qemu/auto_qemu_with_usb_storage`. It creates image disk, formats one to vfat and adds it to qemu. 
