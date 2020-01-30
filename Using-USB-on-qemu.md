@@ -39,7 +39,9 @@ Stop qemu and in host shell:
 
 ## Using real devices
 To enable USB-device on qemu start one with following flags:
-`./scripts/qemu/auto_qemu -device usb-host,hostbus=n,hostaddr=m`
+
+```./scripts/qemu/auto_qemu -device usb-host,hostbus=n,hostaddr=m```
 
 where:
-    hostbus && hostaddr - usb device place which you want to connect. You can show device's list with 'lsusb' command on the host
+
+ _hostbus_ && _hostaddr_ - usb device place which you want to connect. You can show devices list with 'lsusb' command on the host
