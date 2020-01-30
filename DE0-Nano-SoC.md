@@ -23,12 +23,14 @@ Do following steps to run the example:
 4. Prepare `build/base/bin/embox.bin` to be loaded to the board:
   * If you use TFTP, copy `embox.bin` to your TFTP server directory, e.g. `/srv/tftp/` (this path may vary in different distros)
    
-5. In U-Boot execute `run bridge_enable_handoff` to enable HPS-to-FPGA bridge.
+5. Turn on the board and wait for U-Boot prompt (when you see `Hit any key to stop autoboot` you should hit any key :) ). In U-Boot execute `run bridge_enable_handoff` command to enable HPS-to-FPGA bridge.
 
-6. Boot Embox (for TFTP way it will be `tf 0 embox.bin; go 0`).
+6. Boot Embox (for TFTP it will be `tf 0 embox.bin; go 0`).
 
 7. In Embox prompt enter following commands:
   * `root@embox:/#fpga load HPS_CONTROL_FPGA_LED.rbf`
   * `root@embox:/#hps_control_fpga_led`
 
 Now 8 FPGA green leds should turn on and off with 0.1 sec interval and `LED ON`/`LED OFF` lines are printed to UART.
+
+_P. S. If you have any problems with any steps above, first make sure you have installed all the dependencies from [README](https://github.com/embox/embox/blob/master/README.md), and if you still have a problem, feel free to create issue in this repository._
