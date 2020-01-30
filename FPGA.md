@@ -5,6 +5,7 @@ It's likely that you want to write config with shell commands. This can be done 
   `fpga load path/to/file`
 * Using `dd` command like:
   `dd if=path/to/file of=/dev/fpgaX`
+
   All the FPGA devices are present in devfs with names fpgaX, where X is FPGA device ID in OS.
 
 ### User API 
@@ -14,8 +15,10 @@ If you want to write FPGA config from C code, you can use following functions.
 File `drivers/fpga/fpga.h`:
 
 * `extern struct fpga *fpga_by_id(size_t id);`
-  Obtain `struct fpga *` by it's id.
+
+  Obtain `struct fpga *` by its id.
 * `extern size_t fpga_max_id(void);`
+
   Get maximum ID for fpga device, so you can iterate over FPGA devices in `for` loop.
 
 After obtaining `struct fpga *` you may use it's operations to write config to the device.
