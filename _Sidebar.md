@@ -11,11 +11,12 @@
 * [[Autotest]]
 
 ### Subsystems
-* [[I2C]]
-* [[GPIO]]
-* [[MMC]]
-* [[Frame buffer]]
 * [[Flash devices]]
+* [[FPGA]]
+* [[Frame buffer]]
+* [[GPIO]]
+* [[I2C]]
+* [[MMC]]
 
 ### [[Supported platforms]]
 * ARM
@@ -45,6 +46,8 @@
 * Audio
   * [[PJSIP on STM32]]
   * [[AUDIO on STM32]]
+* FPGA
+  * [[DE0 Nano SoC]]
 * [[GY 30 I2C light sensor on STM32]]
 * Graphics
   * [[QT on STM32]]
