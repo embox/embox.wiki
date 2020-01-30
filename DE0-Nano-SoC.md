@@ -18,7 +18,7 @@ Do following steps to run the example:
   * `cp path/to/HPS_CONTROL_FPGA_LED.rbf conf/rootfs/`
 
 3. Build Embox
-  * `make -j20`
+  * `make`
 
 4. Prepare `build/base/bin/embox.bin` to be loaded to the board:
   * If you use TFTP, copy `embox.bin` to your TFTP server directory, e.g. `/srv/tftp/` (this path may vary in different distros)
