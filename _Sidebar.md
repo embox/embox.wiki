@@ -1,6 +1,7 @@
 ### Overview
 * [[Quick Start]]
-
+### GSoC
+* [[Google Summer of Code 2019]]
 ### Development
 * Contributing
     * [[Contributing: Git cheatsheet]]
