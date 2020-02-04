@@ -1,6 +1,6 @@
-[GY-30](https://einstronic.com/store/sensor/light/gy-30-bh1750-ambient-light-sensor-breakout-board-module/) is light intensity sensor which you can connect through I2C to your board.
+[GY-30](https://okystar.com/product-item/light-sensor-gy-30-oky3457/) is light intensity sensor which you can connect through I2C to your board (sensor [datasheet](http://www.elechouse.com/elechouse/images/product/Digital%20light%20Sensor/bh1750fvi-e.pdf)).
 
-<img src="https://einstronic.com/wp-content/uploads/2018/06/GY-30-BH1750-Ambient-Light-Sensor-Module-1.jpg" width="320" height="240" align="right">
+<img src="https://core-electronics.com.au/media/catalog/product/cache/1/image/650x650/fe1bcd18654db18f328c2faaaf3c690a/d/e/device9_1000.jpg" width="320" height="240" align="right">
 
 Here will show how to use this sensor with STM32F4-Discovery board.
 
