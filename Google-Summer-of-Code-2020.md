@@ -1,5 +1,5 @@
 # Ideas list
-## Porting to Raspberry Pi.
+## Porting to Raspberry Pi
 We have already started [porting to Raspberry Pi 1](https://github.com/embox/embox/issues/705), you may checkout current progress as shown on [corresponding wiki page](https://github.com/embox/embox/wiki/Running-Embox-on-QEMU-emulated-Raspberry-Pi).
 Currently Embox lacks of driver for [ethernet card](https://github.com/embox/embox/issues/704) which is usb-net device, so [usb-driver](https://github.com/embox/embox/issues/827) should be implemented too.
 ### Related issues
