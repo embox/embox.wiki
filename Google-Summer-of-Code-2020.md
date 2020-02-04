@@ -1,16 +1,136 @@
+# Ideas list
+## Porting to Raspberry Pi.
+We have already started [porting to Raspberry Pi 1](https://github.com/embox/embox/issues/705), you may checkout current progress as shown on [corresponding wiki page](https://github.com/embox/embox/wiki/Running-Embox-on-QEMU-emulated-Raspberry-Pi).
+Currently Embox lacks of driver for [ethernet card](https://github.com/embox/embox/issues/704) which is usb-net device, so [usb-driver](https://github.com/embox/embox/issues/827) should be implemented too.
+### Related issues
+https://github.com/embox/embox/issues/827
 
-## Platforms support
-### Raspberry Pi
-#### Description
-#### Requirements
-#### Related issues
+### Requirements
+C, general knowledge of computer architecture, reading specifications
 
-### PowerPC
-#### Description
-#### Requirements
-#### Related issues
+### Skill level
+Intermediate
 
-### USB host driver for STM32
-#### Description
-#### Requirements
-#### Related issues
+
+
+## Power PC
+
+Embox partially supports ML507 platform. However, [MMU module](https://github.com/embox/embox/issues/706) is not implemented. [Ethernet driver](https://github.com/embox/embox/issues/707) is not implemented as well.
+
+We expect following results:
+* MMU module working in simple 1-1 mapping mode
+* Support for any ethernet card available for PowerPC QEMU.
+
+### Related issues
+https://github.com/embox/embox/issues/707
+https://github.com/embox/embox/issues/706
+
+### Requirements
+C, understanding basic concepts of virtual memory, reading specifications
+
+### Skill level
+Intermediate
+
+
+
+
+## SPARC net card driver
+Embox supports Leon CPU, currently it's the only supported processor for SPARC. QEMU doesn't provide any net driver. You should choose another SPARC platform which has an ethernet driver and add support for it.
+
+### Requirements
+C, reading specifications
+
+### Skill level
+Intermediate
+
+
+
+## MIPS MMU
+Embox supports MIPS32 architecture (mipssim platform for qemu-system-mips). You should implement the MMU module for MIPS.
+
+### Requirements
+C, understanding basic concepts of virtual memory, reading specifications
+
+### Skill level
+Intermediate
+
+
+
+## USB host driver for STM32
+
+Implement USB host driver for one of STM32 development boards (e.g. STM32F4-Discovery or STM32F7-Discovery) boards and integrate it into the Embox USB stack.
+
+Suggested steps for this task will be:
+* Learn how to use QEMU to pass through the host USB devices to Embox
+* Implement USB host driver for STM32
+* Make a plugged USB flash drive to appear in `lsusb` 
+* Make sure that flash drive functionals normally as a block device
+
+As a result it should be possible to use USB devices with STM32 boards.
+
+### Requirements
+C, reading specifications, reading other's code, having access to STM32 development boards
+
+### Skill level
+Intermediate, advance
+
+## QT 5
+Embox supports QT 4.8.3 and there are some examples for QEMU and [STM32F7](https://github.com/embox/embox/wiki/Qt-on-STM32). However, this version is a bit outdated and it would be nice to have a newer version of QT. To port QT 5 it's necessary to examine and improve current QPA (QT Platform Abstraction) implementation for QT 4, which enables QT applications on Embox. Another thing to do is improving `emboxfb` plugin, which allows QT to access Embox frame buffer. There will be three major milestones for this task:
+* Running QT 4.8.3 with some plugins
+* Write scripts and config files to integrate QT5. During this step it will become clear what exactly do you need to do with QPA
+* Adopting `vnc` and `fb` plugins for QT5
+
+As a result, there would be some examples for QT5 running on ARM QEMU with `fb` and `vnc` plugins.
+
+### Requirements
+C, reading other's code
+
+### Skill level
+Beginner, intermediate
+
+## GDB server
+Some development boards do not have on-board debugger, so it would be great to have a gdb server in Embox. Implementation of gdb server for hardware can be difficult, so it's recommended to start with QEMU. QEMU already has its own gdb server, and Embox can be debugged as it is described [here](https://github.com/embox/embox#debugging). But for this task it is required to implement the gdb server as a module inside Embox kernel. Probably, gdb server will be a process which communicates with GDB client through one of the available protocols (uart, ethernet). 
+
+Probable milestones for this task will be:
+
+* Learn about `gdb client <-> gdb server` communication on Linux: at first, how to `set breakpoint` for example,  using `BKPT` instruction in memory
+* Implement corresponding set of gdb server features for Embox
+* An interface of gdb server in Embox will be finally created
+
+As result, we will have in Embox gdb server, breakpoints, memory reading, and step into. You can connect to it through usual GDB client, and execute:
+```
+(gdb) tar extended-remote :3333
+(gdb) b kernel_start
+(gdb) continue
+(gdb) info registers
+```
+
+### Requirements
+C, basic assembly language, reading other's code 
+
+### Skill level
+Advanced
+
+## MPU subsystem
+MPU (Memory Protection Unit) allows to protect some memory regions from read, write or execution. It's less complex than MMU (Memory Management Unit) and doesn't support address spaces. MPU is mostly used in low-power hardware, for example, in STM32 chips. 
+
+At first you may implement MPU for one of ARMv7-M QEMU platforms as Embox supports this architecture. If you have corresponding development board too (for example, STM32F4-Discovery or STM32F7-Discovery), you can skip QEMU and implement a driver for hardware MPU module.
+
+With created MPU mechanics you should create the interface for stack protection.
+
+### Requirements
+C, reading other's code
+
+### Skill level
+Beginner, intermediate
+
+
+## Memory profiling
+
+One of the significant OS features is memory management. It's especially important for real-time and resource constrained systems where additional limitations (like fixed time memory allocation) take place. For large systems like Linux there are profilers like `Valgrind`, but such heavy tools are not available for small microcontrollers. It would be useful to have a very simple memory profiler which can obtain runtime memory map, object time allocation, free memory etc. Specifically, there are several memory management algorithms in Embox: `malloc()` implementations, pools for static object allocation. These modules maintain their own information about objects, so we should get this information, aggregate it and then show the result to a user.
+
+### Requirements
+C, reading other's code
+
+### Skill level
+Beginner, intermediate
