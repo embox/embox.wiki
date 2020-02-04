@@ -1,14 +1,13 @@
-# Ideas list
 ## Porting to Raspberry Pi
 We have already started [porting to Raspberry Pi 1](https://github.com/embox/embox/issues/705), you may checkout current progress as shown on [corresponding wiki page](https://github.com/embox/embox/wiki/Running-Embox-on-QEMU-emulated-Raspberry-Pi).
 Currently Embox lacks of driver for [ethernet card](https://github.com/embox/embox/issues/704) which is usb-net device, so [usb-driver](https://github.com/embox/embox/issues/827) should be implemented too.
-### Related issues
+#### Related issues
 https://github.com/embox/embox/issues/827
 
-### Requirements
+#### Requirements
 C, general knowledge of computer architecture, reading specifications
 
-### Skill level
+#### Skill level
 Intermediate
 
 
@@ -21,14 +20,14 @@ We expect following results:
 * MMU module working in simple 1-1 mapping mode
 * Support for any ethernet card available for PowerPC QEMU.
 
-### Related issues
-https://github.com/embox/embox/issues/707
-https://github.com/embox/embox/issues/706
+#### Related issues
+* https://github.com/embox/embox/issues/707
+* https://github.com/embox/embox/issues/706
 
-### Requirements
+#### Requirements
 C, understanding basic concepts of virtual memory, reading specifications
 
-### Skill level
+#### Skill level
 Intermediate
 
 
@@ -37,10 +36,10 @@ Intermediate
 ## SPARC net card driver
 Embox supports Leon CPU, currently it's the only supported processor for SPARC. QEMU doesn't provide any net driver. You should choose another SPARC platform which has an ethernet driver and add support for it.
 
-### Requirements
+#### Requirements
 C, reading specifications
 
-### Skill level
+#### Skill level
 Intermediate
 
 
@@ -48,10 +47,10 @@ Intermediate
 ## MIPS MMU
 Embox supports MIPS32 architecture (mipssim platform for qemu-system-mips). You should implement the MMU module for MIPS.
 
-### Requirements
+#### Requirements
 C, understanding basic concepts of virtual memory, reading specifications
 
-### Skill level
+#### Skill level
 Intermediate
 
 
@@ -68,10 +67,10 @@ Suggested steps for this task will be:
 
 As a result it should be possible to use USB devices with STM32 boards.
 
-### Requirements
+#### Requirements
 C, reading specifications, reading other's code, having access to STM32 development boards
 
-### Skill level
+#### Skill level
 Intermediate, advance
 
 ## QT 5
@@ -82,10 +81,10 @@ Embox supports QT 4.8.3 and there are some examples for QEMU and [STM32F7](https
 
 As a result, there would be some examples for QT5 running on ARM QEMU with `fb` and `vnc` plugins.
 
-### Requirements
+#### Requirements
 C, reading other's code
 
-### Skill level
+#### Skill level
 Beginner, intermediate
 
 ## GDB server
@@ -105,10 +104,10 @@ As result, we will have in Embox gdb server, breakpoints, memory reading, and st
 (gdb) info registers
 ```
 
-### Requirements
+#### Requirements
 C, basic assembly language, reading other's code 
 
-### Skill level
+#### Skill level
 Advanced
 
 ## MPU subsystem
@@ -118,10 +117,10 @@ At first you may implement MPU for one of ARMv7-M QEMU platforms as Embox suppor
 
 With created MPU mechanics you should create the interface for stack protection.
 
-### Requirements
+#### Requirements
 C, reading other's code
 
-### Skill level
+#### Skill level
 Beginner, intermediate
 
 
@@ -129,8 +128,8 @@ Beginner, intermediate
 
 One of the significant OS features is memory management. It's especially important for real-time and resource constrained systems where additional limitations (like fixed time memory allocation) take place. For large systems like Linux there are profilers like `Valgrind`, but such heavy tools are not available for small microcontrollers. It would be useful to have a very simple memory profiler which can obtain runtime memory map, object time allocation, free memory etc. Specifically, there are several memory management algorithms in Embox: `malloc()` implementations, pools for static object allocation. These modules maintain their own information about objects, so we should get this information, aggregate it and then show the result to a user.
 
-### Requirements
+#### Requirements
 C, reading other's code
 
-### Skill level
+#### Skill level
 Beginner, intermediate
