@@ -88,14 +88,14 @@ Suggested steps for this task will be:
 
 As a result, it should be possible to use USB devices with STM32 boards.
 
-#### Mentor
-Alexander Kalmuk (alexkalmuk[at]gmail.com)
-
 #### Requirements
 C, reading specifications, reading other's code, having access to STM32 development boards
 
 #### Skill level
 Intermediate, advance
+
+#### Mentor
+Alexander Kalmuk (alexkalmuk[at]gmail.com)
 
 ## QT 5
 Embox supports QT 4.8.3 and there are some examples for QEMU and [STM32F7](https://github.com/embox/embox/wiki/Qt-on-STM32). However, this version is a bit outdated and it would be nice to have a newer version of QT. To port QT 5 it's necessary to examine and improve current QPA (QT Platform Abstraction) implementation for QT 4, which enables QT applications on Embox. Another thing to do is improving `emboxfb` plugin, which allows QT to access Embox frame buffer. There will be three major milestones for this task:
@@ -138,7 +138,9 @@ C, basic assembly language, reading other's code
 Advanced
 
 #### Mentors
-Alexander Kalmuk (alexkalmuk[at]gmail.com), Denis Deryugin (deryugin.denis[at]gmail.com)
+Alexander Kalmuk (alexkalmuk[at]gmail.com),
+
+Denis Deryugin (deryugin.denis[at]gmail.com)
 
 ## MPU subsystem
 MPU (Memory Protection Unit) allows to protect some memory regions from read, write or execution. It's less complex than MMU (Memory Management Unit) and doesn't support address spaces. MPU is mostly used in low-power hardware, for example, in STM32 chips. 
