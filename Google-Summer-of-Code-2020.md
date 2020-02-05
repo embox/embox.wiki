@@ -20,14 +20,14 @@ Currently, Embox lacks of driver for [ethernet card](https://github.com/embox/em
 * [usb-driver](https://github.com/embox/embox/issues/827)
 * [ethernet card](https://github.com/embox/embox/issues/704)
 
-
 #### Requirements
 C, general knowledge of computer architecture, reading specifications
 
 #### Skill level
 Intermediate
 
-
+#### Mentor
+Anton Bondarev (anton.bondarev2310[at]gmail.com)
 
 ## Power PC
 
@@ -47,7 +47,8 @@ C, understanding basic concepts of virtual memory, reading specifications
 #### Skill level
 Intermediate
 
-
+#### Mentor
+Anton Bondarev (anton.bondarev2310[at]gmail.com)
 
 
 ## SPARC net card driver
@@ -59,7 +60,8 @@ C, reading specifications
 #### Skill level
 Intermediate
 
-
+#### Mentor
+Anton Bondarev (anton.bondarev2310[at]gmail.com)
 
 ## MIPS MMU
 Embox supports MIPS32 architecture (mipssim platform for qemu-system-mips). You should implement the MMU module for MIPS.
@@ -70,6 +72,8 @@ C, understanding basic concepts of virtual memory, reading specifications
 #### Skill level
 Intermediate
 
+#### Mentor
+Denis Deryugin (deryugin.denis[at]gmail.com)
 
 
 ## USB host driver for STM32
@@ -83,6 +87,9 @@ Suggested steps for this task will be:
 * Make sure that flash drive functionals normally as a block device
 
 As a result, it should be possible to use USB devices with STM32 boards.
+
+#### Mentor
+Alexander Kalmuk (alexkalmuk[at]gmail.com)
 
 #### Requirements
 C, reading specifications, reading other's code, having access to STM32 development boards
@@ -103,6 +110,9 @@ C, reading other's code
 
 #### Skill level
 Beginner, intermediate
+
+#### Mentor
+Anton Bondarev (anton.bondarev2310[at]gmail.com)
 
 ## GDB server
 Some development boards do not have an on-board debugger, so it would be great to have a gdb server in Embox. Implementation of gdb server for hardware can be difficult, so it's recommended to start with QEMU. QEMU already has its own gdb server, and Embox can be debugged as it is described [here](https://github.com/embox/embox#debugging). But for this task, it is required to implement the gdb server as a module inside Embox kernel. Probably, gdb server will be a process which communicates with GDB client through one of the available protocols (uart, ethernet). 
@@ -127,6 +137,9 @@ C, basic assembly language, reading other's code
 #### Skill level
 Advanced
 
+#### Mentors
+Alexander Kalmuk (alexkalmuk[at]gmail.com), Denis Deryugin (deryugin.denis[at]gmail.com)
+
 ## MPU subsystem
 MPU (Memory Protection Unit) allows to protect some memory regions from read, write or execution. It's less complex than MMU (Memory Management Unit) and doesn't support address spaces. MPU is mostly used in low-power hardware, for example, in STM32 chips. 
 
@@ -140,6 +153,8 @@ C, reading other's code
 #### Skill level
 Beginner, intermediate
 
+#### Mentor
+Alexander Kalmuk (alexkalmuk[at]gmail.com)
 
 ## Memory profiling
 
@@ -150,3 +165,6 @@ C, reading other's code
 
 #### Skill level
 Beginner, intermediate
+
+#### Mentor
+Denis Deryugin (deryugin.denis[at]gmail.com)
