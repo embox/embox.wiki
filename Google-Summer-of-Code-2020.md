@@ -1,9 +1,19 @@
+# Introduction
+
+# Mentors list
+
+* Anton Bondarev (anton.bondarev2310[at]gmail.com)
+* Alex Kalmuk 
+
 # Ideas list
 ## Porting to Raspberry Pi
-We have already started [porting to Raspberry Pi](https://github.com/embox/embox/issues/705), you may checkout current progress as shown on [corresponding wiki page](https://github.com/embox/embox/wiki/Running-Embox-on-QEMU-emulated-Raspberry-Pi).
-Currently Embox lacks of driver for [ethernet card](https://github.com/embox/embox/issues/704) which is usb-net device, so [usb-driver](https://github.com/embox/embox/issues/827) should be implemented too.
+We have already started [porting to Raspberry Pi](https://github.com/embox/embox/issues/705), you may check out current progress as shown on [corresponding wiki page](https://github.com/embox/embox/wiki/Running-Embox-on-QEMU-emulated-Raspberry-Pi).
+Currently Embox lacks of driver for [ethernet card](https://github.com/embox/embox/issues/704) which is usb-net device, so [usb-driver](https://github.com/embox/embox/issues/827) have to be implemented too.
 #### Related issues
-https://github.com/embox/embox/issues/827
+* [porting to Raspberry Pi](https://github.com/embox/embox/issues/705)
+* [usb-driver](https://github.com/embox/embox/issues/827)
+* [ethernet card](https://github.com/embox/embox/issues/704)
+
 
 #### Requirements
 C, general knowledge of computer architecture, reading specifications
