@@ -3,7 +3,8 @@
 # Mentors list
 
 * Anton Bondarev (anton.bondarev2310[at]gmail.com)
-* Alex Kalmuk 
+* Alexander Kalmuk (alexkalmuk[at]gmail.com)
+* Denis Deryugin (deryugin.denis[at]gmail.com)
 
 # Ideas list
 ## Porting to Raspberry Pi
