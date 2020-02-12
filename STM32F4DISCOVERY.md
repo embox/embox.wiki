@@ -9,6 +9,10 @@ The board has integrated debugger that allows to program it with single USB-A-US
  ```
  $ sudo openocd -f /usr/share/openocd/scripts/board/stm32f4discovery.cfg
  ```
+  If it doesn't works (probably your stm32f4-discovery board is `STM32F407G-DISK1`):
+ ```
+ $ sudo openocd -f /usr/share/openocd/scripts/board/stm32f429disc1.cfg
+ ```
  * Load Embox with usual gdb commands
  ```
  $ arm-none-eabi-gdb build/base/bin/embox
