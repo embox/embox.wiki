@@ -1,4 +1,4 @@
-<img src="https://github.com/embox/embox/wiki/images/platforms/mips-qemu.jpg" width="320" height="240" align="right">
+<img src="https://github.com/embox/embox/wiki/images/platforms/mips-qemu.png" width="320" height="240" align="right">
 
 ### Description
 Embox run on 'qemu-system-mips' 'mipssim' machine by default. 'mips/qemu' template contains network with 'mipsnet' netcard.
