@@ -37,7 +37,7 @@
   * [[Platform Bifferboard]]
   * [[Platform PC]]
 * MIPS
-  * [[QEMU MIPS simulator]]
+  * [[QEMU MIPS emulator]]
   * [[Platform duinomite]]
 * RISC-V
   * [[QEMU RISC-V simulator]]
