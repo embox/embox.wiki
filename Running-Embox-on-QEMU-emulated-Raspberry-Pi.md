@@ -5,7 +5,7 @@ In order to emulate the Raspberry Pi on QEMU you need a patched version of the e
     cd qemu
     git submodule update --init pixman
     git submodule update --init dtc
-    ./configure --target-list=arm-softmmu,arm-linux-user,armeb-linux-user --enable-sdl --disable-werror 
+    ./configure --target-list=arm-softmmu,arm-linux-user,armeb-linux-user --disable-werror 
     make
 ```
 Of course, you are free to use `configure` options to install QEMU wherever you want in your filesystem.
