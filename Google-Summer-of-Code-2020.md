@@ -1,9 +1,14 @@
 # Introduction
 This page is for students who want to take part in Embox GSoC initiative. 
 
-Tell us a bit about yourself: your name, education, GitHub account, e-mail address and other contacts.
+1. Tell us a bit about yourself: your name, education, GitHub account, e-mail address and other contacts.
+  Why are you interested in Embox project? What do you want to achieve during GSoC? You may pick a topic from 
+  ideas list or come up with your own ideas!
+2. Build and run Embox project on QEMU emulator (for example, `arm/qemu` template).
+3. Select one of the [issues](https://github.com/embox/embox/issues) labeled with `first good issue`, which you would like to solve. It is required to make you feel more comfortable in the project. Then discuss the selected issue with one or more mentors (in telegram or email). After discussing you can start to work on the issue.
 
-Why are you interested in Embox project? What do you want to achieve during GSoC? You may pick a topic from ideas list or come up with your own ideas!
+   _We will announce the good first issues list in the next few days._
+4. After the first good issue will be completed you can start discussing your GSOC task listed below with your mentor(s).
 
 # Mentors list
 
