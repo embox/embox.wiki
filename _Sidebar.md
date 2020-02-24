@@ -10,6 +10,7 @@
     * [[Contributing: PR checklist]]
 * [[Code Style]]
 * [[Autotest]]
+* [[Embox on QEMU emulator]]
 
 ### Subsystems
 * [[Flash devices]]
@@ -21,6 +22,7 @@
 
 ### [[Supported platforms]]
 * ARM
+  * [[QEMU ARM emulator]]
   * Raspberry Pi
     * [[Running Embox on QEMU emulated Raspberry Pi]]
   * [[STM32 MCU Eval Tools]]
@@ -32,7 +34,7 @@
     * [[STM32L4DISCOVERY]]
   * [[Platform BeagleBoard]]
 * x86
-  * [[QEMU x86 simulator]]
+  * [[QEMU x86 emulator]]
   * [[Bochs simulator]]
   * [[Platform Bifferboard]]
   * [[Platform PC]]
@@ -40,7 +42,7 @@
   * [[QEMU MIPS emulator]]
   * [[Platform duinomite]]
 * RISC-V
-  * [[QEMU RISC-V simulator]]
+  * [[QEMU RISC-V emulator]]
 * [[Porting to a new architecture]]
 
 ### Examples
