@@ -48,7 +48,7 @@ After running that QEMU waits for a connection from a gdb-client. Run gdb in the
 ```
 $ gdb ./build/base/bin/embox
 ...
-(gdb) target extended-remote :1234
+(gdb) target remote :1234
 (gdb) continue
 ```
 The system starts to load.
