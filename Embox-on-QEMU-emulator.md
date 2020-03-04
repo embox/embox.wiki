@@ -38,3 +38,19 @@ You should check support or not the script your template (hardware in the templa
 ```
   http://10.0.2.16
 ```
+
+### Debugging
+You can use the same script with *-s -S -no-kvm* flags for debugging:
+```
+$ sudo ./scripts/qemu/auto_qemu -s -S -no-kvm
+```
+After running that QEMU waits for a connection from a gdb-client. Run gdb in the other terminal:
+```
+$ gdb ./build/base/bin/embox
+...
+(gdb) target extended-remote :1234
+(gdb) continue
+```
+The system starts to load.
+
+At any moment in gdb terminal you can type <kbd>ctrl + C</kbd> and see the stack of the current thread (`backtrace`) or set breakpoints (`break <function name>`, `break <file name>:<line number>`).
