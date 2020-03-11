@@ -21,32 +21,32 @@ In this tutorial we will install server on Ubuntu 16.04:
    important points:
 
 ```
-[global] section : server settings
+[global] section ; server settings
          
-server string = %h server (Samba, Ubuntu) : name of your server, %h is the Internet hostname that Samba is running on
+server string = %h server (Samba, Ubuntu) ; name of your server, %h is the Internet hostname that Samba is running on
          
-log file = /var/log/samba/log.%m : the path to the log file where the server logs will be written, %m the NetBIOS name 
+log file = /var/log/samba/log.%m ; the path to the log file where the server logs will be written, %m the NetBIOS name 
 of the client machine
 
-log level = 5 : log level, the higher the more information will be in the log file
+log level = 5 ; log level, the higher the more information will be in the log file
 
-: here we create share and describe its parameters
-[Public] : name of the share
+; here we create share and describe its parameters
+[Public] ; name of the share
 
-comment = Public Stuff : this is a text box that appears next to the share when the client makes requests to the server
+comment = Public Stuff ; this is a text box that appears next to the share when the client makes requests to the server
 
-path = /var/cifs_test/ : path to the share on the server
+path = /var/cifs_test/ ; path to the share on the server
 
-: the client can make changes on the server(default read only yes) 
+; the client can make changes on the server(default read only yes) 
 read only = no
 
-: this setting determines whether the share will appear in the list of available shares in the network environment and in the view list.
+; this setting determines whether the share will appear in the list of available shares in the network environment and in the view list.
 browseable = yes
 
-: this option allows you to "turn off" the service, if available = no, all attempts to connect to the service will fail
+; this option allows you to "turn off" the service, if available = no, all attempts to connect to the service will fail
 available = yes
 
-: if this option is set to yes on the share, no password is required to connect to the share
+; if this option is set to yes on the share, no password is required to connect to the share
 guest ok = yes
 ```
     
