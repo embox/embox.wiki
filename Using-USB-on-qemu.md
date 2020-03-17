@@ -36,7 +36,7 @@ Stop qemu and in host shell:
 
 `$ rmdir tmp`
 
-### USB hubs
+#### USB hubs
 
 You can try USB hub with `./scripts/qemu/auto_qemu_with_usb_hub` (only OHCI hubs supported in QEMU). All the things will be working like with `./scripts/qemu/auto_qemu_with_usb_storage`, but additional hub device appears.
 
