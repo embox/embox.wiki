@@ -18,7 +18,7 @@ This page is for students who want to take part in Embox GSoC initiative.
 ### About proposals
 
 * We do not have strict requirements about your proposals and do not provide any template. You are free to prepare your proposal in the form you like, but please pay attention to general recommendations first - https://google.github.io/gsocguides/student/writing-a-proposal. You should make sure your proposal contains all fields suggested by https://google.github.io/gsocguides/student/writing-a-proposal#elements-of-a-quality-proposal before submitting your proposal.
-* We will ask all students to complete "good first issue" as stated in [Introduction](https://github.com/embox/embox/wiki/Google-Summer-of-Code-2020#introduction) above if you have not done yet. In case if you did not completed "good first issue" your proposal most likely will be rejected.
+* We ask all students to complete "good first issue" as stated in [Introduction](https://github.com/embox/embox/wiki/Google-Summer-of-Code-2020#introduction) above if you have not done yet. In case if you did not completed "good first issue" your proposal most likely will be rejected.
 
 # Mentors list
 
