@@ -9,7 +9,7 @@
 
  ```
  $ arm-none-eabi-gdb build/base/bin/embox
- (gdb) target extended-remote :3333
+ (gdb) target remote :3333
  (gdb) monitor reset halt
  (gdb) load
  ```

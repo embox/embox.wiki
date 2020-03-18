@@ -21,7 +21,7 @@ You can run and test Embox after a few quite simple steps.
  * Load Embox with usual gdb commands
  ```
  $ arm-none-eabi-gdb build/base/bin/embox
- (gdb) target extended-remote :3333
+ (gdb) target remote :3333
  (gdb) monitor halt
  (gdb) load
  (gdb) monitor reset

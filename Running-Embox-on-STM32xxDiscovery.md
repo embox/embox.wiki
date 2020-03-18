@@ -16,7 +16,7 @@ The board has integrated debugger that allows to program it with single USB-A-US
 
  ```
  $ arm-none-eabi-gdb build/base/bin/embox
- (gdb) target extended-remote :3333
+ (gdb) target remote :3333
  (gdb) monitor halt
  (gdb) load
  (gdb) monitor reset

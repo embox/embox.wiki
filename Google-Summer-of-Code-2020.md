@@ -140,7 +140,7 @@ Probable milestones for this task will be:
 
 As result, we will have in Embox gdb server, breakpoints, memory reading, and step into. You can connect to it through usual GDB client, and execute:
 ```
-(gdb) tar extended-remote :3333
+(gdb) tar remote :3333
 (gdb) b kernel_start
 (gdb) continue
 (gdb) info registers
