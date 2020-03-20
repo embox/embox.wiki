@@ -21,9 +21,9 @@ More information on the patched version of QEMU for emulating RPi can be found a
 * [Raspberry Pi Bare Bones - Testing your operating system (QEMU)](http://wiki.osdev.org/Raspberry_Pi_Bare_Bones#Testing_your_operating_system_.28QEMU.29)
 
 #### Building Embox for QEMU
-There is a special `arm/raspi` configuration template for Raspberry Pi. So first of all, preload it with:
+There is a special `confload-arm/rpi1-model-b` configuration template for Raspberry Pi. So first of all, preload it with:
 ```
-    make confload-arm/raspi
+    make confload-arm/rpi1-model-b
 ```
 After that build the kernel using the following command:
 ```
@@ -45,7 +45,7 @@ Once you have built the kernel you are ready to run it on QEMU. Just type on the
     * Install to SD card - `dd bs=4M if=2020-02-13-raspbian-buster-lite.img of=/dev/sdX conv=fsync`. More information about how to write the image to your SD card is available [here](https://www.raspberrypi.org/documentation/installation/installing-images/linux.md).
 2. Compile Embox.
     ```
-    make confload-arm/raspi
+    make confload-arm/rpi1-model-b
     ```
      And build the kernel using the following command:
     ```
