@@ -1,6 +1,6 @@
 We support the following platforms:
 
-* [QEMU](https://github.com/embox/embox/wiki/Running-Embox-on-Raspberry-Pi#running-on-qemu)
+* [QEMU](https://github.com/embox/embox/wiki/Raspberry-Pi#running-on-qemu)
 * [Raspberry Pi model B rev 2.0](https://github.com/embox/embox/wiki/Running-Embox-on-Raspberry-Pi#running-on-raspberry-pi-model-b-rev-20-rpi1)
 
 ## Running on QEMU
