@@ -1,7 +1,7 @@
 We support the following platforms:
 
 * [QEMU](https://github.com/embox/embox/wiki/Raspberry-Pi#running-on-qemu)
-* [Raspberry Pi model B rev 2.0](https://github.com/embox/embox/wiki/Running-Embox-on-Raspberry-Pi#running-on-raspberry-pi-model-b-rev-20-rpi1)
+* [Raspberry Pi model B rev 2.0](https://github.com/embox/embox/wiki/Raspberry-Pi#running-on-raspberry-pi-model-b-rev-20-rpi1)
 
 ## Running on QEMU
 In order to emulate the Raspberry Pi on QEMU you need a patched version of the emulator that supports the RPi machine. This patched version has been developed by Torlus and can be downloaded and installed with the following commands:
