@@ -29,3 +29,59 @@ Once you have built the kernel you are ready to run it on QEMU. Just type on the
 ```
     <qemu-built-dir>/arm-softmmu/qemu-system-arm -kernel build/base/bin/embox  -M raspi -m 256 -no-reboot -serial stdio
 ```
+
+## Running on Raspberry Pi Model B rev 2.0 (Rpi1)
+
+https://www.vesalia.de/pic/raspberrypirs.jpg
+
+1. We will use a micro SD card to boot, so let's get the bootloader first.
+
+    * Download Raspbian Lite here https://www.raspberrypi.org/downloads/raspbian/. It is useful because you then can choose what to boot - Linux or Embox.
+    * Install to SD card - `dd bs=4M if=2020-02-13-raspbian-buster-lite.img of=/dev/sdX conv=fsync`. More information about how to write the image to your SD card is available [here](https://www.raspberrypi.org/documentation/installation/installing-images/linux.md).
+2. Compile Embox.
+    ```
+    make confload-arm/raspi
+    ```
+     And build the kernel using the following command:
+    ```
+    make
+    ```
+3. To boot Embox just copy the binary to SD card:
+    * Mount SD boot partition - `sudo mount /dev/sdX1 /mnt` (so if your SD card is `/dev/sdb` then it should be `sudo mount /dev/sdb1 /mnt`)
+    * Copy Embox kernel `sudo cp build/base/bin/embox.bin /mnt/kernel.img`
+    * Umount SD card `sudo umount /mnt`
+
+    Or like a script:
+    ```
+    #!/bin/sh
+    set -xe
+    RPI_BOOT=/dev/sdb1
+    sudo mount $RPI_BOOT /mnt
+    sudo cp build/base/bin/embox.bin /mnt/kernel.img
+    sudo umount /mnt
+    ```
+4. Now you can insert SD card to your board and power on. Embox will be loaded and `fb_direct_access` command will paint the rectangle on the screen.
+
+#### UART (optional)
+
+To see Embox output on the serial port you have to connect UART-to-USB adapter to the board first. We use RDC1-USB-UART adapter.
+
+You can find pinout here - https://elinux.org/RPi_Low-level_peripherals#P1_Header. Let's power the adapter from usb, and power RaPi from the adapter then. Connect the adapter pins:
+
+```
+RDC1      Rapi
+
+GND <---> GND
+5V  <---> 5V
+RX  <---> TXD0/GPIO14
+TX  <---> RXD0/GPIO15
+```
+
+Now you can plug your USB cable into RDC1 adapter and then plug in into your PC.
+
+Connect using minicom:
+```
+sudo minicom -d /dev/ttyUSB0
+```
+
+You will see then how Embox running.
