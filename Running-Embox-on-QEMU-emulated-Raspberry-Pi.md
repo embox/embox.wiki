@@ -88,4 +88,17 @@ Connect using minicom:
 sudo minicom -d /dev/ttyUSB0
 ```
 
-You will see then how Embox running.
+You will see Embox output:
+
+```
+Embox kernel start
+        unit: initializing embox.kernel.task.task_resource: done
+        unit: initializing embox.kernel.task.task_table: done
+ ***
+Default IO device[ttyS0]
+>export PWD=/
+>export HOME=/
+>fb_direct_access
+>tish
+root@embox:/#
+```
