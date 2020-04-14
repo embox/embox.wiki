@@ -40,6 +40,20 @@ Stop qemu and in host shell:
 
 You can try USB hub with `./scripts/qemu/auto_qemu_with_usb_hub` (only OHCI hubs supported in QEMU). All the things will be working like with `./scripts/qemu/auto_qemu_with_usb_storage`, but additional hub device appears.
 
+## USB mouse
+
+You can verify usb mouse on OHCI in the following way:
+* Add to `x86/qemu`:
+```
+    @Runlevel(1) include embox.arch.x86.boot.multiboot(video_mode_set=1, video_width=800, video_height=600, video_depth=16)
+    @Runlevel(1) include embox.driver.video.bochs
+    @Runlevel(1) include embox.driver.video.fb
+    @Runlevel(1) include embox.driver.usb.class.hid
+    @Runlevel(3) include embox.init.GraphicMode
+    include embox.cmd.testing.mouse_fb_test
+```
+* Run `./scripts/qemu/auto_qemu -device usb-mouse`
+* `mouse_fb_test usb-mouse`. Then go to qemu graphical window, press there and move your mouse.
 
 ## Using real devices
 To enable USB-device on qemu start one with following flags:
