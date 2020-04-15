@@ -50,7 +50,7 @@ You can verify usb mouse on OHCI in the following way:
     @Runlevel(1) include embox.driver.video.fb
     @Runlevel(1) include embox.driver.usb.class.hid
     @Runlevel(3) include embox.init.GraphicMode
-    include embox.cmd.testing.mouse_fb_test
+    include embox.cmd.testing.input.mouse_fb_test
 ```
 * Run `./scripts/qemu/auto_qemu -device usb-mouse`
 * `mouse_fb_test usb-mouse`. Then go to qemu graphical window, press there and move your mouse.
