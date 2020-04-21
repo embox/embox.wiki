@@ -55,6 +55,16 @@ You can verify usb mouse on OHCI in the following way:
 * Run `./scripts/qemu/auto_qemu -device usb-mouse`
 * `mouse_fb_test usb-mouse`. Then go to qemu graphical window, press there and move your mouse.
 
+## USB-NET
+
+You can use `usb-net` with qemu. Add to `x86/qemu`:
+
+```
+@Runlevel(1) include embox.driver.net.usbnet
+```
+
+Then run as usual with `./scripts/qemu/auto_qemu`.
+
 ## Using real devices
 To enable USB-device on qemu start one with following flags:
 
