@@ -63,7 +63,7 @@ You can use `usb-net` with qemu. Add to `x86/qemu`:
 @Runlevel(1) include embox.driver.net.usbnet
 ```
 
-Then run as usual with `./scripts/qemu/auto_qemu`.
+Then run as usual with `./scripts/qemu/auto_qemu`. Now you can use ping, telnet, httpd and so on.
 
 ## Using real devices
 To enable USB-device on qemu start one with following flags:
