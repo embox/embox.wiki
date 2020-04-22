@@ -1,6 +1,6 @@
 #### Running PJSIP on STM32F7Discovery
 
-Embox is able to run PJSIP on:
+Embox is able to run PJSIP on the following boards:
 * [32F746GDISCOVERY](https://www.st.com/en/evaluation-tools/32f746gdiscovery.html) board with 340 Kb RAM and 1 Mb ROM.
 * [32F769IDISCOVERY](https://www.st.com/en/evaluation-tools/32f769idiscovery.html) board with 512 Kb RAM and 2 Mb ROM.
 
