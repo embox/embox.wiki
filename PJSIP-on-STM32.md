@@ -5,7 +5,9 @@ Embox is able to run PJSIP on [STM32F7-Discovery](https://github.com/embox/embox
 Demo video  is [here](https://www.youtube.com/watch?v=W6wuEIZJf8o).
 
 ##### Configure and Build Embox
- 1. Configure Embox with `make confload-platform/pjsip/stm32f746g-discovery`.
+ 1. Configure Embox with 
+     * `make confload-platform/pjsip/stm32f746g-discovery` for [32F746GDISCOVERY](https://www.st.com/en/evaluation-tools/32f746gdiscovery.html) 
+     * `make confload-platform/pjsip/stm32f769i-discovery` for [32F769IDISCOVERY](https://www.st.com/en/evaluation-tools/32f769idiscovery.html)
  2. Set up some option for Embox modules. Open configuration file `conf/mods.config` 
      * Set up your SIP account optoins changing the following line:
        ```
