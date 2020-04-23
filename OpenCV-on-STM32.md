@@ -41,7 +41,7 @@ Brief instruction:
 
 3. Now load `tmp.bin` to QSPI memory. Refer to https://github.com/embox/embox/wiki/STM32F7DISCOVERY#loading-files-to-qspi for more details
 
-4. Use `goto` command, jump to target memory address. Target address is a second 32-bit word of the binary image (you can find it out with `mem -a 0x90000004`). For example,
+4. Use `goto` command, jump to target memory address. Target address is a second 32-bit word of the binary image (you can find it out with `mem 0x90000004`). For example,
 ```
 embox>mem 0x90000004
 0x90000004:     0x9001f393  0x9001f389  0x9001f389  0x9001f389  
