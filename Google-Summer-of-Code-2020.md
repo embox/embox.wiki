@@ -11,7 +11,7 @@ This page is for students who want to take part in Embox GSoC initiative.
      **Note**: Please pay attention to our [workflow](https://github.com/embox/embox/wiki/Contributing%3A-Git-workflow) and [code style](https://github.com/embox/embox/wiki/Code-Style) while preparing your pull request. We value quality more than speed.
                
 
-4. We will notify you about results through email (GSOC [timeline](https://summerofcode.withgoogle.com/how-it-works/#timeline): March 31, 2020 - April 27, 2020, but we will send an email to all of you with dates when results will be announced).
+4. We will notify you about results through email (GSOC [timeline](https://summerofcode.withgoogle.com/how-it-works/#timeline): March 31, 2020 - May 4, 2020, but we will send an email to all of you with dates when results will be announced).
 
 5. If you were accepted for GSOC you can start discussing your task listed below with your mentor(s).
 
