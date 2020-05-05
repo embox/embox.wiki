@@ -37,3 +37,7 @@ $ ./scripts/dialog/da14680/gdb_start.sh
 ```
 
 It starts arm-none-eabi-gdb and performs SWD initialization and board reset. Now you can work with GDB as usual.
+
+### Status
+
+* Only mem_diag is currently supported.
