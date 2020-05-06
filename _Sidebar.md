@@ -33,6 +33,7 @@
     * [[STM32L4DISCOVERY]]
   * [[Platform BeagleBoard]]
   * [[Dialog DA14680]]
+  * [[Dialog DA14695]]
 * x86
   * [[QEMU x86 emulator]]
   * [[Bochs simulator]]
