@@ -9,6 +9,9 @@ capabilities
 memory
 * 16 kB Cache SRAM with retention
 capabilities
+* 128 kB ROM (including boot ROM and
+PKI routines for Flash image
+authentication)
 
 ### Build and load Embox
 
