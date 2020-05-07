@@ -34,8 +34,8 @@ NOTE: When you flash for the first time, the basic QSPI init will be started. It
 . Using configuration:
 . Product ID: DA1469x-00
 . Product Header:
-. 	active_image_address: 0x100000
-. 	update_image_address: 0x200000
+. 	active_image_address: 0x2000
+. 	update_image_address: 0x2000
 . 	flash_name: MX25U3235F
 . 	flash_size: 4M
 . 	flash_burstcmda_reg_value: 0xa8a500eb
