@@ -37,10 +37,6 @@ NOTE: When you flash for the first time, the basic QSPI init will be started. It
 . 	active_image_address: 0x2000
 . 	update_image_address: 0x2000
 . 	flash_name: MX25U3235F
-. 	flash_size: 4M
-. 	flash_burstcmda_reg_value: 0xa8a500eb
-. 	flash_burstcmdb_reg_value: 0x66
-. 	flash_write_config_command: 0x1 0x40 0x7
 ```
 
 ### Debugging
