@@ -28,6 +28,21 @@ $ make
 $ ./scripts/dialog/da14695/flash_qspi.sh
 ```
 
+NOTE: When you flash for the first time, the basic QSPI init will be started. It will ask to specify flash name, active_image_address and update_image_address. It's an example config:
+
+```
+. Using configuration:
+. Product ID: DA1469x-00
+. Product Header:
+. 	active_image_address: 0x100000
+. 	update_image_address: 0x200000
+. 	flash_name: MX25U3235F
+. 	flash_size: 4M
+. 	flash_burstcmda_reg_value: 0xa8a500eb
+. 	flash_burstcmdb_reg_value: 0x66
+. 	flash_write_config_command: 0x1 0x40 0x7
+```
+
 ### Debugging
 
 1. Start Segger JLink GDB server:
