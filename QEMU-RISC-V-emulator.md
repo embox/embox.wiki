@@ -20,7 +20,7 @@ setup PATH enviroment
 ## Get QEMU
 
 ### Build
-`wget https://download.qemu.org/qemu-4.1.0.tar.xz`
+`wget https://download.qemu.org/qemu-4.2.0.tar.xz`
 
 And configure as described on [QEMU wiki page](https://wiki.qemu.org/Documentation/Platforms/RISCV)
 
