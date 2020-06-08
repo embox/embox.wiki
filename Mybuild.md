@@ -39,7 +39,7 @@ configuration Main {
     include HelloWorld
 }
 ```
- Configuration files are named *`*.config`*.
+ Configuration file is named `mods.config`*.
 </td></tr></table>
 
 Both files are regular text files (no XML!) that can be edited in any text editor. There is also a [[Install Mybuild Eclipse Plugin plug-in]] for Eclipse IDE, which provides rich editing facilities including syntax highlighting, content proposals, more powerful error reporting and so on.

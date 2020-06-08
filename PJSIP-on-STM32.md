@@ -10,7 +10,7 @@ Demo video  is [here](https://www.youtube.com/watch?v=W6wuEIZJf8o).
  1. Configure Embox with 
      * `make confload-platform/pjsip/stm32f746g-discovery` for 32F746GDISCOVERY.
      * `make confload-platform/pjsip/stm32f769i-discovery` for 32F769IDISCOVERY.
- 2. Set up some options for Embox modules. Open configuration file `conf/mods.config` 
+ 2. Set up some options for Embox modules. Open configuration file `conf/mods.conf` 
      * Set up your SIP account optoins changing the following line:
        ```
         include platform.pjsip.cmd.simple_pjsua_imported(
@@ -66,5 +66,5 @@ Insert speakers to CN10 out and speak to the MEMS microphones (Micro Left and Mi
 # ping google.com
 ```
 
-If ping doesn't work, then check your conf/mods.config and check if `include embox.net.lib.dns_fixed(nameserver="192.168.0.1")` has correct nameserver.
+If ping doesn't work, then check your conf/mods.conf and check if `include embox.net.lib.dns_fixed(nameserver="192.168.0.1")` has correct nameserver.
 * If you connected to SIP server but doesn't hear anything, please make sure Audio can be recorded and played well on your board, the tutorial is [here](https://github.com/embox/embox/wiki/AUDIO-on-STM32).
