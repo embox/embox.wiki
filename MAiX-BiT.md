@@ -17,7 +17,7 @@ $ kflash -p /dev/tty<XXX> firmware.bin
 ```
 
 When you connect Maix bit to PC, two serial port will appear.
-One of them is the K210 and the other is ESP32 module.
+One of them is the K210 port.
 You need to specify the K210 port.
 
 E.g.
