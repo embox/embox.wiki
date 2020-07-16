@@ -31,6 +31,7 @@
     * [[STM32F4DISCOVERY]]
     * [[STM32F7DISCOVERY]]
     * [[STM32L4DISCOVERY]]
+    * [[NUCLEO L476RG]]
   * [[Platform BeagleBoard]]
   * [[Dialog DA14680]]
   * [[Dialog DA14695]]
