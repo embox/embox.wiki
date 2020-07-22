@@ -22,6 +22,8 @@ $ make confload-arm/da14695
 $ make
 ```
 
+NOTE: During this stage, you will be asked to download Dialog SDK and SEGGER RTT.
+
 2. Flash resulting binary to DA14695 QSPI flash memory:
 
 ```
