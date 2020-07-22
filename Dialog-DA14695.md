@@ -2,7 +2,7 @@
 Cortex-M33 and features Bluetooth 5.1.
 
 Memories:
-* 32 Mbit FLASH memory
+* 32 Mbit FLASH memory (QSPI)
 * 512 kB Data SRAM with retention
 capabilities
 * 4 kB One-Time-Programmable (OTP)
