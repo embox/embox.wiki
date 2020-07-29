@@ -2,7 +2,9 @@
 
 [MAix BiT](https://www.seeedstudio.com/Sipeed-MAix-BiT-for-RISC-V-AI-IoT-p-2872.html) is based on Kendryte K210 microcontroller (RISCV64 dual core SoC).
 
-## how to flash and run
+<img src="https://raw.githubusercontent.com/SeeedDocument/Outsourcing/master/Sipeed%20Pic/Sipeed-Bit-intro.jpg" width="500" align="right">
+
+## how to flash
 
 - Install [kflash](https://github.com/kendryte/kflash.py)
 ```sh
@@ -12,8 +14,7 @@ $ sudo pip3 install kflash
 - flash binary
 
 ```sh
-$ objcopy --input-target=elf64-little --output-target=binary firmware.elf firmware.bin
-$ kflash -p /dev/tty<XXX> firmware.bin
+$ kflash -p /dev/tty<XXX> build/base/bin/embox.bin
 ```
 
 When you connect Maix bit to PC, two serial port will appear.
@@ -24,5 +25,5 @@ E.g.
 ```sh
 $ ls /dev/ttyUSB*
 /dev/ttyUSB0  /dev/ttyUSB1
-$ kflash -p /dev/ttyUSB0 firmware.bin
+$ kflash -p /dev/ttyUSB0 build/base/bin/embox.bin
 ```
