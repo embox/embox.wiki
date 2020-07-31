@@ -2,9 +2,18 @@
 
 [MAix BiT](https://www.seeedstudio.com/Sipeed-MAix-BiT-for-RISC-V-AI-IoT-p-2872.html) is based on Kendryte K210 microcontroller (RISCV64 dual core SoC).
 
-<img src="https://raw.githubusercontent.com/SeeedDocument/Outsourcing/master/Sipeed%20Pic/Sipeed-Bit-intro.jpg" width="500" align="right">
+<img src="https://raw.githubusercontent.com/SeeedDocument/Outsourcing/master/Sipeed%20Pic/Sipeed-Bit-intro.jpg" width="400" align="right">
 
-## how to flash
+## build & flash
+
+- build
+
+Please use maixbit template(maixbit branch only now).
+
+```sh
+$ make confload-riscv64/maixbit
+$ make
+```
 
 - Install [kflash](https://github.com/kendryte/kflash.py)
 ```sh
