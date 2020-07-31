@@ -8,7 +8,7 @@
 
 - build
 
-Please use maixbit template(maixbit branch only now).
+Please use maixbit template.
 
 ```sh
 $ make confload-riscv64/maixbit
