@@ -34,5 +34,5 @@ E.g.
 ```sh
 $ ls /dev/ttyUSB*
 /dev/ttyUSB0  /dev/ttyUSB1
-$ kflash -p /dev/ttyUSB0 build/base/bin/embox.bin
+$ ./scripts/maixbit-flash.sh /dev/ttyUSB0
 ```
