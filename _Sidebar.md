@@ -45,6 +45,7 @@
   * [[Platform duinomite]]
 * RISC-V
   * [[QEMU RISC-V emulator]]
+  * [[MAiX BiT]]
 * [[Porting to a new architecture]]
 
 ### Examples
