@@ -23,12 +23,12 @@ $ sudo pip3 install kflash
 - flash binary
 
 ```sh
-$ kflash -p /dev/tty<XXX> build/base/bin/embox.bin
+$ ./scripts/maixbit-flash.sh <K210_PORT>
 ```
 
 When you connect Maix bit to PC, two serial port will appear.
 One of them is the K210 port.
-You need to specify the K210 port.
+You need to specify the K210 port(default is /dev/ttyUSB0).
 
 E.g.
 ```sh
