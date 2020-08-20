@@ -2,7 +2,7 @@
 Cortex-M33 and features Bluetooth 5.1.
 
 Memories:
-* 32 Mbit FLASH memory
+* 32 Mbit FLASH memory (QSPI)
 * 512 kB Data SRAM with retention
 capabilities
 * 4 kB One-Time-Programmable (OTP)
@@ -21,6 +21,8 @@ authentication)
 $ make confload-arm/da14695
 $ make
 ```
+
+NOTE: During this stage, you will be asked to download Dialog SDK and SEGGER RTT.
 
 2. Flash resulting binary to DA14695 QSPI flash memory:
 

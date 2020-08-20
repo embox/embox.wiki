@@ -1,4 +1,12 @@
-Embox supports some USB host controllers for QEMU: 'echi-pci' and 'ohci-pci'.  You have to add to the config file `include embox.driver.usb.hc.ehci_pci` or `include embox.driver.usb.hc.ohci_pci` to enable one of them. './scripts/qemu/auto_qemu' script recognizes it while starting and add appropriate qemu options.
+Embox supports some USB host controllers for QEMU: 
+* **echi-pci**
+* **ohci-pci**.
+
+You have to add to the config file 
+* `include embox.driver.usb.hc.ehci_pci` 
+* `include embox.driver.usb.hc.ohci_pci`
+
+respectively to enable one of them. './scripts/qemu/auto_qemu' script recognizes it while starting and adds appropriate qemu options.
 
 ## Use image as a usb-mass-storage
 If you want to enable USB storage on 'qemu' you can just call `./scripts/qemu/auto_qemu_with_usb_storage`. It creates image disk, formats one to vfat and adds it to qemu. 
@@ -36,7 +44,7 @@ Stop qemu and in host shell:
 
 `$ rmdir tmp`
 
-#### USB hubs
+## USB hubs
 
 You can try USB hub with `./scripts/qemu/auto_qemu_with_usb_hub` (only OHCI hubs supported in QEMU). All the things will be working like with `./scripts/qemu/auto_qemu_with_usb_storage`, but additional hub device appears.
 
@@ -73,3 +81,7 @@ To enable USB-device on qemu start one with following flags:
 where:
 
  _hostbus_ && _hostaddr_ - usb device place which you want to connect. You can show devices list with 'lsusb' command on the host
+
+To format usb-drive follow command:
+```sudo mkfs.msdos -n EmboxFAT -F 12 /dev/sdb 65536 -I```
+can be used
