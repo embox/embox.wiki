@@ -42,7 +42,7 @@ configuration Main {
  Configuration file is named `mods.config`*.
 </td></tr></table>
 
-Both files are regular text files (no XML!) that can be edited in any text editor. There is also a [[Install Mybuild Eclipse Plugin plug-in]] for Eclipse IDE, which provides rich editing facilities including syntax highlighting, content proposals, more powerful error reporting and so on.
+Both files are regular text files (no XML!) that can be edited in any text editor.
 
 After necessary my- and config-files are ready one can build the project typing `make`. Based on the build files Mybuild will infer what needs to be built automatically.
 
