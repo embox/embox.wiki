@@ -1,6 +1,6 @@
 # MAiX BiT
 
-[MAix BiT](https://www.seeedstudio.com/Sipeed-MAix-BiT-for-RISC-V-AI-IoT-p-2872.html) is based on Kendryte K210 microcontroller (RISCV64 dual core SoC).
+[MAiX BiT](https://www.seeedstudio.com/Sipeed-MAix-BiT-for-RISC-V-AI-IoT-p-2872.html) is based on Kendryte K210 microcontroller (RISCV64 dual core SoC).
 
 <img src="https://raw.githubusercontent.com/SeeedDocument/Outsourcing/master/Sipeed%20Pic/Sipeed-Bit-intro.jpg" width="400" align="right">
 
@@ -35,4 +35,18 @@ E.g.
 $ ls /dev/ttyUSB*
 /dev/ttyUSB0  /dev/ttyUSB1
 $ ./scripts/maixbit-flash.sh /dev/ttyUSB0
+```
+
+## GPIO
+
+GPIO driver is work in progress.
+We can use GPIO3(I/O pin 24) only now.
+
+### blink
+
+We can blink LED using `pin` command.
+
+LED connection: I/O pin24 -> LED -> GND
+```sh
+$ pin GPIO0 3 blink
 ```
