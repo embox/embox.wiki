@@ -16,6 +16,8 @@ run demo app in Embox console:
 
 ### STM32
 
+[Video with 32F746GDISCOVERY rendering widget at 60 FPS.](https://www.youtube.com/watch?v=VUN0Hqvytks)
+
 Configure
 ```
   make confload-project/nuklear/stm32f769i-discovery
