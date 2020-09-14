@@ -22,7 +22,7 @@ $ make confload-arm/da14695
 $ make
 ```
 
-NOTE: During this stage, you will be asked to download Dialog SDK and SEGGER RTT.
+NOTE1: During this stage, you will be asked to download Dialog SDK and SEGGER RTT.
 
 ### Flash
 
@@ -50,7 +50,7 @@ LABEL="smartsnippets_studio_rules_end"
 $ ./scripts/dialog/da14695/flash_qspi.sh
 ```
 
-NOTE1: When you flash for the first time, the basic QSPI init will be started. It will ask to specify flash name, active_image_address and update_image_address. It's an example config:
+NOTE2: When you flash for the first time, the basic QSPI init will be started. It will ask to specify flash name, active_image_address and update_image_address. It's an example config:
 
 ```
 . Using configuration:
