@@ -26,9 +26,9 @@ NOTE: During this stage, you will be asked to download Dialog SDK and SEGGER RTT
 
 ### Flash
 
-1. Update udev rules:
+1. Update USB rules:
 
-Create file `/etc/udev/rules.d/99-smartsnippets_studio_common_ftdi_devices.rules` wit hte following lines:
+Create file `/etc/udev/rules.d/99-smartsnippets_studio_common_ftdi_devices.rules` with the following lines:
 
 ```
 ACTION!="add", SUBSYSTEM!="usb_device", GOTO="smartsnippets_studio_rules_end"
