@@ -13,16 +13,36 @@ capabilities
 PKI routines for Flash image
 authentication)
 
-### Build and load Embox
+### Build
 
-1. Configure and build `arm/da14695` template:
+Configure and build `arm/da14695` template:
 
 ```
 $ make confload-arm/da14695
 $ make
 ```
 
-NOTE: During this stage, you will be asked to download Dialog SDK and SEGGER RTT.
+NOTE1: During this stage, you will be asked to download Dialog SDK and SEGGER RTT.
+
+### Flash
+
+1. Update USB rules:
+
+Create file `/etc/udev/rules.d/99-smartsnippets_studio_common_ftdi_devices.rules` with the following lines:
+
+```
+ACTION!="add", SUBSYSTEM!="usb_device", GOTO="smartsnippets_studio_rules_end"
+
+# Make all devices readable and writtable for all users
+ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6010", MODE="0666"
+ATTRS{idVendor}=="1366", ATTRS{idProduct}=="0101", MODE="0666"
+ATTRS{idVendor}=="1366", ATTRS{idProduct}=="0105", MODE="0666"
+ATTRS{idVendor}=="1366", ATTRS{idProduct}=="1015", MODE="0666"
+ATTRS{idVendor}=="0424", ATTRS{idProduct}=="2512", MODE="0666"
+
+# End
+LABEL="smartsnippets_studio_rules_end"
+```
 
 2. Flash resulting binary to DA14695 QSPI flash memory:
 
@@ -30,7 +50,7 @@ NOTE: During this stage, you will be asked to download Dialog SDK and SEGGER RTT
 $ ./scripts/dialog/da14695/flash_qspi.sh
 ```
 
-NOTE: When you flash for the first time, the basic QSPI init will be started. It will ask to specify flash name, active_image_address and update_image_address. It's an example config:
+NOTE2: When you flash for the first time, the basic QSPI init will be started. It will ask to specify flash name, active_image_address and update_image_address. It's an example config:
 
 ```
 . Using configuration:

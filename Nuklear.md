@@ -4,7 +4,7 @@
 
 Configure, build and run Embox
 ```
-  make confload-platform/nuklear/x86_qemu
+  make confload-project/nuklear/x86_qemu
   make
   ./scripts/qemu/auto_qemu
 ```
@@ -16,13 +16,15 @@ run demo app in Embox console:
 
 ### STM32
 
+[Video with 32F746GDISCOVERY rendering widget at 60 FPS.](https://www.youtube.com/watch?v=VUN0Hqvytks)
+
 Configure
 ```
-  make confload-platform/nuklear/stm32f769i-discovery
+  make confload-project/nuklear/stm32f769i-discovery
 ```
 or
 ```
-  make confload-platform/nuklear/stm32f746g-discovery
+  make confload-project/nuklear/stm32f746g-discovery
 ```
 
 build

@@ -8,12 +8,12 @@ Demo video  is [here](https://www.youtube.com/watch?v=W6wuEIZJf8o).
 
 ##### Configure and Build Embox
  1. Configure Embox with 
-     * `make confload-platform/pjsip/stm32f746g-discovery` for 32F746GDISCOVERY.
-     * `make confload-platform/pjsip/stm32f769i-discovery` for 32F769IDISCOVERY.
+     * `make confload-project/pjsip/stm32f746g-discovery` for 32F746GDISCOVERY.
+     * `make confload-project/pjsip/stm32f769i-discovery` for 32F769IDISCOVERY.
  2. Set up some options for Embox modules. Open configuration file `conf/mods.conf` 
      * Set up your SIP account optoins changing the following line:
        ```
-        include platform.pjsip.cmd.simple_pjsua_imported(
+        include project.pjsip.cmd.simple_pjsua_imported(
           sip_domain="server",
           sip_user="username",
           sip_passwd="password"
