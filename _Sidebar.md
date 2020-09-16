@@ -4,7 +4,7 @@
 * [[Google Summer of Code 2020]]
 ### Demos
   * [[PJSIP on STM32]]
-  * [[QT on STM32]]
+  * [[QT]]
   * [[Nuklear]]
   * [[OpenCV on STM32]]
 
