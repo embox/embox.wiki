@@ -8,7 +8,9 @@ Today Qt4.8.7 is supported in Embox. Also several hardware (and emulated) platfo
 There are some Qt standard examples ported on Embox:
 * moveblocks
 * animatedtiles
-others examples can be ported in a similar way. These examples can be launched through two Qt plugins
+* others examples can be ported in a similar way.
+
+These examples can be launched through two Qt plugins
 * VNC - standard plugin from Qt
 * emboxfb - embox framebuffer analog linuxfb plugin
 
