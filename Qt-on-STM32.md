@@ -10,7 +10,7 @@ Brief instruction:
 
 1. Compile this template:
 ```
- 	make confload-arm/qt-stm32f7discovery
+ 	make confload-project/qt4/stm32f746g_discovery
  	make
 ```
 2. Extract Qt sections from ELF and store them to `qt.bin`:
