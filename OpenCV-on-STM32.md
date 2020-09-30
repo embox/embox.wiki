@@ -4,14 +4,14 @@ This section describes some experimental stuff, so there are chances that someth
 
 Currently OpenCV works with [STM32F746GDISCOVERY](https://www.st.com/en/evaluation-tools/32f746gdiscovery.html) and [STM32F769IDISCOVERY](https://www.st.com/en/evaluation-tools/32f769idiscovery.html).
 
-Following examples describe how to run example Canny filter to detect edges (source code is `platform/opencv/cmds/edges.cpp` in Embox).
+Following examples describe how to run example Canny filter to detect edges (source code is `project/opencv/cmds/edges.cpp` in Embox).
 
 ## STM32F769IDISCOVERY
 This board has enough flash memory for OpenCV, so it's pretty easy to run a simple example:
 
 1. Compile this template (it requires a few minutes as it builds libstdc++ and opencv from source)
 ```
- 	make confload-platform/opencv/stm32f769i-discovery
+ 	make confload-project/opencv/stm32f769i-discovery
  	make
 ```
 
@@ -28,7 +28,7 @@ Brief instruction:
 
 1. Compile this template:
 ```
- 	make confload-platform/opencv/stm32f764g-discovery
+ 	make confload-project/opencv/stm32f764g-discovery
  	make
 ```
 2. Extract readonly sections from ELF

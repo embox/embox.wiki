@@ -6,7 +6,7 @@
   * [[PJSIP on STM32]]
   * [[QT]]
   * [[Nuklear]]
-  * [[OpenCV on STM32]]
+  * [[OpenCV]]
 
 ### [[Supported platforms]]
 * [[Embox on QEMU emulator]]
