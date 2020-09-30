@@ -1,6 +1,6 @@
 # Using OpenCV on Embox
 
-There is OpenCV port on Embox. It is tested on qemu-system-arm with 'integrator-cp' platform and some STM32F7 boards [[OpenCV on STM]]:
+There is OpenCV port on Embox. It is tested on qemu-system-arm with 'integrator-cp' platform and some STM32F7 boards [[OpenCV on STM32]]:
  [STM32F746GDISCOVERY](https://www.st.com/en/evaluation-tools/32f746gdiscovery.html) and [STM32F769IDISCOVERY](https://www.st.com/en/evaluation-tools/32f769idiscovery.html).
 
 'Canny' filter example to detect edges (source code is `project/opencv/cmds/edges.cpp` in Embox) is used by default for all platform. So you should run 
@@ -53,5 +53,5 @@ root@embox:/#
 And also you will see borders in qemu graphic screen
 ![](https://raw.githubusercontent.com/wiki/embox/embox/images/opencv-on-qemu.jpg)
 
-## [[OpenCV on STM]]
-Here you can see how to run [[OpenCV on STM]]
+## [[OpenCV on STM32]]
+Here you can see how to run [[OpenCV on STM32]]
