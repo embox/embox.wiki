@@ -18,6 +18,25 @@ Use project/opencv/arm-qemu template for testing opencv on qemu
  	make
 ```
 
+There is a building trouble command 'make' first time fails.
+Error message looks like:
+```--cref -Map /home/anton/embox/build/base/obj/embox.o.map \
+-o /home/anton/embox/build/base/obj/embox.o
+EMBOX_GCC_LINK=full /home/anton/embox/mk/extbld/arch-embox-gcc /home/anton/embox/mk/extbld/toolchain_test.c -o /home/anton/embox/build/base/obj/toolchain_test
+collect2: fatal error: ld terminated with signal 11 [Segmentation fault], core dumped
+compilation terminated.
+make[4]: *** [mk/extbld/toolchain.mk:77: /home/anton/embox/build/base/obj/toolchain_test] Error 1
+make[3]: *** [mk/build.mk:25: build] Error 2
+make[2]: *** [mk/load.mk:41: build] Error 2
+make[1]: *** [mk/main.mk:30: build] Error 2
+make: *** [Makefile:40: all] Error 2
+```
+
+For fixing just call 'make' ones again
+```
+   make
+```
+
 2. Run Embox through auto_qemu script
 ```
  	./scripts/qemu/auto_qemu
@@ -32,6 +51,7 @@ Image: 512x480; Threshold=20
 root@embox:/#
 ```
 And also you will see borders in qemu graphic screen
+![](https://raw.githubusercontent.com/wiki/embox/embox/images/opencv-on-qemu.jpg)
 
 ## [[OpenCV on STM]]
 Here you can see how to run [[OpenCV on STM]]
