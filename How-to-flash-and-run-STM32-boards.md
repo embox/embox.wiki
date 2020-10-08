@@ -16,13 +16,13 @@
 That's all. Now you Embox image loaded and you will be able to use it. For example, connect to serial port.
 
 Short command for uploading of Embox image with openocd (for stm32f1xx and st-link):
-
+```
 openocd -f interface/stlink.cfg -f target/stm32f1x.cfg -c init -c "reset halt" -c "flash write_image erase build/base/bin/embox"
-
+```
 After successful uploading you will see something like this:
-
+```
 wrote 125952 bytes from file build/base/bin/embox in 6.773030s (18.160 KiB/s)
-
+```
 * You can use minicom to connect to your board serial port:
 ```
 sudo minicom -D /dev/tty<XXX>
