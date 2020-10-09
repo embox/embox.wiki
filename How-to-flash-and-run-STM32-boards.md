@@ -1,4 +1,17 @@
  * Install [OpenOCD](http://openocd.org/).
+ * Flash Embox image
+* You can use minicom to connect to your board serial port:
+```
+sudo minicom -D /dev/tty<XXX>
+```
+E.g. for stm32f7:
+```
+sudo minicom -D /dev/ttyACM0
+```
+
+### Flash and debug with OpenoCD and arm-none-eabi-gdb
+
+ * Install [OpenOCD](http://openocd.org/).
  * Connect to your board with `openocd`:
 
  ```
@@ -13,7 +26,13 @@
  (gdb) monitor reset halt
  (gdb) load
  ```
-That's all. Now you Embox image loaded and you will be able to use it. For example, connect to serial port.
+That's all. Now you Embox image loaded and you will be able to use it. For example, connect to a serial port. You can also use gdb for debugging the image.
+
+N.B. Invoking host `gdb` should be enough for loading embox firmware but for real debugging `gdb-multiarch` (Ubuntu) or `arm-none-eabi-gdb` (Debian, Arch) are required.
+
+N.B. You can invoke `openocd` without `sudo` when you are in `plugdev` group.
+
+### Flash with OpenoCD
 
 Short command for uploading of Embox image with openocd (for stm32f1xx and st-link):
 ```
@@ -23,20 +42,6 @@ After successful uploading you will see something like this:
 ```
 wrote 125952 bytes from file build/base/bin/embox in 6.773030s (18.160 KiB/s)
 ```
-* You can use minicom to connect to your board serial port:
-```
-sudo minicom -D /dev/tty<XXX>
-```
-
-E.g. for stm32f7:
-```
-sudo minicom -D /dev/ttyACM0
-```
-
-N.B. Invoking host `gdb` should be enough for loading embox firmware but for real debuging `gdb-multiarch` (Ubuntu) or `arm-none-eabi-gdb` (Debian, Arch) are required.
-
-N.B. You can invoke `openocd` without `sudo` when you are in `plugdev` group.
-
 ### Building OpenOCD from sources
 
 First of all, it is required to install the following packages:
