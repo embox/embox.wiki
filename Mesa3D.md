@@ -1,5 +1,5 @@
 ### Mesa3D
-Mesa3D is used in Enbox as OpenGL library. There are demos on following platforms:
+Mesa3D is used in Embox as OpenGL library. There are demos on following platforms:
  * arm-qemu with integrator cp machine
  * x86- qemu
  Both of them use osmesa plugin (soft-rendering mode).
