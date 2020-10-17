@@ -7,6 +7,7 @@
   * [[QT]]
   * [[Nuklear]]
   * [[OpenCV]]
+  * [[Mesa3D]]
 
 ### [[Supported platforms]]
 * [[Embox on QEMU emulator]]
