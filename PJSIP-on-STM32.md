@@ -10,8 +10,8 @@ Demo video  is [here](https://www.youtube.com/watch?v=W6wuEIZJf8o).
  1. Configure Embox with 
      * `make confload-project/pjsip/stm32f746g-discovery` for 32F746GDISCOVERY.
      * `make confload-project/pjsip/stm32f769i-discovery` for 32F769IDISCOVERY.
- 2. Set up some options for Embox modules. Open configuration file `conf/mods.conf` 
-     * Set up your SIP account optoins changing the following line:
+ 2. Set up some options (account and network) as described on [[PJSIP]]
+     * Set up your SIP account options changing the following line:
        ```
         include project.pjsip.cmd.simple_pjsua_imported(
           sip_domain="server",
@@ -20,17 +20,8 @@ Demo video  is [here](https://www.youtube.com/watch?v=W6wuEIZJf8o).
         )
        ```
        where `server` is SIP server address (e.g. `sip.linphone.org`), `username` and `password` are your account on the specified server.
-    * Set up you dns address changing the line:
-      ```
-       include embox.net.lib.dns_fixed(nameserver="8.8.8.8")
-      ```
- 3. Set up some IP address. Open configuration file `conf/start_script.inc` and set up IP address staticaly
-     ```
-      "ifconfig eth0 192.168.2.128 netmask 255.255.255.0 hw ether AA:BB:CC:DD:EE:02 up",
-      "route add 192.168.2.0 netmask 255.255.255.0 eth0",
-      "route add default gw 192.168.2.1 eth0",
-    ```
-  4. Build Embox with `make`
+     * Set up wished network setting with editing 'network' and 'resolv.conf' files in rootfs ('conf/rootfs')
+ 4. Build Embox with `make`
 
 #####  Load Embox image into STM32F7-Discovery
    You can see how to load Embox into STM32 board [here](https://github.com/embox/embox/wiki/Running-Embox-on-STM32xxDiscovery).

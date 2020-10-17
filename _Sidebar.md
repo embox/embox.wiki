@@ -3,7 +3,7 @@
 ### GSoC
 * [[Google Summer of Code 2020]]
 ### Demos
-  * [[PJSIP on STM32]]
+  * [[PJSIP]]
   * [[QT]]
   * [[Nuklear]]
   * [[OpenCV]]
