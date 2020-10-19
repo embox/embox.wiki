@@ -8,6 +8,7 @@
   * [[Nuklear]]
   * [[OpenCV]]
   * [[Mesa3D]]
+  * [[HTTP Server]]
 
 ### [[Supported platforms]]
 * [[Embox on QEMU emulator]]
