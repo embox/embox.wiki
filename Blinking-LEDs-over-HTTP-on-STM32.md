@@ -3,7 +3,7 @@
 You can control LEDs over HTTP server running on Embox. In this example LEDs states and current network settings can be stored/restored from the internal flash filesystem.
 
 1. Configure and build: `make confload-project/gpio_http_admin/stm32f4_discovery && make`.
-2. Flash Embox (more details on how to flash [here](https://github.com/embox/embox/wiki/How-to-flash-and-run-STM32-boards).
+2. Flash Embox (more details on how to flash [here](https://github.com/embox/embox/wiki/How-to-flash-and-run-STM32-boards)).
 3. Run your board.
 
 You will see how Embox mounts settings and starts httpd:
