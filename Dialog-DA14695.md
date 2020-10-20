@@ -15,10 +15,10 @@ authentication)
 
 ### Build
 
-Configure and build `arm/da14695` template:
+Configure and build `platform/dialog/da14695` template:
 
 ```
-$ make confload-arm/da14695
+$ make confload-platform/dialog/da14695
 $ make
 ```
 
