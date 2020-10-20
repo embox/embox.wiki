@@ -8,6 +8,7 @@
   * [[Nuklear]]
   * [[OpenCV]]
   * [[Mesa3D]]
+  * [[Quake3]]
   * [[HTTP Server]]
 
 ### [[Supported platforms]]
