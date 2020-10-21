@@ -3,8 +3,8 @@
 It demonstrates how Embox can be used as a USB device.
 
 1. Build: `make confload-arm/stm32f4-discovery-usb-gadget && make`
-2. Flash STM32F4-Discovery board (more details [here](https://github.com/embox/embox/wiki/How-to-flash-and-run-STM32-boards)).
-3. After you started Embox, plug micro-USB cable into CN5 and verify new devices is presented to your host OS:
+2. Flash your STM32F4-Discovery board (more details [here](https://github.com/embox/embox/wiki/How-to-flash-and-run-STM32-boards)).
+3. After you started Embox, plug micro-USB cable into the CN5 USB slot and verify new USB device is presented to your host OS:
 
 Using dmesg:
 
