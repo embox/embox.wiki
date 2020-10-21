@@ -53,6 +53,7 @@
   * [[OpenCV on STM32]]
 * USB
   * [[Using USB on qemu]] 
+  * [[USB gadget on STM32]]
 * FS
   * [[NFS server]]
   * [[Samba]]
