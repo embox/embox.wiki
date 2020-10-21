@@ -10,10 +10,7 @@ Using dmesg:
 
 ```
 $ dmesg | tail
-[246842.258557] sd 5:0:0:0: [sdb] Assuming drive cache: write through
-[246842.295755]  sdb:
-[246842.296917] sd 5:0:0:0: [sdb] Attached SCSI removable disk
-[246847.220743] usb 3-2: new full-speed USB device number 89 using xhci_hcd
+***
 [246847.468051] usb 3-2: New USB device found, idVendor=dead, idProduct=beaf, bcdDevice= 0.00
 [246847.468054] usb 3-2: New USB device strings: Mfr=1, Product=2, SerialNumber=3
 [246847.468056] usb 3-2: Product: Embox USB CDC-ECM
