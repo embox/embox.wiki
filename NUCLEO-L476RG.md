@@ -4,7 +4,7 @@
 
 The board has an integrated debugger that allows to program it with single USB-A-USB-micro-B wire. You can run and test Embox after a few quite simple steps.
 
- * Configure and compile with `arm/nucleo_l476rg` template.
+ * Configure and compile with `platform/stm32/l4/nucleo_l476rg` template.
  * Connect with OpenOCD:
  ```
  $ sudo openocd -f /usr/share/openocd/scripts/board/st_nucleo_l476rg.cfg

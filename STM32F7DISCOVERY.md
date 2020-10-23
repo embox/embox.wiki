@@ -13,7 +13,7 @@ The board has integrated debugger that allows to program it with single USB-A-US
 
 You can run and test Embox after a few quite simple steps.
 
- * Configure and compile with `arm/stm32f764g-discovery` for 32F746GDISCOVERY or `arm/stm32f769i-discovery` for 32F769IDISCOVERY template.
+ * Configure and compile with `platform/stm32/f7/stm32f746g-discovery` for 32F746GDISCOVERY or `platform/stm32/f7/stm32f769i-discovery` for 32F769IDISCOVERY template.
  * Connect with OpenOCD:
  ```
  $ sudo openocd -f /usr/share/openocd/scripts/board/stm32f7discovery.cfg
