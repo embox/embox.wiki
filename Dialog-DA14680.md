@@ -9,7 +9,7 @@ Memories:
 
 ### Build and load Embox
 
-1. Configure and build `arm/da14680` template:
+1. Configure and build `platform/dialog/da14680` template:
 
 ```
 $ make confload-arm/da14680
