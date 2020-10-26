@@ -12,7 +12,7 @@ Memories:
 1. Configure and build `platform/dialog/da14680` template:
 
 ```
-$ make confload-arm/da14680
+$ make confload-platform/dialog/da14680
 $ make
 ```
 
