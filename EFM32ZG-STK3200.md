@@ -1,0 +1,23 @@
+[EFM32ZG-STK3200](https://www.silabs.com/development-tools/mcu/32-bit/efm32zg-starter-kit) has EFM32ZG222F32 MCU with 32 KB Flash and 4 KB RAM.
+
+![](https://raw.githubusercontent.com/wiki/embox/embox/images/platforms/efm32zg_stk3200.jpg)
+
+The board has integrated debugger that allows to program it with single USB-A-USB-mini-B wire. You can run and test Embox after a few quite simple steps.
+
+ * Configure and compile with `platform/efm32zg_sk3200/debug` template:
+     * `make confload-platform/efm32zg_sk3200/debug`
+     * `make`
+ * Connect with OpenOCD:
+ ```
+ $ sudo openocd -f /usr/share/openocd/scripts/board/efm32.cfg
+ ```
+ * Load Embox with usual gdb commands
+ ```
+ $ arm-none-eabi-gdb build/base/bin/embox
+ (gdb) target remote :3333
+ (gdb) monitor halt
+ (gdb) load
+ (gdb) monitor reset
+ (gdb) continue
+ ```
+

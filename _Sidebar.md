@@ -27,6 +27,7 @@
   * [[Platform BeagleBoard]]
   * [[Dialog DA14680]]
   * [[Dialog DA14695]]
+  * [[EFM32ZG-STK3200]]
 * x86
   * [[QEMU x86 emulator]]
   * [[Bochs simulator]]
