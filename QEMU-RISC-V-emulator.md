@@ -1,6 +1,6 @@
 ## Get cross-compiler
 ### Linux
-You can download prebuild cross-compiler for some Linux distributives from [https://www.sifive.com/boards](https://www.sifive.com/boards).
+You can download prebuild cross-compiler for some Linux distributives from [https://www.sifive.com/software](https://www.sifive.com/software).
 
 For ubuntu (debian):
 
@@ -32,7 +32,7 @@ build
 
 ### Install binary on Linux
 
-You can download appropriate version from [https://www.sifive.com/boards](https://www.sifive.com/boards) section "Prebuilt RISC‑V GCC Toolchain and Emulator" 
+You can download appropriate version from [https://www.sifive.com/software](https://www.sifive.com/software) section "Prebuilt RISC‑V GCC Toolchain and Emulator" 
 
 ### Install on macOS
 You can install QEMU with support RISC-V as described on [officail qemu site](https://www.qemu.org/download/#macos)
