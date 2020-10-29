@@ -50,7 +50,7 @@ include third_party.gcc.libstdcxx
 
 ### Boost
 
-Boost can be used only in the following setup:
+[Boost](https://www.boost.org/) can be used only in the following setup:
 
 ```
     include third_party.gcc.libgcc
