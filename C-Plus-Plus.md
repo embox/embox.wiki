@@ -2,7 +2,7 @@ The aim of this section is to provide a description of different C++ features su
 
 ### Basic C++ support
 
-This setup is extremely small - you will get the very basic C++ support including `new`, `delete`, and inheritance, no exceptions or STL will be available.
+This setup is extremely small - you will get the very basic C++ support including `new`, `delete`, and inheritance. Libc will be accessible as well, such as \<cstdio\>, \<cstdlib\>, etc. But no exceptions or STL will be available.
 
 To enable this add the following flags in build.conf:
 ```
