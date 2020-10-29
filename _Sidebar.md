@@ -58,7 +58,7 @@
 * FS
   * [[NFS server]]
   * [[Samba]]
-* [[CPP support]]
+* [[C++ support]]
 
 ### Development
 * [[Mybuild Annotations]]
