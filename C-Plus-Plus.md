@@ -17,6 +17,13 @@ And mods.conf:
 
 ### Exceptions
 
+To use exceptions, make sure there are no these flags in build.conf:
+
+```
+CXXFLAGS += -fno-rtti
+CXXFLAGS += -fno-exceptions
+```
+
 There are currently two ways to enable exceptions in Embox:
 
 1. Use `libsupc++.a` from your toolchain (gcc compiler). Use the following setup for this purpose:
