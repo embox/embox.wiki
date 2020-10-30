@@ -17,7 +17,7 @@ And mods.conf:
 
 ### Exceptions
 
-To use exceptions, make sure there are the following flags
+To use exceptions, make sure there are no following flags
 
 ```
 //CXXFLAGS += -fno-rtti
