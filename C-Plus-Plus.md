@@ -17,12 +17,13 @@ And mods.conf:
 
 ### Exceptions
 
-To use exceptions, make sure there are no these flags in build.conf:
+To use exceptions, make sure there are the following flags
 
 ```
-CXXFLAGS += -fno-rtti
-CXXFLAGS += -fno-exceptions
+//CXXFLAGS += -fno-rtti
+//CXXFLAGS += -fno-exceptions
 ```
+in build.conf.
 
 There are currently two ways to enable exceptions in Embox:
 
