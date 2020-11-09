@@ -4,8 +4,8 @@
 
 The board has integrated debugger that allows to program it with single USB-A-USB-mini-B wire. You can run and test Embox after a few quite simple steps.
 
- * Configure and compile with `platform/efm32zg_sk3200/debug` template:
-     * `make confload-platform/efm32zg_sk3200/debug`
+ * Configure and compile with `platform/efm32/efm32zg_stk3200` template:
+     * `make confload-platform/efm32/efm32zg_stk3200`
      * `make`
  * Connect with OpenOCD:
  ```
