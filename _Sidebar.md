@@ -69,12 +69,13 @@
 * [[FPS]]
 
 ### Subsystems
-* [[Flash devices]]
-* [[FPGA]]
-* [[Frame buffer]]
 * [[GPIO]]
 * [[I2C]]
 * [[MMC]]
+* [[RTC]]
+* [[Flash devices]]
+* [[FPGA]]
+* [[Frame buffer]]
 
 ### Misc
 * [[Emdocker]]
