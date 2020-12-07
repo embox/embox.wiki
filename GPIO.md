@@ -63,7 +63,7 @@ File `drivers/gpio/gpio.h`:
 
     Parameters:
     * port -- combination of GPIO port and GPIO controller number (usually, `GPIO_PORT_A`, `GPIO_PORT_B`, etc.)
-    * pin -- a single pin for which IRQ handler will be registered
+    * pin -- a single pin for which IRQ handler will be unregistered
 
     Return value:
     * 0 on success.
