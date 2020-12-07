@@ -44,15 +44,26 @@ File `drivers/gpio/gpio.h`:
     Return value:
     * Mask of pins states.
 
-* `int gpio_irq_attach(unsigned short port, gpio_mask_t pins, irq_handler_t pin_handler, void *data)`
+* `int gpio_irq_attach(unsigned short port, uint32_t pin, void (*pin_handler)(void *), void *data)`
 
-    Attach interrupt handler to the specified port and pins. These ports and pins must be configured with `gpio_setup_mode` firstly to allow interrupts. Then, when GPIO interrupt happens, pin_handler will be called.
+    Attach interrupt handler to the specified PIN. This PIN must be configured with `gpio_setup_mode` firstly to allow interrupts. Then, when GPIO interrupt happens, pin_handler will be called.
 
     Parameters:
     * port -- combination of GPIO port and GPIO controller number (usually, `GPIO_PORT_A`, `GPIO_PORT_B`, etc.)
-    * pins -- mask of pins for which irq handler will be registered
+    * pin -- a single pin for which IRQ handler will be registered
     * pin_handler -- interrupt handler
     * data -- data that will be passed to pin_handler
+
+    Return value:
+    * 0 on success.
+
+* `int gpio_irq_detach(unsigned short port, uint32_t pin)`
+
+    Detach interrupt handler from the specified PIN.
+
+    Parameters:
+    * port -- combination of GPIO port and GPIO controller number (usually, `GPIO_PORT_A`, `GPIO_PORT_B`, etc.)
+    * pin -- a single pin for which IRQ handler will be registered
 
     Return value:
     * 0 on success.
