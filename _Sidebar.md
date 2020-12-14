@@ -74,6 +74,7 @@
 * [[I2C]]
 * [[MMC]]
 * [[RTC]]
+* [[Time]]
 * [[Flash devices]]
 * [[FPGA]]
 * [[Frame buffer]]
