@@ -11,23 +11,18 @@
   * [[Quake3]]
   * [[HTTP Server]]
 
-### [[Supported platforms]]
+### Supported platforms
 * [[Embox on QEMU emulator]]
 * ARM
   * [[QEMU ARM emulator]]
   * [[Raspberry Pi]]
   * [[STM32 MCU Eval Tools]]
-    * [[How to flash and run STM32 boards]]
-    * [[STM32VLDISCOVERY]]
-    * [[STM32F3DISCOVERY]]
-    * [[STM32F4DISCOVERY]]
-    * [[STM32F7DISCOVERY]]
-    * [[STM32L4DISCOVERY]]
-    * [[NUCLEO L476RG]]
   * [[Platform BeagleBoard]]
   * [[Dialog DA14680]]
   * [[Dialog DA14695]]
   * [[EFM32ZG-STK3200]]
+* AARCH64
+  * [[QEMU AARCH64 emulator]]
 * x86
   * [[QEMU x86 emulator]]
   * [[Bochs simulator]]
@@ -39,6 +34,12 @@
 * RISC-V
   * [[QEMU RISC-V emulator]]
   * [[MAiX BiT]]
+* PowerPC
+  * [[QEMU PowerPC emulator]]
+* DLX (Microblaze)
+  * [[QEMU Microblaze emulator]]
+* SPARC
+  * [[QEMU SPARC emulator]]
 * [[Porting to a new architecture]]
 
 ### Examples

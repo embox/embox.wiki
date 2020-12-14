@@ -1,0 +1,3 @@
+## DLX (Microblaze)
+
+Embox supports [Microblaze](http://en.wikipedia.org/wiki/MicroBlaze) processor. This processor has DLX architecture and is supported by [Xilinx](http://www.xilinx.com/tools/microblaze.htm). We run Embox on the [HW-SPAR3AN-SK-UNI-G Starter Kit](http://www.terraelectronica.ru/catalog_info.php?ID=1038&CODE=282158&Name=HW-SPAR3AN-SK-UNI-G&Razdel=%CE%F2%EB%E0%E4%EE%F7%ED%FB%E5%20%E8%20%EE%F6%E5%ED%EE%F7%ED%FB%E5%20%EF%EB%E0%F2%FB%20%E8%20%ED%E0%E1%EE%F0%FB%20%E4%EB%FF%20%F1%E5%EC%E5%E9%F1%F2%E2%E0%20Spartan-3A%28N%29&TableName=class_19_4_6_6_3). More details [MicroblazeLoadDescription here]
