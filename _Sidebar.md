@@ -36,9 +36,9 @@
   * [[MAiX BiT]]
 * PowerPC
   * [[QEMU PowerPC emulator]]
-* DLX (Microblaze)
+* [[DLX (Microblaze)]]
   * [[QEMU Microblaze emulator]]
-* SPARC
+* [[SPARC]]
   * [[QEMU SPARC emulator]]
 * [[Porting to a new architecture]]
 
