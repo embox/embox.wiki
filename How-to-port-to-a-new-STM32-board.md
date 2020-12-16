@@ -1,8 +1,8 @@
 ## This topic is described how to port Embox to a new platform based on STM32
 
-There are several STM32 MCU series, among them Embox supports following: F1, F3, F4, F7, L4, H7. Current port of Embox bases on STM32Cube. So you need to add a support STM32Cube for wished serries if you want to add board from do not supported serries. If your series is supported you can selected a closely board, add a "board config" and modify a new template. You also have to start porting with a new BSP module.
+There are several STM32 MCU series, among them Embox supports following: F1, F3, F4, F7, L4, H7. Current port of Embox bases on STM32Cube. So you need to add a support STM32Cube for wished series if your board based on unsopported series. If your series is supported you can selected a closely board, add a "board config" and modify a new template. You also have to start porting from a new BSP module.
 
-The new BSP module also can be copy and modify from the closely board. A new Mybuild file should contains something like following:
+The new BSP module can be copied and modified from the closely board. A new Mybuild file should contains something like following:
 ```
 package platform.stm32.f4.nucleo_f429zi
 
@@ -34,7 +34,7 @@ static module bsp extends third_party.bsp.st_bsp_api {
 }
 ```
 
-Also the BSP module usualy contains inplamentation of 'embox.arch.arch' interface `static module arch extends embox.arch.arch` in which is placed arch_init() with a system initialization procedure (SystemClock_Config). You can see correct the init procedure in any example for your board in STM32Cube. 'xxx_hal_conf.h' Usually you can copy from another BSP config or see in STM32Cube.
+Also the BSP module usualy contains implementation of 'embox.arch.arch' interface `static module arch extends embox.arch.arch` in which is placed arch_init() with a system initialization procedure (SystemClock_Config). You can see correct the init procedure in any example for your board in STM32Cube. you can usually copy  'xxx_hal_conf.h' from another BSP config or see in STM32Cube.
 
 
 There are some parts in the template you should modify:
