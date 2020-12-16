@@ -4,10 +4,14 @@ Embox supports:
     * [[STM32VLDISCOVERY]]
     * [[STM32F3DISCOVERY]]
     * [[STM32F4DISCOVERY]]
+    * [[NUCLEO-F429ZI]]
     * [[STM32F7DISCOVERY]]
     * [[STM32L4DISCOVERY]]
+    * [[NUCLEO-H745ZI-Q]]
     * [[NUCLEO L476RG]]
 
 [[How to flash and run STM32 boards]]
 
 Short video "Getting started with Embox on STM32 MCU" [https://www.youtube.com/watch?v=sI7L_ESxihM](https://www.youtube.com/watch?v=sI7L_ESxihM)
+
+[[How to port to a new STM32 board]]
