@@ -1,14 +1,14 @@
-[https://www.st.com/en/evaluation-tools/stm32-mcu-eval-tools.html](https://www.st.com/en/evaluation-tools/stm32-mcu-eval-tools.html)
+This page describes supporting Embox of [STM32 MCU Eval Tools](https://www.st.com/en/evaluation-tools/stm32-mcu-eval-tools.html)
 
-Embox supports:
-    * [[STM32VLDISCOVERY]]
-    * [[STM32F3DISCOVERY]]
-    * [[STM32F4DISCOVERY]]
-    * [[NUCLEO-F429ZI]]
-    * [[STM32F7DISCOVERY]]
-    * [[STM32L4DISCOVERY]]
-    * [[NUCLEO-H745ZI-Q]]
-    * [[NUCLEO L476RG]]
+Embox supports following STM32 boards:
+* [[STM32VLDISCOVERY]]
+* [[STM32F3DISCOVERY]]
+* [[STM32F4DISCOVERY]]
+* [[NUCLEO-F429ZI]]
+* [[STM32F7DISCOVERY]]
+* [[STM32L4DISCOVERY]]
+* [[NUCLEO-H745ZI-Q]]
+* [[NUCLEO L476RG]]
 
 [[How to flash and run STM32 boards]]
 
