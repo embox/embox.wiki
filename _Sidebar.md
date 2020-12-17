@@ -18,9 +18,9 @@
   * [[Raspberry Pi]]
   * [[STM32 MCU Eval Tools]]
   * [[Platform BeagleBoard]]
-  * [[Dialog DA14680]]
-  * [[Dialog DA14695]]
+  * [[Dialog Semicondactor]]
   * [[EFM32ZG-STK3200]]
+  * [[IMX]]
 * AARCH64
   * [[QEMU AARCH64 emulator]]
 * x86
