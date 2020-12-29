@@ -1,29 +1,41 @@
 # Running Qt on STM32F7Discovery
 
-This section describes some experimental stuff, so there are chances that something doesn't work as expected. Feel free to create new issues, we'll try to figure it out.
+You can try `moveblocks` and `animatedtiles` Qt applications with [STM32F7 Discovery boards](https://github.com/embox/embox/wiki/STM32F7DISCOVERY).
 
-In this demo we run `moveblocks` Qt animation example on [32F746GDISCOVERY](https://github.com/embox/embox/wiki/STM32F7DISCOVERY).
+### 32F769IDISCOVERY
+
+1. Build Embox with Qt:
+```
+make confload-project/qt4/stm32f769i_discovery
+make -j$(nproc)
+```
+
+2. Split embox ELF file into embox_qt.elf and qt.bin, which will be copied to your TFTP folder:
+```
+./conf/qt_bin_create.sh
+```
+
+You may see `warning: Empty loadable segment detected`, but it's normal.
+
+3. [Flash `embox_qt.elf`](https://github.com/embox/embox/wiki/How-to-flash-and-run-STM32-boards) with openOCD.
+
+### 32F746GDISCOVERY
 
 Watch the video on [Youtube](https://www.youtube.com/watch?v=_BpWQCtW02M).
 
 Brief instruction:
 
-1. Compile this template:
+1. Build Embox with Qt:
 ```
  	make confload-project/qt4/stm32f746g_discovery
- 	make
+ 	make -j$(nproc)
 ```
-2. Extract Qt sections from ELF and store them to `qt.bin`:
+2. Split embox ELF file into embox_qt.elf and qt.bin, which will be automatically copied to your TFTP folder:
 ```
-arm-none-eabi-objcopy -O binary build/base/bin/embox qt.bin --only-section=.qt_text --only-section=.qt_rodata --only-section=.qt_data
-```
-Get Embox ELF without Qt sections and store it to `embox_qt`:
-```
-arm-none-eabi-objcopy build/base/bin/embox embox_qt --remove-section=.qt_text --remove-section=.qt_rodata --remove-section=.qt_data --remove-section=.qt_bss
+./conf/qt_bin_create.sh
 ```
 
 You may see `warning: Empty loadable segment detected`, but it's normal.
-
 
 3. Now load `qt.bin` to QSPI memory:
 * Build another Embox and use it to flash QSPI with `qt.bin`:
@@ -32,4 +44,4 @@ You may see `warning: Empty loadable segment detected`, but it's normal.
   * Compile and flash Embox as usual (`make confload-arm/stm32f764g-discovery && make`). Refer to this [guide](https://github.com/embox/embox/wiki/How-to-flash-and-run-STM32-boards) for more details.
 * Load `qt.bin` to QSPI. Refer to this [guide](https://github.com/embox/embox/wiki/STM32F7DISCOVERY#loading-files-to-qspi) for more details. Exit after qt.bin will be loaded to QSPI.
 
-4. Now flash and start `embox_qt` as usual.
+3. [Flash `embox_qt.elf`](https://github.com/embox/embox/wiki/How-to-flash-and-run-STM32-boards)  with openOCD.
