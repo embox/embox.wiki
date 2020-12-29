@@ -17,7 +17,8 @@ make -j$(nproc)
 
 You may see `warning: Empty loadable segment detected`, but it's normal.
 
-3. [Flash `embox_qt.elf`](https://github.com/embox/embox/wiki/How-to-flash-and-run-STM32-boards) with openOCD.
+3. [Flash `embox_qt.elf`](https://github.com/embox/embox/wiki/How-to-flash-and-run-STM32-boards) with openOCD. 
+4. Insert Ethernet cable and run start your board.
 
 ### 32F746GDISCOVERY
 
@@ -45,3 +46,4 @@ You may see `warning: Empty loadable segment detected`, but it's normal.
 * Load `qt.bin` to QSPI. Refer to this [guide](https://github.com/embox/embox/wiki/STM32F7DISCOVERY#loading-files-to-qspi) for more details. Exit after qt.bin will be loaded to QSPI.
 
 3. [Flash `embox_qt.elf`](https://github.com/embox/embox/wiki/How-to-flash-and-run-STM32-boards)  with openOCD.
+4. Insert Ethernet cable and run start your board.
