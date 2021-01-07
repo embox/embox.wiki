@@ -12,15 +12,14 @@ There are demos for follow platfroms:
   * `make confload-project/pjsip/stm32f769i-discovery` for 32F769IDISCOVERY.
 
 * Set up wished network setting with editing 'network' and 'resolv.conf' files in rootfs ('conf/rootfs')
-* Set up your SIP account options changing the following line in 'mods.conf' ('conf/mods.conf'):
-       ```
-        include project.pjsip.cmd.simple_pjsua_imported(
-          sip_domain="server",
-          sip_user="username",
-          sip_passwd="password"
-        )
-       ```
-       where `server` is SIP server address (e.g. `sip.linphone.org`), `username` and `password` are your account on the specified server.
+* Set up your SIP account options in 'conf/simple_pjsua_sip_account.inc':
+
+``` 
+           #define SIP_DOMAIN     "SIP server address"
+           #define SIP_USER       "username"
+           #define SIP_PASSWD     "password"
+```
+   where `server` is SIP server address (e.g. `sip.linphone.org`), `username` and `password` are your account on the specified server.
 
 * build the image
   `make`
