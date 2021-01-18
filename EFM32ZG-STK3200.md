@@ -21,3 +21,6 @@ The board has integrated debugger that allows to program it with single USB-A-US
  (gdb) continue
  ```
 
+You can learn more details in [this article](https://anton-bondarev.medium.com/embox-on-efm32zg-stk3200-board-how-to-run-rtos-on-mcu-with-4kb-ram-26a82dc7b9d9)
+
+How it works on the board you can see [in this video](https://www.youtube.com/watch?v=EzKcQYxe1M0)
