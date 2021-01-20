@@ -5,6 +5,8 @@ There are two demos 'simple_pjsua' and 'sip_nuklear'. 'simple_pjsua' is a simple
 * x86-qemu
 * [[PJSIP on STM32]]
 
+You can watch the video with sip_nuklear on STM32 [here](https://www.youtube.com/watch?v=fJ-HNopjQkM&t=7s).
+
 ### Configure and build Embox
 * Choose a supported platform:
   * run simple_pjua
