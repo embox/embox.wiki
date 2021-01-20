@@ -1,6 +1,6 @@
 #### Running PJSIP on STM32F7Discovery
 
-Demo video with sip_nuklear demo is [here](https://www.youtube.com/watch?v=fJ-HNopjQkM&t=7s).
+Demo video with sip_nuklear demo is [here](https://youtu.be/fJ-HNopjQkM).
 
 You can see more details about PJSIP on Embox [here](https://github.com/embox/embox/wiki/PJSIP)
 
