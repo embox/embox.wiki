@@ -7,6 +7,7 @@ Embox supports following STM32 boards:
 * [[NUCLEO-F429ZI]]
 * [[STM32F7DISCOVERY]]
 * [[STM32L4DISCOVERY]]
+* [[NUCLEO-H743ZI]]
 * [[NUCLEO-H745ZI-Q]]
 * [[NUCLEO L476RG]]
 
