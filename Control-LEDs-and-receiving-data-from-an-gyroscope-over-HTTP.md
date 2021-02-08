@@ -1,7 +1,7 @@
 This example demonstrates how the HTTP server works with CGI scripts. It uses Server Side Events (SSE) technology which allows to use keep-alive connections. A client side of the site has been developed with AngularJS.
 
 Screenshot a demo tab
-![](https://raw.githubusercontent.com/wiki/embox/embox/images/gpio_http_admin_leds.png)
+![](https://raw.githubusercontent.com/wiki/embox/embox/images/website_demo_tab.png)
 
 You can see the full video which demonstrates on STM32F4-DIscovery: control LEDs through HTTP, getting data from a gyroscope, getting date and process list in real time, and so on.
 
