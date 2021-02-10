@@ -1,8 +1,8 @@
-[ZX_MINI_PCB_DEBUG_MODULE_CPU_V1](https://gitlab.com/players_chip/zx-mini-pcb-debug/zx-mini-pcb-debug-module-cpu-v1) is board on [STM32L010K8](https://www.st.com/en/microcontrollers-microprocessors/stm32l010k8.html) chip.
+[ZX_MINI_PCB_DEBUG_MODULE_CPU_V1](https://gitlab.com/zx-mini/zx-mini-pcb-debug/zx-mini-pcb-debug-module-cpu-v1) is board on [STM32L010K8](https://www.st.com/en/microcontrollers-microprocessors/stm32l010k8.html) chip.
 
-<img src="https://gitlab.com/players_chip/zx-mini-pcb-debug/zx-mini-pcb-debug-module-cpu-v1" align="center">
+<img src="https://gitlab.com/zx-mini/zx-mini-pcb-debug/zx-mini-pcb-debug-module-cpu-v1/-/raw/master/bom/zx-mini-pcb-debug-module-cpu-v1_3dT.png" align="center">
 
-The board is open-source project. It was been created on KiCad. You can see scheme for it [here](https://gitlab.com/players_chip/zx-mini-pcb-debug/zx-mini-pcb-debug-module-cpu-v1).
+The board is open-source project. It was been created on KiCad. You can see scheme for it [here](https://gitlab.com/zx-mini/zx-mini-pcb-debug/zx-mini-pcb-debug-module-cpu-v1).
 
  * Configure and compile with `platform/stm32/l0/zx_mini_pcb_debug_module_cpu_v1` template.
 
