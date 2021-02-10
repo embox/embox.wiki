@@ -19,11 +19,15 @@ Move into 'project/website/cmds/http_admin' folder
 ```
   cd project/website/cmds/http_admin
 ```
+Create `leds.txt` file:
+```
+  echo -n "1,0,1,0" > cgi-bin/leds.txt
+```
 Run python built-in HTTP server with the site
 ```
   python3 -m http.server --cgi -d .
 ```
-Open site in a brawser on 'localhost'
+Open site in a browser on 'localhost'
 
 ### Run on arm-qemu
 Move Embox root folder and configure it with 'project/website/arm_qemu' template
@@ -38,7 +42,7 @@ run Embox
 ```
   ./scripts/qemu/auto_qemu
 ```
-Open site in a brawser on '10.0.2.16'
+Open site in a browser on '10.0.2.16'
 
 
 ### Run on STM32F4-Discovery
