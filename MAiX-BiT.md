@@ -40,13 +40,23 @@ $ ./scripts/maixbit-flash.sh /dev/ttyUSB0
 ## GPIO
 
 GPIO driver is work in progress.
-We can use GPIO3(I/O pin 24) only now.
+We can use GPIO3(I/O pin 24) and RGB LEDs now.
+Now you can use 4 (0..3) GPIO in the PORT0
+pin   | function
+----------------
+0     | Red built-in 
+1     | Green built-in
+2     | Blue built-in
+3     | I/O pin 24
+
+LED connection: I/O pin24 -> LED -> GND
 
 ### blink
 
-We can blink LED using `pin` command.
-
-LED connection: I/O pin24 -> LED -> GND
-```sh
-$ pin GPIO0 3 blink
+We can blink LED using `pin` command: `pin GPIO0 <num> blink`
+With the following command, you launch blinking Red built-in LED
 ```
+$ pin GPIO0 0 blink
+```
+
+
