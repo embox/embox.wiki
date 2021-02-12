@@ -65,6 +65,7 @@
 * [[Mybuild Annotations]]
 * [[Device tree]]
 * [[Autotest]]
+* [[Memory consumption analysis]]
 
 ### Libraries
 * [[FPS]]
