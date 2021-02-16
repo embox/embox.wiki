@@ -2,6 +2,7 @@
 * [[Quick Start]]
 ### GSoC
 * [[Google Summer of Code 2020]]
+* [[Google Summer of Code 2021]]
 ### Demos
   * [[PJSIP]]
   * [[QT]]
