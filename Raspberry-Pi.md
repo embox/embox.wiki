@@ -107,3 +107,6 @@ Default IO device[ttyS0]
 >tish
 root@embox:/#
 ```
+
+Useful information
+[Building an Operating System for the Raspberry Pi](https://jsandler18.github.io/)
