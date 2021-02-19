@@ -11,6 +11,7 @@
   * [[Mesa3D]]
   * [[Quake3]]
   * [[HTTP Server]]
+  * [[LVGL]]
 
 ### Supported platforms
 * [[Embox on QEMU emulator]]
