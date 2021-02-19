@@ -25,7 +25,7 @@ Here are some posibble ideas for working during GSoC2021. But we will also be gl
 
 ## Porting to Raspberry Pi
 We have already started [porting to Raspberry Pi](https://github.com/embox/embox/issues/705), you may check out current progress as shown on [corresponding wiki page](https://github.com/embox/embox/wiki/Running-Embox-on-QEMU-emulated-Raspberry-Pi).
-Currently, Embox lacks of driver for [ethernet card](https://github.com/embox/embox/issues/704) which is usb-net device, so [usb-driver](https://github.com/embox/embox/issues/827) have to be implemented too.
+Currently, Embox lacks a driver for [ethernet card](https://github.com/embox/embox/issues/704) which is 'usb-net' device, so [usb-driver](https://github.com/embox/embox/issues/827) have to be implemented too.
 #### Related issues
 * [porting to Raspberry Pi](https://github.com/embox/embox/issues/705)
 * [usb-driver](https://github.com/embox/embox/issues/827)
@@ -33,6 +33,25 @@ Currently, Embox lacks of driver for [ethernet card](https://github.com/embox/em
 
 #### Requirements
 C, general knowledge of computer architecture, reading specifications
+
+#### Skill level
+Intermediate
+
+## Porting to a popular platform
+There are a lot of popular hardware platforms in the world esp32, beagleboard, orange pi and many others. You can add support one of such platforms to Embox.
+
+#### Requirements
+C, general knowledge of computer architecture, reading specifications
+
+#### Skill level
+Intermediate
+
+## RISC-V
+
+Embox supports RISC-V architecture. Embox supports maix-bit, sifive-e, sifive-u, qemu (virt) machine. However, there are a lot of unsuported parts. For example MMU, network card for sifive-u etc. You can add them or suggest your own improvement
+
+#### Requirements
+C, understanding basic concepts of virtual memory, reading specifications
 
 #### Skill level
 Intermediate
@@ -88,15 +107,15 @@ C, reading other's code
 Beginner, intermediate
 
 ## GDB server
-Some development boards do not have an on-board debugger, so it would be great to have a gdb server in Embox. Implementation of gdb server for hardware can be difficult, so it's recommended to start with QEMU. QEMU already has its own gdb server, and Embox can be debugged as it is described [here](https://github.com/embox/embox#debugging). But for this task, it is required to implement the gdb server as a module inside Embox kernel. Probably, gdb server will be a process which communicates with GDB client through one of the available protocols (uart, ethernet). 
+Some development boards do not have an on-board debugger, so it would be great to have a gdb server in Embox. Implementation of gdb server for hardware can be difficult, so it's recommended to start with QEMU. QEMU already has its own gdb server, and Embox can be debugged as it is described [here](https://github.com/embox/embox#debugging). But for this task, it is required to implement the gdb server as a module inside Embox kernel. Probably, gdb server will be a process that communicates with GDB client through one of the available protocols (uart, ethernet). 
 
 Probable milestones for this task will be:
 
 * Learn about `gdb client <-> gdb server` communication on Linux: at first, how to `set breakpoint` for example,  using `BKPT` instruction in memory
-* Implement corresponding set of gdb server features for Embox
+* Implement the corresponding set of gdb server features for Embox
 * An interface of gdb server in Embox will be finally created
 
-As result, we will have in Embox gdb server, breakpoints, memory reading, and step into. You can connect to it through usual GDB client, and execute:
+As result, we will have in Embox gdb server, breakpoints, memory reading, and step into. You can connect to it through the usual GDB client, and execute:
 ```
 (gdb) tar remote :3333
 (gdb) b kernel_start
@@ -113,7 +132,7 @@ Advanced
 ## MPU subsystem
 MPU (Memory Protection Unit) allows to protect some memory regions from read, write or execution. It's less complex than MMU (Memory Management Unit) and doesn't support address spaces. MPU is mostly used in low-power hardware, for example, in STM32 chips. 
 
-At first, you may implement MPU for one of ARMv7-M QEMU platforms as Embox supports this architecture. If you have corresponding development board too (for example, STM32F4-Discovery or STM32F7-Discovery), you can skip QEMU and implement a driver for hardware MPU module.
+At first, you may implement MPU for one of ARMv7-M QEMU platforms as Embox supports this architecture. If you have a corresponding development board too (for example, STM32F4-Discovery or STM32F7-Discovery), you can skip QEMU and implement a driver for the hardware MPU module.
 
 With created MPU mechanics you should create the interface for stack protection.
 
@@ -134,7 +153,7 @@ C, reading other's code
 Beginner, intermediate
 
 ## OpenCV with video
-Embox supports [[OpenCV]] including STM32 MCU. It is the very power computer vision platform. It is able to use video capturing and detecting object in it. But Embox does not support working with this features. There are two purpuses in this idea. First of all It needs to enable working with video through OpenCV. And then do it on STM32 MCU
+Embox supports [[OpenCV]] including STM32 MCU. It is a very powerful computer vision platform. It is able to use video capturing and detecting an object in it. But Embox does not support working with these features. There are two purposes for this idea. First of all, It needs to enable working with video through OpenCV. And then do it on a real bord STM32 MCU or MAiX-BiT
 
 #### Requirements
 C, C++, base image processing knowledge, reading other's code
@@ -143,7 +162,7 @@ C, C++, base image processing knowledge, reading other's code
 advanced
 
 ## Tensorflow port
-Tensorflow is a very popular framework for machine learning. It is useful to port it to Embox and run it on STM32 MCU for example to a face detection.
+Tensorflow is a very popular framework for machine learning. It is useful to port it to Embox and run it on STM32 MCU for example to face detection.
 
 #### Requirements
 C, base machine learning knowledge, reading other's code
