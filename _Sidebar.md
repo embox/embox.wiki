@@ -5,7 +5,7 @@
 * [[Google Summer of Code 2021]]
 ### Demos
   * [[PJSIP]]
-  * [[QT]]
+  * [[Qt]]
   * [[Nuklear]]
   * [[OpenCV]]
   * [[Mesa3D]]
@@ -52,7 +52,7 @@
   * [[DE0 Nano SoC]]
 * [[GY 30 I2C light sensor on STM32]]
 * Graphics
-  * [[QT on STM32]]
+  * [[Qt on STM32]]
   * [[Nuklear]]
   * [[OpenCV on STM32]]
 * USB
