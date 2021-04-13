@@ -48,7 +48,7 @@ For Debian/Ubuntu:
 ```
     $ sudo apt-get install make gcc \
         build-essential gcc-multilib \
-        curl libmpc-dev python
+        curl libmpc-dev python unzip
 ```
 For Arch:
 ```
