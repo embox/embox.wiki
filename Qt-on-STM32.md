@@ -18,15 +18,23 @@ $ make confload-project/qt4/stm32f746g_discovery
 $ make -j$(nproc)
 ```
 
-## Run
+## Start OpenOCD
 
 Start OpenOCD. If you built OpenOCD from sources:
 ```
 $ cd openocd/tcl
+```
+Pass the corresponding `*.cfg` to openocd:
+#### 32F769IDISCOVERY:
+```
 $ sudo ../src/openocd -f board/stm32f769i-disco.cfg
 ```
+#### 32F746GDISCOVERY:
+```
+$ sudo ../src/openocd -f board/stm32f746g-disco.cfg
+```
 
-Run GDB:
+## Run Qt
 ```
 $ ./scripts/gdb_run_stm32f7_qspi.sh
 ```
