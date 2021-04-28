@@ -38,3 +38,8 @@ $ sudo ../src/openocd -f board/stm32f746g-disco.cfg
 ```
 $ ./scripts/gdb_run_stm32f7_qspi.sh
 ```
+
+To exit press `Ctrl-C` and then:
+```
+(gdb) q
+```
