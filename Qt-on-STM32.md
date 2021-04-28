@@ -22,7 +22,7 @@ $ make
 
 Start OpenOCD. If you built OpenOCD from sources:
 ```
-$ cd openocd/tcl
+$ cd <path to openocd>/tcl
 ```
 Pass the corresponding `*.cfg` to openocd:
 #### 32F769IDISCOVERY:
