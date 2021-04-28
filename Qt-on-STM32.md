@@ -2,9 +2,10 @@
 
 You can try `moveblocks` and `animatedtiles` Qt applications with [STM32F7 Discovery boards](https://github.com/embox/embox/wiki/STM32F7DISCOVERY).
 
+## Getting OpenOCD
 You will need **OpenOCD >= 0.11.0**. You can download it [here](http://openocd.org/getting-openocd/).
 
-## Configure and build
+## Configure and build Qt
 
 #### 32F769IDISCOVERY:
 ```
