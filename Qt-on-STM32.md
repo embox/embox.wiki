@@ -10,12 +10,12 @@ You will need **OpenOCD >= 0.11.0**. You can download it [here](http://openocd.o
 #### 32F769IDISCOVERY:
 ```
 $ make confload-project/qt4/stm32f769i_discovery
-$ make -j$(nproc)
+$ make
 ```
 #### 32F746GDISCOVERY:
 ```
 $ make confload-project/qt4/stm32f746g_discovery
-$ make -j$(nproc)
+$ make
 ```
 
 ## Start OpenOCD
