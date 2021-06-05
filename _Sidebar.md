@@ -32,6 +32,7 @@
   * [[Platform PC]]
 * MIPS
   * [[QEMU MIPS emulator]]
+  * [[Platform Baikal-T1 BFK]]
   * [[Platform duinomite]]
 * RISC-V
   * [[QEMU RISC-V emulator]]
