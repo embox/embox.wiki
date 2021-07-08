@@ -16,6 +16,9 @@ for example for arm
 make confload-arm/qemu
 ```
 
+After that install required dependecies (for example, on Debian: `sudo apt install gcc-10-multilib qemu-system-x86`) and hit `make`
+
+
 ### Run Embox on QEMU
 
 Simplest way to run Embox on QEMU is using a script:
