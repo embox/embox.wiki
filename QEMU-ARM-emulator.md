@@ -23,7 +23,7 @@ EMBOX_GCC_LINK=full /media/oldhome/kakadu/prog/embox/mk/extbld/arch-embox-gcc /m
 /usr/lib/gcc/arm-none-eabi/9.2.1/../../../arm-none-eabi/bin/ld: /media/oldhome/kakadu/prog/embox/build/base/obj/toolchain_test: section .bss lma 0x5c000 adjusted to 0xaf1fc
 collect2: error: ld returned 1 exit status
 ```
-It's recommended to try GCC 9 instead of GCC 10
+It's recommended to try GCC 9.3 instead of GCC 9.2
 
 ### Run
 
