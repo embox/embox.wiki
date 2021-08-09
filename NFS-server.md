@@ -56,7 +56,7 @@ In this tutorial we will install server on Ubuntu 16.04:
          
    Example for our tutorial:
    
-         mount -t nfs 10.0.2.10:/var/nfs test/
+         mount -t nfs 10.0.2.10:/var/nfs_test test/
          
 4. To disable need to use umount:
 
