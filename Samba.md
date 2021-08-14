@@ -78,5 +78,5 @@ guest ok = yes
          
 4. To disable need to use umount:
 
-         umount test/
+         umount mnt/fs_test
          
