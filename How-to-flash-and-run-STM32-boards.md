@@ -15,7 +15,8 @@ sudo minicom -D /dev/ttyACM0
  * Connect to your board with `openocd`:
 
  ```
- $ sudo openocd -f /usr/share/openocd/scripts/board/stm32XXdiscovery.cfg
+ $ sudo openocd -f /usr/share/openocd/scripts/board/<your stm32 board>.cfg
+
  ```
 
  * Load Embox with usual gdb commands:
@@ -68,5 +69,6 @@ make
 Now you can try OpenOCD:
 ```
 cd <OPENOCD_PATH>/tcl
-sudo ../src/openocd -f board/stm32f7discovery.cfg
+sudo ../src/openocd -f board/<your stm32 board>.cfg
+
 ```
