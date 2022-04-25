@@ -37,7 +37,7 @@ N.B. You can invoke `openocd` without `sudo` when you are in `plugdev` group.
 
 Short command for uploading of Embox image with openocd (for stm32f1xx and st-link):
 ```
-openocd -f interface/stlink.cfg -f target/stm32f1x.cfg -c init -c "reset halt" -c "flash write_image erase build/base/bin/embox"
+openocd -f interface/stlink.cfg -f target/stm32<xxx>.cfg -c init -c "reset halt" -c "flash write_image erase build/base/bin/embox"
 ```
 After successful uploading you will see something like this:
 ```
