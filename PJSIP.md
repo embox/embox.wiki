@@ -14,8 +14,8 @@ You can watch the video with sip_nuklear on STM32 [here](https://youtu.be/fJ-HNo
     * on 32F746GDISCOVERY `make confload-project/pjsip/stm32f746g-discovery`.
     * on 32F769IDISCOVERY `make confload-project/pjsip/stm32f769i-discovery` .
   * run sip_nuklear
-    * on qemu-system-i386 `make confload-project/pjsip/x86-qemu`.
-    * on 32F769IDISCOVERY `make confload-project/pjsip/stm32f769i-discovery` 
+    * on qemu-system-i386 `make confload-project/pjsip/x86-qemu-sip-nuklear`.
+    * on 32F769IDISCOVERY `make confload-project/pjsip/stm32f769i-discovery-sip-nuklear` 
 * Set up wished network setting with editing 'network' and 'resolv.conf' files in rootfs ('conf/rootfs')
 ``` 
         iface eth0 inet static
