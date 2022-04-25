@@ -28,8 +28,7 @@ sudo minicom -D /dev/ttyACM0
  (gdb) load
  ```
 That's all. Now you Embox image loaded and you will be able to use it. For example, connect to a serial port. You can also use gdb for debugging the image.
-
-N.B. ARM `gdb` packet may have different names in various distributives knows names: `gdb-multiarch` (Ubuntu) and `arm-none-eabi-gdb` (Arch).
+ARM gdb packet may have different names in various distributives! Known `gdb` names: gdb-multiarch (Ubuntu) and arm-none-eabi-gdb (Arch).
 
 N.B. You can invoke `openocd` without `sudo` when you are in `plugdev` group.
 
