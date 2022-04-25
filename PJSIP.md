@@ -10,11 +10,11 @@ You can watch the video with sip_nuklear on STM32 [here](https://youtu.be/fJ-HNo
 ### Configure and build Embox
 * Choose a supported platform:
   * run simple_pjua
-    * on qemu-system-i386 `make confload-project/pjsip/x86_qemu`.
+    * on qemu-system-i386 `make confload-project/pjsip/x86-qemu`.
     * on 32F746GDISCOVERY `make confload-project/pjsip/stm32f746g-discovery`.
     * on 32F769IDISCOVERY `make confload-project/pjsip/stm32f769i-discovery` .
   * run sip_nuklear
-    * on qemu-system-i386 `make confload-project/pjsip/x86_qemu`.
+    * on qemu-system-i386 `make confload-project/pjsip/x86-qemu`.
     * on 32F769IDISCOVERY `make confload-project/pjsip/stm32f769i-discovery` 
 * Set up wished network setting with editing 'network' and 'resolv.conf' files in rootfs ('conf/rootfs')
 ``` 
