@@ -19,7 +19,7 @@ sudo minicom -D /dev/ttyACM0
 
  ```
 
- * Load Embox with usual gdb ('arm-none-eabi-gdb' or `gdb-multiarch`) commands:
+ * Load Embox with usual gdb (`arm-none-eabi-gdb` or `gdb-multiarch`) commands:
 
  ```
  $ arm-none-eabi-gdb build/base/bin/embox
