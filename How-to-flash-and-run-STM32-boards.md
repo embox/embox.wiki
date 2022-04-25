@@ -19,7 +19,7 @@ sudo minicom -D /dev/ttyACM0
 
  ```
 
- * Load Embox with usual gdb commands:
+ * Load Embox with usual gdb ('arm-none-eabi-gdb' or `gdb-multiarch`) commands:
 
  ```
  $ arm-none-eabi-gdb build/base/bin/embox
@@ -29,7 +29,7 @@ sudo minicom -D /dev/ttyACM0
  ```
 That's all. Now you Embox image loaded and you will be able to use it. For example, connect to a serial port. You can also use gdb for debugging the image.
 
-N.B. Invoking host `gdb` should be enough for loading embox firmware but for real debugging `gdb-multiarch` (Ubuntu) or `arm-none-eabi-gdb` (Debian, Arch) are required.
+N.B. ARM `gdb` packet may have different names in various distributives knows names: `gdb-multiarch` (Ubuntu) and `arm-none-eabi-gdb` (Arch).
 
 N.B. You can invoke `openocd` without `sudo` when you are in `plugdev` group.
 
