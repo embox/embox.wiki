@@ -4,6 +4,8 @@ This page describes Linux subsystem for Embox. This subsystem provides binary co
 The idea is to make [Linux Kernel Library](https://github.com/lkl/linux) act like a paravirtualized Linux kernel inside of Embox. This makes it possible to redirect detected Linux syscalls into LKL and process them.
 
 ## Development environment
+Currently, the work takes place in `lkl` branch.
+
 LKL can be built only in x86 environment (not x86-64). To deploy x86-32 Virtual Machine with Vagrant:
 ```
 vagrant up
