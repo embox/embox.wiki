@@ -148,3 +148,22 @@ However, it is not possible to disable the sharing of *all* resources in this wa
 
 ### Linux `exit()` syscall
 Currently `exit` Linux syscall is translated to simple Embox's `exit` call. Maybe we should do `lkl_sys_exit`. Looks like without this `kthread` keeps living in LKL.
+
+### `pthread_cond_wait` error
+There is a problem when we do something that hangs the process (e.g. `linux_cat /proc/kmsg`). Stopping the execution with something like `ctrl-C` kills the process but some resource is not released (I suppose, it is `LKL CPU` entity which is used for scheduling inside of LKL) and we get the following error on the next LKL syscall:
+```
+pthread_cond_wait(&sem->cond, &sem->lock): Access denied
+pthread_cond_wait(&sem->cond, &sem->lock): Access denied
+pthread_cond_wait(&sem->cond, &sem->lock): Access denied
+...
+```
+
+### Clock is not implemented
+Clock does not work:
+```
+root@embox:/#load_app linux_cat /proc/uptime
+0.00 0.00
+```
+`timer_alloc`, `timer_set_oneshot` and `timer_free` operations should be provided in `linux-775...32f/tools/lkl/lib/posix-host.c` for LKL from Embox side to support clock.
+
+`third-party/lkl/lkl-embox-support.patch` should be updated in terms of this patch.
