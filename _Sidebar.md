@@ -23,6 +23,7 @@
   * [[Dialog Semiconductor]]
   * [[EFM32ZG-STK3200]]
   * [[IMX]]
+  * [[DE0 Nano SoC]]
 * AARCH64
   * [[QEMU AARCH64 emulator]]
 * x86
