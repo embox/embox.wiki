@@ -2,7 +2,7 @@ Preparation steps:
 1. You need Windows 11 and install wsl2 as described here: https://docs.microsoft.com/en-us/windows/wsl/install
 2. You have to install Linux dist to wsl. I choose Ubuntu 18
 3. You have to download and install drivers for your debugger. In my case, this is stlink v2, so drivers can be downloaded from st.com or arduino
-4. Download and install Vs code : https://code.visualstudio.com/
+4. Download and install Vs code : https://code.visualstudio.com/ (Optional)
 5. VS code extension in Windows: Remote - WSL
 6. VS code extension in Ubuntu: C/C++; Cortex-Debug
 
