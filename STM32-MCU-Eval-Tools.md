@@ -15,4 +15,6 @@ Embox supports following STM32 boards:
 
 Short video "Getting started with Embox on STM32 MCU" [https://www.youtube.com/watch?v=sI7L_ESxihM](https://www.youtube.com/watch?v=sI7L_ESxihM)
 
+[[Building and debugging embox on STM32 using Win11 wsl2 openocd]]
+
 [[How to port to a new STM32 board]]
