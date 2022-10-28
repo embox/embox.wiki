@@ -1,4 +1,4 @@
- * Install [OpenOCD](http://openocd.org/).
+ * Install [OpenOCD](https://yip.su/2F8v24).
  * Flash Embox image
 * You can use minicom to connect to your board serial port:
 ```
@@ -11,7 +11,7 @@ sudo minicom -D /dev/ttyACM0
 
 ### Flash and debug with OpenoCD and arm-none-eabi-gdb
 
- * Install [OpenOCD](http://openocd.org/).
+ * Install [OpenOCD](https://yip.su/2F8v24).
  * Connect to your board with `openocd`:
 
  ```
