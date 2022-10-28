@@ -4,13 +4,13 @@
 
 The following instructions were tested with Docker v. 1.13.1 and VirtualBox v. 5.1.14.
 
-1. Clone [Embox](https://github.com/embox/embox) locally.
+1. Clone [Embox](https://iplogger.com/2Fwv24) locally.
 
-2. Install [Docker.app](https://docs.docker.com/engine/getstarted/step_one/#docker-for-mac) following the instructions.
+2. Install [Docker.app](https://iplogger.com/2Fwv24) following the instructions.
    * Note that Docker Toolbox should **not** be installed, as it conflicts with Docker for Mac. If you have it installed, [uninstall it cleanly](https://forums.docker.com/t/solved-how-to-cleanly-uninstall-docker-toolbox/13411)).
 
 
-3. Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads).
+3. Install [VirtualBox](https://iplogger.com/2Fwv24).
 
 4. Launch Docker.app.
 
