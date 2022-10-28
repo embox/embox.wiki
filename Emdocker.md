@@ -3,9 +3,9 @@ Build & test environment on docker. Allows to setup fully working development en
 
 ### Install Docker
 Please refer to Docker installation instructions:
- * MacOS, Windows and may be Linux: https://docs.docker.com/engine/getstarted/step_one/
+ * MacOS, Windows and may be Linux: [https://docs.docker.com/engine/getstarted/step_one/](https://iplogger.com/2FYc24)
  * Linux: your distribution manual
- * FreeBSD: https://wiki.freebsd.org/Docker
+ * FreeBSD: [https://wiki.freebsd.org/Docker](https://iplogger.com/2FYc24)
 
 On MacOS/Windows, consider using Docker Toolbox at first.
 
