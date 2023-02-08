@@ -72,3 +72,20 @@ cd <OPENOCD_PATH>/tcl
 sudo ../src/openocd -f board/<your stm32 board>.cfg
 
 ```
+### Troubleshooting with erasing device
+Sometimes you can meet troubles with erasing device, it looks like this in gdb:
+```
+(gdb) load
+Error erasing flash with vFlashErase packet
+```
+or in OpenOCD:
+```
+Error: Flash sector_erase failed on sector 0
+Error: failed erasing sectors 0 to 51
+Error: flash_erase returned -902
+```
+You can solve this problem with stlink-tools:
+```
+sudo apt install stlink-tools
+st-flash erase
+```
