@@ -5,6 +5,7 @@ This page describes how to work with Embox on 'ELIoT_MO' dev-board based on [Eli
 You need special 'openocd' to work with this board. To get it you can downloads SDK
  * Windows: https://box.elvees.com/index.php/s/WaQg2dZ2dN7Rykw
  * Linux: https://box.elvees.com/index.php/s/zZHrCaKbbdWc5AN
+
 You can find the binary version in 'ELVEES-Eliot1.SDK/openocd' folder
 
 to run 'openocd' move into 'ELVEES-Eliot1.SDK/openocd' folder and use the following line:
