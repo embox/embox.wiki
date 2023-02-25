@@ -1,7 +1,7 @@
 This page describes how to work with Embox on 'ELIoT_MO' dev-board based on [Eliot MCU](https://elvees.ru/chip/processors-multicore/eliot).
 
-=== Enviroment ===
-==== openocd ====
+### Enviroment
+#### openocd
 You need special 'openocd' to work with this board. To get it you can downloads SDK
  * Windows: https://box.elvees.com/index.php/s/WaQg2dZ2dN7Rykw
  * Linux: https://box.elvees.com/index.php/s/zZHrCaKbbdWc5AN
@@ -13,11 +13,11 @@ to run 'openocd' move into 'ELVEES-Eliot1.SDK/openocd' folder and use the follow
 ./bin/openocd -f interface/cmsis-dap.cfg -f board/eliot1.cfg
 ```
 
-==== privite bootloader ====
+#### privite bootloader
 It needs to flash security bootloader to work with 'embox' on this board. You can find it in 'ELVEES-Eliot1.SDK/devices/eliot1/gcc/simple_bootloader' folder 
 
-=== Embox ===
-==== Building ====
+### Embox
+#### Building
 
 Use template 'platform/elvees/eliot1'
   ```
@@ -25,7 +25,7 @@ Use template 'platform/elvees/eliot1'
   make
   ```
 
-==== Flashing ====
+#### Flashing
 You can use the openocd and arm-none-eabi-gdb as usual for flashing Embox image.
  * run 'openocd'
    ```
