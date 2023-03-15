@@ -25,7 +25,7 @@
   * [[IMX]]
   * [[DE0 Nano SoC]]
   * [[Platform ELVEES Eliot1]]
-  * [[ Platfrom RC Module MT143_05]]
+  * [[ Platform RC Module MT143_05]]
 * AARCH64
   * [[QEMU AARCH64 emulator]]
 * x86
