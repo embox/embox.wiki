@@ -20,12 +20,13 @@
   * [[Raspberry Pi]]
   * [[STM32 MCU Eval Tools]]
   * [[Platform BeagleBoard]]
+  * [[Platform BananaPi m2 zero]]
   * [[Dialog Semiconductor]]
   * [[EFM32ZG-STK3200]]
   * [[IMX]]
   * [[DE0 Nano SoC]]
   * [[Platform ELVEES Eliot1]]
-  * [[ Platform RC Module MT143_05]]
+  * [[Platform RC Module MT143_05]]
 * AARCH64
   * [[QEMU AARCH64 emulator]]
 * x86
