@@ -7,7 +7,7 @@ You can run and test Embox on this board after a few quite simple steps:
   * Prepare some hardware environment:
 
     * Power up your board with USB-A-USB-mini-B cable;
-    * To upload and debug this board needs some external debugger. You have to properly connect it (SWCLK, SWDIO, GND) to JTAG connector;
+    * This board needs some external debugger to upload and debug programm. You have to properly connect it (SWCLK, SWDIO, GND) to JTAG connector;
     * To communicate with Embox connect USB-serial (TTL) cable to 4-pin serial connector (use Tx, Rx and GND).
 
   * Configure and compile with `platform/stm32/f4/stm32f4ve` template:
