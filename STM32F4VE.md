@@ -34,6 +34,6 @@ In case of using ST-LINK V2 dongle command line will look as follows (in new ter
  (gdb) load
  (gdb) continue
  ```
-Enjoy
+  * Enjoy
 
 You can refer our How-to-flash [guide](https://github.com/embox/embox/wiki/How-to-flash-and-run-STM32-boards) for more details.
