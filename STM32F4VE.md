@@ -21,7 +21,7 @@ In case of using ST-LINK V2 dongle command line will look as follows (in new ter
  ```
  $ openocd -f interface/stlink.cfg -f target/stm32f4x.cfg
  ```
- * Start new terminal and connect with board stdio
+ * Start a new terminal and connect to the board
  ```
  $ sudo minicom -D /dev/ttyACM0
 ```
