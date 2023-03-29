@@ -11,6 +11,7 @@ Embox supports following STM32 boards:
 * [[NUCLEO-H743ZI]]
 * [[NUCLEO-H745ZI-Q]]
 * [[NUCLEO L476RG]]
+* [[STM32F4VE]]
 
 [[How to flash and run STM32 boards]]
 
