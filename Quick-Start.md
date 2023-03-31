@@ -63,13 +63,13 @@ If it's correct -- you can use the recommendations from the article(the link is 
 Minimal required packages: *make*, *gcc*, (cross-compiler for target platform. see "Cross-compiler installation").
 Optional packages which are recomended to install at once: *build-essential*, *gcc-multilib*, *curl*, *libmpc-dev*, *python*.
 
-For Debian/Ubuntu:
+***For Debian/Ubuntu***:
 ```
     $ sudo apt-get install make gcc \
         build-essential gcc-multilib \
         curl libmpc-dev python
 ```
-For Arch:
+***For Arch***:
 ```
     $ sudo pacman -S make gcc-multilib cpio qemu
 ```
@@ -87,7 +87,7 @@ Please note, it's required to install another packages if you already set up the
 ```
     $ sudo apt install arm-none-eabi-gcc
 ```
-or for Debian:
+***Debian***:
 ```
     $ sudo apt install gcc-arm-none-eabi
 ```
