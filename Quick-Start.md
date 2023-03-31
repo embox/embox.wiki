@@ -9,36 +9,55 @@ Clone git repository:
 Or download as an archive [https://github.com/embox/embox/releases](https://github.com/embox/embox/releases)
 
 ## Work on Windows or MacOS
-The main Embox development platform is Linux, so all descriptions below are given for Linux. If you are using Windows or MacOS, it’s better to use Docker with already installed environment for starting. You can start using our Docker (emdocker) in the following way:
+### Please follow the next recomendations:
+Download an actual version of PowerShell:
 
- * Install docker for your OS.
- * Make sure docker was installed correctly:
-```
-    $ docker-machine ls
-    $ docker-machine start default
-```
- * Go to Embox root folder.
- * Launch docker:
-```
-    $ ./scripts/docker/docker_start.sh
-```
- * Source the script:
-```
-    $ . ./scripts/docker/docker_rc.sh
-```
-to simplify further work. Roughly speaking, this script mainly creates an alias between `dr` and `docker run`.
+[How to download PowerShell](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.3/)
 
-And than you should prepend every command with `dr` to execute it inside the docker container. For example:
-```
-    $ dr make confload-x86/qemu
-    $ dr make
-    $ dr ./scripts/qemu/auto_qemu
-```
-to configure and build default template for x86.
+Open PowerShell as an administrator and install WSL2 (please pay your attention to the demands on Windows version):
 
-If you have any questions, you can read more about our docker [here](https://github.com/embox/embox/wiki/Emdocker) and [Docker on Mac](https://github.com/embox/embox/wiki/Emdocker-on-Mac).
+[How to install WSL2](https://learn.microsoft.com/en-us/windows/wsl/install-manual)
+```
+    Before the next step upgrade WSL1 to WSL2 if you did'nt do this(the instruction is in a link above).
+    In other way Embox won't run on Windows.
+```
 
-After docker installation you can skip the section "Environment Settings" below and go directly to the section “Build and run on QEMU”.
+### Download Ubuntu from Microsoft Store
+Check your version of WSL the next way: insert the command below in PowerShell:
+```
+    wsl -l -v
+```
+Run the commands below in command line of Ubuntu for installing necessary programs:
+```
+    sudo apt-get update
+    sudo apt-get install unzip
+    sudo apt-get install make
+    sudo apt-get install gcc
+    sudo apt-get install gcc-10-multilib
+    sudo apt-get install qemu-system-x86
+    sudo apt-get install python3
+    sudo apt-get install python-is-python3
+```
+Clone version of embox to yourself(use https or ssh):
+```
+    git clone <https://github.com/embox/embox.git>
+    git clone <git@github.com:embox/embox.git>
+```
+
+Open the directory of the embox project:
+```
+    cd embox
+```
+Run the next three commands:
+```
+    make confload-x86/qemu
+    make
+    ./scripts/qemu/auto_qemu
+```
+P.S.: If you have any problems with running Embox on Windows -- please check a correctness of the inserted commands.
+If it's correct -- you can use the recommendations from the article(the link is below):
+
+[How to solve problems with WSL](https://learn.microsoft.com/en-us/windows/wsl/troubleshooting)
 
 ## Enviroment Settings
 Minimal required packages: *make*, *gcc*, (cross-compiler for target platform. see "Cross-compiler installation").
@@ -48,11 +67,11 @@ For Debian/Ubuntu:
 ```
     $ sudo apt-get install make gcc \
         build-essential gcc-multilib \
-        curl libmpc-dev python unzip
+        curl libmpc-dev python
 ```
 For Arch:
 ```
-    sudo pacman -S make gcc-multilib cpio qemu
+    $ sudo pacman -S make gcc-multilib cpio qemu
 ```
 
 ## Cross-compiler installation
@@ -80,15 +99,21 @@ Extract files from archive and set *PATH* enviroment variable:
 
 ***SPARC, Microblaze, MIPS, PowerPC, MSP430***:
 You can try to use some cross-compiler based on gcc in case if you already have a suitable one.
-But it would be better if you will use our project for cross-compiler installation [https://github.com/embox/crosstool](https://github.com/embox/crosstool).
-You can use already ready-to-use archives from [https://github.com/embox/crosstool/releases](https://github.com/embox/crosstool/releases). Or you can build cross-compiler with the script in the project's root folder:
+
+But it would be better if you will use our project for cross-compiler installation:
+[https://github.com/embox/crosstool](https://github.com/embox/crosstool)
+
+You can use already ready-to-use archives from:
+[https://github.com/embox/crosstool/releases](https://github.com/embox/crosstool/releases)
+
+Or you can build cross-compiler with the script in the project's root folder:
 ```
     $ ./crosstool.sh ARCH
 ```
 As the result ***ARCH-elf-toolchain.tar.bz2*** archive will be created. Than you need to extract files from the archive and set up 'PATH' enviroment variable.
 
 ## QEMU installation
-Supported CPU architectures: x86, ARM, MIPS, Sparc, PPC, Microblaze.
+Supported CPU architectures: `x86`, `ARM`, `MIPS`, `Sparc`, `PPC`, `Microblaze`.
 
 QEMU can be installed in the following way:
 ```
@@ -107,6 +132,7 @@ Set up default configuration for the desired platform:
     $ make confload-<ARCH>/qemu
 ```
 where <ARCH>: x86, arm, mips, ppc, sparc, microblaze.
+
 Example for x86:
 ```
     make confload-x86/qemu
@@ -140,9 +166,13 @@ Now you can execute commands included in the configuration (`mods.conf`). You ca
 Press ***ctrl+’A’*** and then '***x***' to exit from Qemu.
 
 ## Preliminaries to Mybuild build system
-Embox is modular and configurable. Declarative program language Mybuild has been developed for these features. Mybuild allows to describe both single modules and whole target system.
-A module is a base concept for build system. A module description contains: source files list, options which can be set for the module during configuration, and dependences list.
-The configuration is a particular description of the whole system. It contains list of required modules, modules options and build rules (cross-compiler, additional compiler flags, memory map etc.).
+Embox is modular and configurable. Declarative program language Mybuild has been developed for these features.
+Mybuild allows to describe both single modules and whole target system.
+
+A module is a base concept for build system. A module description contains: *source files list*, *options which can be set for the module during configuration*, and *dependences list*.
+
+The configuration is a particular description of the whole system. It contains *list of required modules*, *modules options* and *build rules* (cross-compiler, additional compiler flags, memory map etc.).
+
 Graph of the system will be based on the configuration and modules descriptions.
 Build system then generates different build artifacts: linker scripts, makefiles, headers.
 It's not necesary to include all modules, they will be enabled using dependencies for each module included in the initial configuration list.
@@ -155,14 +185,12 @@ For example, to set up demo configuration for qemu-arm you should do the followi
 ```
     $ make confload-arm/qemu
 ```
-
-Use 
+To get the list of all possible configurations, use:
 ```
     $ make confload
 ```
-to get the list of all possible configurations.
-
 After you set up some configuration you can tune configuration due to your requirements.
+
 You can add ***include \<PACKAGE_NAME\>\<MODULE_NAME\>*** to your ***conf/mods.conf*** file to enable additional application.
 For example, add ***include embox.cmd.help*** to enable ***`help`*** command.
 
@@ -174,12 +202,10 @@ Source code of Embox application is usual POSIX program written in C, and so can
 To add your own simplest application "Hello world" you can do the following:
 
 * Create folder *hello_world* in *src/cmds*:
-
 ```
      $ mkdir src/cmds/hello_world
 ```
 * Create *src/cmds/hello_world/hello_world.c*:
-
 ```
      #include <stdio.h>
 
@@ -187,9 +213,7 @@ To add your own simplest application "Hello world" you can do the following:
           printf("Hello, world!\n");
      }
 ```
-
 * Create file *src/cmds/hello_world/Mybuild* with your module description:
-
 ```
      package embox.cmd
 
@@ -201,25 +225,21 @@ To add your own simplest application "Hello world" you can do the following:
 ```
 
 * Now add the application into your configuration *conf/mods.conf*:
-
 ```
      include embox.cmd.hello_world
 ```
 
 * Build Embox:
-
 ```
      $ make
 ```
 
  * Run Embox:
-
 ```
      $ ./scripts/qemu/auto_qemu
 ```
 
  * Type ***help*** in Embox console to check if there is ***hello_world*** in commands list. Execute ***hello_world*** command and you will see:
-
 ```
      root@embox:/#hello_world
      Hello, world!
@@ -228,7 +248,6 @@ To add your own simplest application "Hello world" you can do the following:
 
 ### Mybuild file for "Hello World"
 Let's look at the Mybuild file from "Hello world" example in more details:
-
 ```
      package embox.cmd
 
