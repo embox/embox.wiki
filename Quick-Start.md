@@ -6,7 +6,7 @@ Clone git repository:
 ```
     $ git clone https://github.com/embox/embox
 ```
-Or download as an archive [https://github.com/embox/embox/releases](https://github.com/embox/embox/releases)
+Or download as an archive from: [https://github.com/embox/embox/releases](https://github.com/embox/embox/releases)
 
 ## Work on Windows or MacOS
 ### Please follow the next recomendations:
@@ -91,7 +91,7 @@ or for Debian:
 ```
     $ sudo apt install gcc-arm-none-eabi
 ```
-You can also download the archive with ARM cross-tools from [https://launchpad.net/gcc-arm-embedded](https://launchpad.net/gcc-arm-embedded)
+You can also download the archive with ARM cross-tools from: [https://launchpad.net/gcc-arm-embedded](https://launchpad.net/gcc-arm-embedded)
 Extract files from archive and set *PATH* enviroment variable:
 ```
     $ export PATH=$PATH:<path to toolchain>/gcc-arm-none-eabi-<version>/bin
@@ -110,7 +110,7 @@ Or you can build cross-compiler with the script in the project's root folder:
 ```
     $ ./crosstool.sh ARCH
 ```
-As the result ***ARCH-elf-toolchain.tar.bz2*** archive will be created. Than you need to extract files from the archive and set up 'PATH' enviroment variable.
+As the result ***ARCH-elf-toolchain.tar.bz2*** archive will be created. Then you need to extract files from the archive and set up 'PATH' enviroment variable.
 
 ## QEMU installation
 Supported CPU architectures: `x86`, `ARM`, `MIPS`, `Sparc`, `PPC`, `Microblaze`.
@@ -149,7 +149,6 @@ Example of how to build with 4 parallel jobs:
 ```
     $ make -j4
 ```
-
 Now you are able to run Embox:
 ```
     $ ./scripts/qemu/auto_qemu
@@ -166,16 +165,25 @@ Now you can execute commands included in the configuration (`mods.conf`). You ca
 Press ***ctrl+’A’*** and then '***x***' to exit from Qemu.
 
 ## Preliminaries to Mybuild build system
-Embox is modular and configurable. Declarative program language Mybuild has been developed for these features.
+***Embox*** is modular and configurable. Declarative program language **Mybuild** has been developed for these features.
 Mybuild allows to describe both single modules and whole target system.
 
-A module is a base concept for build system. A module description contains: *source files list*, *options which can be set for the module during configuration*, and *dependences list*.
+***A module*** is a base concept for build system.
+A ***module description*** contains:
+* source files list
+* options, which can be set for the module during configuration
+* dependences list
 
-The configuration is a particular description of the whole system. It contains *list of required modules*, *modules options* and *build rules* (cross-compiler, additional compiler flags, memory map etc.).
+***The configuration*** is a particular description of the whole system.
+It contains:
+* list of required modules
+* modules options
+* build rules (e. g. cross-compiler, additional compiler flags, memory map etc.).
 
 Graph of the system will be based on the configuration and modules descriptions.
-Build system then generates different build artifacts: linker scripts, makefiles, headers.
-It's not necesary to include all modules, they will be enabled using dependencies for each module included in the initial configuration list.
+
+Build system then generates different build artifacts: `linker scripts`, `makefiles`, `headers`.
+It's not necesary to include all modules, they will be enabled, using dependencies.
 
 Current configuration locates in ***conf/*** folder. It can be set up with:
 ```
