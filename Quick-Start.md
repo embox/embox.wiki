@@ -38,7 +38,7 @@ Run the commands below in command line of Ubuntu for installing necessary progra
     sudo apt-get install python3
     sudo apt-get install python-is-python3
 ```
-Clone version of embox to yourself(use https or ssh):
+Clone version of embox to yourself (use https or ssh):
 ```
     git clone <https://github.com/embox/embox.git>
     git clone <git@github.com:embox/embox.git>
@@ -55,7 +55,7 @@ Run the next three commands:
     ./scripts/qemu/auto_qemu
 ```
 P.S.: If you have any problems with running Embox on Windows -- please check a correctness of the inserted commands.
-If it's correct -- you can use the recommendations from the article(the link is below):
+If it's correct -- you can use the recommendations from the article (the link is below):
 
 [How to solve problems with WSL](https://learn.microsoft.com/en-us/windows/wsl/troubleshooting)
 
