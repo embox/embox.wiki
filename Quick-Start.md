@@ -83,11 +83,11 @@ Optional packages which are recomended to install at once: *build-essential*, *g
 Usually, these packages are already installed for your OS. You are also required to install `gcc-multilib`.
 Please note, it's required to install another packages if you already set up the environment on Windows or MacOS by yourself.
 
-***ARM***:
+### ARM:
 ```
     $ sudo apt install arm-none-eabi-gcc
 ```
-***Debian***:
+### Or for Debian:
 ```
     $ sudo apt install gcc-arm-none-eabi
 ```
@@ -115,7 +115,7 @@ As the result ***ARCH-elf-toolchain.tar.bz2*** archive will be created. Then you
 ## QEMU installation
 Supported CPU architectures: `x86`, `ARM`, `MIPS`, `Sparc`, `PPC`, `Microblaze`.
 
-QEMU can be installed in the following way:
+***QEMU*** *can be installed in the following way:*
 ```
     $ sudo apt-get install qemu-system-<ARCH>
 ```
@@ -133,11 +133,11 @@ Set up default configuration for the desired platform:
 ```
 where <ARCH>: x86, arm, mips, ppc, sparc, microblaze.
 
-Example for x86:
+Example for ***x86***:
 ```
     make confload-x86/qemu
 ```
-Build Embox:
+***Build Embox:***
 ```
     $ make
 ```
@@ -149,7 +149,7 @@ Example of how to build with 4 parallel jobs:
 ```
     $ make -j4
 ```
-Now you are able to run Embox:
+***Now you are able to run Embox:***
 ```
     $ ./scripts/qemu/auto_qemu
 ```
@@ -160,7 +160,7 @@ Embox kernel start
 	unit: initializing embox.mem.vmem_alloc: done
 ```
 If all unit tests passed successfully and all modules loaded, then command prompt will appear.
-Now you can execute commands included in the configuration (`mods.conf`). You can start with ***help*** command which prints list of available commands.
+Now you can execute commands included in the configuration (`mods.conf`). You can start with ***help*** command, which prints list of available commands.
 
 Press ***ctrl+’A’*** and then '***x***' to exit from Qemu.
 
