@@ -83,11 +83,11 @@ Optional packages which are recomended to install at once: *build-essential*, *g
 Usually, these packages are already installed for your OS. You are also required to install `gcc-multilib`.
 Please note, it's required to install another packages if you already set up the environment on Windows or MacOS by yourself.
 
-### ARM:
+***ARM***:
 ```
     $ sudo apt install arm-none-eabi-gcc
 ```
-### Or for Debian:
+***Or for Debian***:
 ```
     $ sudo apt install gcc-arm-none-eabi
 ```
