@@ -39,7 +39,12 @@ If you add @BuildDepends annotation to your cmd description you can use in your 
 #### Annotations for 'source'
 
 ##### @AddPrefix
+@AddPrefix adds folder for source file(s)
 ##### @IncludeExport
+##### @IncludePath
+@IncludePath add folder for #include directives
+##### @Cflags
+@Cflags adds flags for C compiler
 ##### @InitFS
 @InitFS exports specified file (source) into embox's initfs as part of rootfs.cpio archive.
 optional parameter: target_dir="directory"
