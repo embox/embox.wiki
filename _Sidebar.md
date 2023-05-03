@@ -51,24 +51,24 @@
 
 ### Examples
 * Audio
-  * [[PJSIP on STM32]]
   * [[AUDIO on STM32]]
+  * [[PJSIP on STM32]]
 * FPGA
   * [[DE0 Nano SoC]]
-* [[GY 30 I2C light sensor on STM32]]
-* Graphics
-  * [[Qt on STM32]]
-  * [[Nuklear]]
-  * [[OpenCV on STM32]]
-* USB
-  * [[Using USB on qemu]] 
-  * [[USB gadget on STM32]]
 * FS
   * [[NFS server]]
   * [[Samba]]
-* [[C Plus Plus]]
+* Graphics
+  * [[Nuklear]]
+  * [[OpenCV on STM32]]
+  * [[Qt on STM32]]
 * NET
   * [[Iperf]]
+* USB
+  * [[USB gadget on STM32]]
+  * [[Using USB on qemu]] 
+* [[C Plus Plus]]
+* [[GY 30 I2C light sensor on STM32]]
 
 ### Development
 * [[Mybuild Annotations]]
