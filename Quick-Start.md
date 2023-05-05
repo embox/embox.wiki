@@ -214,7 +214,7 @@ To add your own simplest application "Hello world" you can do the following:
      $ mkdir src/cmds/hello_world
 ```
 * Create *src/cmds/hello_world/hello_world.c*:
-```
+```c
      #include <stdio.h>
 
      int main(int argc, char **argv) {
@@ -222,7 +222,7 @@ To add your own simplest application "Hello world" you can do the following:
      }
 ```
 * Create file *src/cmds/hello_world/Mybuild* with your module description:
-```
+```Groovy
      package embox.cmd
 
      @AutoCmd
@@ -256,7 +256,7 @@ To add your own simplest application "Hello world" you can do the following:
 
 ### Mybuild file for "Hello World"
 Let's look at the Mybuild file from "Hello world" example in more details:
-```
+```Groovy
      package embox.cmd
 
      @AutoCmd
