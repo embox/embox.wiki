@@ -71,10 +71,11 @@
 * [[GY 30 I2C light sensor on STM32]]
 
 ### Development
-* [[Mybuild Annotations]]
-* [[Device tree]]
 * [[Autotest]]
+* [[Device tree]]
 * [[Memory consumption analysis]]
+* [[Mybuild Annotations]]
+* [[VSCode]]
 
 ### Libraries
 * [[FPS]]
