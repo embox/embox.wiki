@@ -29,14 +29,8 @@ wsl -l -v
 ```
 Run the commands below in command line of Ubuntu for installing necessary programs:
 ```
-sudo apt-get update
-sudo apt-get install unzip
-sudo apt-get install make
-sudo apt-get install gcc
-sudo apt-get install gcc-10-multilib
-sudo apt-get install qemu-system-x86
-sudo apt-get install python3
-sudo apt-get install python-is-python3
+sudo apt update
+sudo apt install unzip make gcc gcc-10-multilib qemu-system-x86 python3 python-is-python3
 ```
 Clone version of embox to yourself (use https or ssh):
 ```
@@ -65,9 +59,7 @@ Optional packages which are recomended to install at once: *build-essential*, *g
 
 ***For Debian/Ubuntu***:
 ```
-sudo apt-get install make gcc \
-        build-essential gcc-multilib \
-        curl libmpc-dev python
+sudo apt install make gcc build-essential gcc-multilib curl libmpc-dev python
 ```
 ***For Arch***:
 ```
@@ -78,7 +70,7 @@ sudo pacman -S make gcc-multilib cpio qemu
 
 ***x86***:
 ```
-sudo apt-get install gcc
+sudo apt install gcc
 ```
 Usually, these packages are already installed for your OS. You are also required to install `gcc-multilib`.
 Please note, it's required to install another packages if you already set up the environment on Windows or MacOS by yourself.
@@ -117,13 +109,13 @@ Supported CPU architectures: `x86`, `ARM`, `MIPS`, `Sparc`, `PPC`, `Microblaze`.
 
 ***QEMU*** *can be installed in the following way:*
 ```
-sudo apt-get install qemu-system-<ARCH>
+sudo apt install qemu-system-<ARCH>
 ```
 Where <ARCH>: i386, arm, sparc, mips, ppc or misc (for microblaze).
 
 Notice: QEMU packages for all supported architectures can be installed with a single command:
 ```
-sudo apt-get install qemu-system
+sudo apt install qemu-system
 ```
 
 ## Build and run on QEMU
