@@ -4,7 +4,7 @@ It’s better to get started with Embox running on QEMU emulator, which supports
 ## Getting Embox
 Clone git repository:
 ```
-    $ git clone https://github.com/embox/embox
+git clone https://github.com/embox/embox
 ```
 Or download as an archive from: [https://github.com/embox/embox/releases](https://github.com/embox/embox/releases)
 
@@ -25,34 +25,34 @@ In other way Embox won't run on Windows.
 ### Download Ubuntu from Microsoft Store
 Check your version of WSL the next way: insert the command below in PowerShell:
 ```
-    wsl -l -v
+wsl -l -v
 ```
 Run the commands below in command line of Ubuntu for installing necessary programs:
 ```
-    sudo apt-get update
-    sudo apt-get install unzip
-    sudo apt-get install make
-    sudo apt-get install gcc
-    sudo apt-get install gcc-10-multilib
-    sudo apt-get install qemu-system-x86
-    sudo apt-get install python3
-    sudo apt-get install python-is-python3
+sudo apt-get update
+sudo apt-get install unzip
+sudo apt-get install make
+sudo apt-get install gcc
+sudo apt-get install gcc-10-multilib
+sudo apt-get install qemu-system-x86
+sudo apt-get install python3
+sudo apt-get install python-is-python3
 ```
 Clone version of embox to yourself (use https or ssh):
 ```
-    git clone <https://github.com/embox/embox.git>
-    git clone <git@github.com:embox/embox.git>
+git clone <https://github.com/embox/embox.git>
+git clone <git@github.com:embox/embox.git>
 ```
 
 Open the directory of the embox project:
 ```
-    cd embox
+cd embox
 ```
 Run the next three commands:
 ```
-    make confload-x86/qemu
-    make
-    ./scripts/qemu/auto_qemu
+make confload-x86/qemu
+make
+./scripts/qemu/auto_qemu
 ```
 P.S.: If you have any problems with running Embox on Windows -- please check a correctness of the inserted commands.
 If it's correct -- you can use the recommendations from the article (the link is below):
@@ -65,36 +65,36 @@ Optional packages which are recomended to install at once: *build-essential*, *g
 
 ***For Debian/Ubuntu***:
 ```
-    $ sudo apt-get install make gcc \
+sudo apt-get install make gcc \
         build-essential gcc-multilib \
         curl libmpc-dev python
 ```
 ***For Arch***:
 ```
-    $ sudo pacman -S make gcc-multilib cpio qemu
+sudo pacman -S make gcc-multilib cpio qemu
 ```
 
 ## Cross-compiler installation
 
 ***x86***:
 ```
-    $ sudo apt-get install gcc
+sudo apt-get install gcc
 ```
 Usually, these packages are already installed for your OS. You are also required to install `gcc-multilib`.
 Please note, it's required to install another packages if you already set up the environment on Windows or MacOS by yourself.
 
 ***ARM***:
 ```
-    $ sudo apt install arm-none-eabi-gcc
+sudo apt install arm-none-eabi-gcc
 ```
 ***Or for Debian***:
 ```
-    $ sudo apt install gcc-arm-none-eabi
+sudo apt install gcc-arm-none-eabi
 ```
 You can also download the archive with ARM cross-tools from: [https://launchpad.net/gcc-arm-embedded](https://launchpad.net/gcc-arm-embedded)
 Extract files from archive and set *PATH* enviroment variable:
 ```
-    $ export PATH=$PATH:<path to toolchain>/gcc-arm-none-eabi-<version>/bin
+export PATH=$PATH:<path to toolchain>/gcc-arm-none-eabi-<version>/bin
 ```
 
 ***SPARC, Microblaze, MIPS, PowerPC, MSP430***:
@@ -108,7 +108,7 @@ You can use already ready-to-use archives from:
 
 Or you can build cross-compiler with the script in the project's root folder:
 ```
-    $ ./crosstool.sh ARCH
+./crosstool.sh ARCH
 ```
 As the result ***ARCH-elf-toolchain.tar.bz2*** archive will be created. Then you need to extract files from the archive and set up 'PATH' enviroment variable.
 
@@ -117,41 +117,41 @@ Supported CPU architectures: `x86`, `ARM`, `MIPS`, `Sparc`, `PPC`, `Microblaze`.
 
 ***QEMU*** *can be installed in the following way:*
 ```
-    $ sudo apt-get install qemu-system-<ARCH>
+sudo apt-get install qemu-system-<ARCH>
 ```
 Where <ARCH>: i386, arm, sparc, mips, ppc or misc (for microblaze).
 
 Notice: QEMU packages for all supported architectures can be installed with a single command:
 ```
-    $ sudo apt-get install qemu-system
+sudo apt-get install qemu-system
 ```
 
 ## Build and run on QEMU
 Set up default configuration for the desired platform:
 ```
-    $ make confload-<ARCH>/qemu
+make confload-<ARCH>/qemu
 ```
 where <ARCH>: x86, arm, mips, ppc, sparc, microblaze.
 
 Example for ***x86***:
 ```
-    make confload-x86/qemu
+make confload-x86/qemu
 ```
 ***Build Embox:***
 ```
-    $ make
+make
 ```
 or for parallel building:
 ```
-    $ make -jN
+make -jN
 ```
 Example of how to build with 4 parallel jobs:
 ```
-    $ make -j4
+make -j4
 ```
 ***Now you are able to run Embox:***
 ```
-    $ ./scripts/qemu/auto_qemu
+./scripts/qemu/auto_qemu
 ```
 Console output example:
 ```
@@ -187,15 +187,15 @@ It's not necesary to include all modules, they will be enabled, using dependenci
 
 Current configuration locates in ***conf/*** folder. It can be set up with:
 ```
-    $ make confload-<CONF_NAME>
+make confload-<CONF_NAME>
 ```
 For example, to set up demo configuration for qemu-arm you should do the following:
 ```
-    $ make confload-arm/qemu
+make confload-arm/qemu
 ```
 To get the list of all possible configurations, use:
 ```
-    $ make confload
+make confload
 ```
 After you set up some configuration you can tune configuration due to your requirements.
 
@@ -211,59 +211,59 @@ To add your own simplest application "Hello world" you can do the following:
 
 * Create folder *hello_world* in *src/cmds*:
 ```
-     $ mkdir src/cmds/hello_world
+mkdir src/cmds/hello_world
 ```
 * Create *src/cmds/hello_world/hello_world.c*:
 ```c
-     #include <stdio.h>
+#include <stdio.h>
 
-     int main(int argc, char **argv) {
-          printf("Hello, world!\n");
-     }
+int main(int argc, char **argv) {
+    printf("Hello, world!\n");
+}
 ```
 * Create file *src/cmds/hello_world/Mybuild* with your module description:
 ```Groovy
-     package embox.cmd
+package embox.cmd
 
-     @AutoCmd
-     @Cmd(name = "hello_world", help="First Embox application")
-     module hello_world {
-     	source "hello_world.c"
-     }
+@AutoCmd
+@Cmd(name = "hello_world", help="First Embox application")
+module hello_world {
+    source "hello_world.c"
+}
 ```
 
 * Now add the application into your configuration *conf/mods.conf*:
 ```
-     include embox.cmd.hello_world
+include embox.cmd.hello_world
 ```
 
 * Build Embox:
 ```
-     $ make
+make
 ```
 
  * Run Embox:
 ```
-     $ ./scripts/qemu/auto_qemu
+./scripts/qemu/auto_qemu
 ```
 
  * Type ***help*** in Embox console to check if there is ***hello_world*** in commands list. Execute ***hello_world*** command and you will see:
 ```
-     root@embox:/#hello_world
-     Hello, world!
-     root@embox:/#
+root@embox:/#hello_world
+Hello, world!
+root@embox:/#
 ```
 
 ### Mybuild file for "Hello World"
 Let's look at the Mybuild file from "Hello world" example in more details:
 ```Groovy
-     package embox.cmd
+package embox.cmd
 
-     @AutoCmd
-     @Cmd(name = "hello_world", help=”First Embox application”)
-     module hello_world {
-     	source "hello_world.c"
-     }
+@AutoCmd
+@Cmd(name = "hello_world", help=”First Embox application”)
+module hello_world {
+    source "hello_world.c"
+}
 ```
 
 The first line contains package name ***embox.cmd***. In Embox all modules are organized into packages.
