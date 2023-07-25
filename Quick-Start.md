@@ -30,7 +30,7 @@ wsl -l -v
 Run the commands below in command line of Ubuntu for installing necessary programs:
 ```
 sudo apt update
-sudo apt install unzip make gcc gcc-10-multilib qemu-system-x86 python3 python-is-python3
+sudo apt install qemu-system-x86 curl unzip make gcc gcc-10-multilib python3 python-is-python3
 ```
 Clone version of embox to yourself (use https or ssh):
 ```
