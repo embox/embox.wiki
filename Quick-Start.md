@@ -260,3 +260,7 @@ module hello_world {
 
 The first line contains package name ***embox.cmd***. In Embox all modules are organized into packages.
 Full module name consist of the corresponding package name appended with module name. Module name is defined in string ***module hello_world***.
+
+### Contributing
+
+To contribute to the project, read about project's [Git workflow](https://github.com/embox/embox/wiki/Contributing%3A-Git-workflow).
