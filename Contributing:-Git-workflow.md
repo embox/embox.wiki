@@ -103,12 +103,15 @@ compiles and passes all tests (well, it tends to).
 
 *Hack, hack, hack...*
 
+Keep [commit message agreements](
+https://github.com/embox/embox/wiki/Contributing%3A-Git-commit-message-agreements).
+
 ### Synchronize with the upstream
 
 Before publishing your work please pick up all recent upstream changes. May be
 someone has added a fix for a bug that you were forced to work around?
 
-The main point here is to `rebase`, i.e. "replay" your changes on top of the
+The main point here is to `rebase`, i.e. "[replay](https://github.com/embox/embox/wiki/Contributing%3A-Git-cheatsheet#linearize-the-branch-and-catch-up-recent-changes-from-the-upstream)" your changes on top of the
 updated `upstream/master`.
 
   - When doing `pull`, always do it with `--rebase` to avoid unnecessary merge
