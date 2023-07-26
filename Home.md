@@ -16,6 +16,8 @@ Embox is suitable for Internet Of Things (IoT). It has well TCP/IP stack, a rich
 
 Embox is suitable for robots. It allows to combine in one system tasks with rich functionalities and real-time tasks. You can create your own POSIX compatible application to control servos, motors, sensors etc., communicating with your robot through a network at the same time.
 
+To get started, read [Quick Start](https://github.com/embox/embox/wiki/Quick-Start).
+
 You can find our old wiki in [ archive](http://web.archive.org/web/20160105031702/https://code.google.com/p/embox/wiki/QuickOverview)
  * [in Russian](http://web.archive.org/web/20160105031702/https://code.google.com/p/embox/wiki/QuickOverview?wl=ru )
  * [in English](http://web.archive.org/web/20160105031702/https://code.google.com/p/embox/wiki/QuickOverview?wl=en )
