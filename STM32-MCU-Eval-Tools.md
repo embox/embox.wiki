@@ -2,6 +2,7 @@ This page describes supporting Embox of [STM32 MCU Eval Tools](https://www.st.co
 
 Embox supports following STM32 boards:
 * [[STM32VLDISCOVERY]]
+* [[NUCLEO-F207ZG]]
 * [[STM32F3DISCOVERY]]
 * [[STM32F4DISCOVERY]]
 * [[NUCLEO-F429ZI]]
