@@ -5,6 +5,10 @@
 The board has an integrated debugger that allows to program it with single USB-A-USB-mini-B wire. You can run and test Embox after a few quite simple steps.
 
  * Configure and compile with `platform/stm32/f2/nucleo_f207zg` template.
+ * Open a terminal with /dev/ttyACM0 and baudrate 115200 for example minicom:
+ ```
+ sudo minicom -D /dev/ttyACM0
+ ```
  * Connect with OpenOCD:
  ```
  $ sudo ../src/openocd -f interface/stlink-v2-1.cfg -f target/stm32f2x.cfg
