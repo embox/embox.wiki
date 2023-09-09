@@ -37,6 +37,31 @@ $ ls /dev/ttyUSB*
 $ ./scripts/maixbit-flash.sh /dev/ttyUSB0
 ```
 
+## Debug
+
+### openocd
+
+https://github.com/qingpeng9802/build-maix-bit-k210-bare-metal-debug-dev-env
+
+### embox kgdb
+
+* add this to ./conf/mods.conf
+
+```
+include embox.arch.riscv.sw_breakpoint_ops
+include embox.arch.riscv.gdbstub
+include embox.kernel.kgdb
+```
+
+* launch GDB
+
+```
+$ gdb-multiarch ./build/base/bin/embox
+...
+(gdb) set serial baud 115200
+(gdb) target remote /dev/ttyUSB0
+```
+
 ## GPIO
 
 GPIO driver is work in progress.
