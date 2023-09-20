@@ -27,6 +27,7 @@
   * [[DE0 Nano SoC]]
   * [[Platform ELVEES Eliot1]]
   * [[Platform RC Module MT143_05]]
+  * [[Platform RC Module MB77_07]]
 * AARCH64
   * [[QEMU AARCH64 emulator]]
 * x86
