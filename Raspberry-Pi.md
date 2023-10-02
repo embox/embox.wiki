@@ -41,7 +41,7 @@ Once you have built the kernel you are ready to run it on QEMU. Just type on the
 
 1. We will use a micro SD card to boot, so let's get the bootloader first.
 
-    * Download Raspbian Lite here https://www.raspberrypi.org/downloads/raspbian/. It is useful because you then can choose what to boot - Linux or Embox.
+    * Download Raspbian Lite here https://downloads.raspberrypi.org/raspbian_lite_latest. It is useful because you then can choose what to boot - Linux or Embox.
     * Install to SD card - `dd bs=4M if=2020-02-13-raspbian-buster-lite.img of=/dev/sdX conv=fsync`. More information about how to write the image to your SD card is available [here](https://www.raspberrypi.org/documentation/installation/installing-images/linux.md).
 2. Compile Embox.
     ```
