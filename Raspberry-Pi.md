@@ -21,9 +21,9 @@ More information on the patched version of QEMU for emulating RPi can be found a
 * [Raspberry Pi Bare Bones - Testing your operating system (QEMU)](http://wiki.osdev.org/Raspberry_Pi_Bare_Bones#Testing_your_operating_system_.28QEMU.29)
 
 #### Building Embox for QEMU
-There is a special `confload-platform/raspberry_pi/rpi1-model-b` configuration template for Raspberry Pi. So first of all, preload it with:
+There is a special configuration template for Raspberry Pi. So first of all, preload it with:
 ```
-    make confload-platform/raspberry_pi/rpi1-model-b
+    make confload-platform/raspberry_pi/rpi1-qemu
 ```
 After that build the kernel using the following command:
 ```
