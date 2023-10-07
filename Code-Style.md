@@ -14,6 +14,17 @@ Basic rules of code design are listed below.
 
 We also have .clang-format config file in the root directory, so you can use it in your favorite IDE to fit our code base.
 
+* Install clang-format on Ubuntu/Debian:
+```
+sudo apt update
+sudo apt install clang-format
+```
+
+* Format a file using clang-format:
+```
+clang-format -i <file>
+```
+
 ### Text placement
 
 The length of the rows should not exceed 80 characters.
