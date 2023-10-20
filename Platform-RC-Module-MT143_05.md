@@ -3,7 +3,7 @@ This page describes how to work with Embox on ['MT143.05'](https://www.module.ru
 ### Embox
 #### Building
 
-Use template 'platform/elvees/eliot1'
+Use template 'platform/module/mt143_05'
   ```
   make confload-platform/module/mt143_05
   make
