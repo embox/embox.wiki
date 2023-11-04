@@ -3,7 +3,7 @@
 [32F746GDISCOVERY](https://www.st.com/en/evaluation-tools/32f746gdiscovery.html) has STM32F746NGH6 microcontroller featuring 1 Mbytes of Flash memory and 340 Kbytes of RAM. 
 The board has integrated debugger that allows to program it with single USB-A-USB-mini-B wire.
 
-[32F769IDISCOVERY](https://www.st.com/en/evaluation-tools/32f769idiscovery.html) has STM32F746NGH6 microcontroller featuring 2 Mbytes of Flash memory and 520 Kbytes of RAM. 
+[32F769IDISCOVERY](https://www.st.com/en/evaluation-tools/32f769idiscovery.html) has STM32F769NIH6 microcontroller featuring 2 Mbytes of Flash memory and 520 Kbytes of RAM. 
 The board has integrated debugger that allows to program it with single USB-A-USB-micro-B wire.
 
 <img src="https://www.st.com/content/ccc/fragment/product_related/rpn_information/board_photo/group0/5b/1e/e6/2e/d1/1b/45/44/32f769i-disco.jpg/files/stm32f769i-disco.jpg/_jcr_content/translations/en.stm32f769i-disco.jpg" width="320" align="right">
