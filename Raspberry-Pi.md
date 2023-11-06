@@ -9,11 +9,11 @@ In order to emulate the Raspberry Pi on QEMU you need a patched version of the e
     git clone -b rpi https://github.com/embox/qemu.git
     cd qemu
     git submodule update --init pixman
-    git submodule update --init dtc
     ./configure --target-list=arm-softmmu --disable-werror 
     make
 ```
 Of course, you are free to use `configure` options to install QEMU wherever you want in your filesystem.
+PS you can use `git submodule update --init dtc` for some reason
 
 More information on the patched version of QEMU for emulating RPi can be found at the following links:
 * [QEMU patches for RPi emulation - Initial release](https://www.raspberrypi.org/forums/viewtopic.php?t=26561&p=725758)
