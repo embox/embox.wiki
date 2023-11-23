@@ -28,6 +28,7 @@
   * [[Platform ELVEES Eliot1]]
   * [[Platform RC Module MT143_05]]
   * [[Platform RC Module MB77_07]]
+  * [[Vostok_UNO_VN035]]
 * AARCH64
   * [[QEMU AARCH64 emulator]]
 * x86
