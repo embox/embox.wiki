@@ -7,7 +7,7 @@ For porting Embox on your STM32 board you need following:
 * Demo template
 
 ### STM32Cube
-Embox uses STM32Cube frameworks to supporting STM32. So first of all you need to make available STM32Cube for your series into Embox if it has not added yet. Today Embox supports following series: F1, F3, F4, F7, L4, H7. You can see a actual list in the folder 'third-party/bsp/'. You can see how to add a new STM32Cube in third-party/bsp/stm32f4cube. Here a version for stm32f4 series is placed.
+Embox uses STM32Cube frameworks to supporting STM32. So first of all you need to make available STM32Cube for your series into Embox if it has not added yet. Today Embox supports following series: F1, F3, F4, F7, L1, L4, H7. You can see a actual list in the folder 'third-party/bsp/'. You can see how to add a new STM32Cube in third-party/bsp/stm32f4cube. Here a version for stm32f4 series is placed.
 
 ### Platform modules
 It also needs at least 
