@@ -1,4 +1,4 @@
-[STM32L152C-DISCOVERY](https://www.st.com/en/evaluation-tools/32l152cdiscovery.html?sc=stm32l152c-discovery) is a STM32L1 Discovery kit featurnig 256 Kbytes of flash memory and 32 Kbytes of RAM.
+[STM32L152C-DISCOVERY](https://www.st.com/en/evaluation-tools/32l152cdiscovery.html?sc=stm32l152c-discovery) is a STM32L1 Discovery kit featuring 256 Kbytes of flash memory and 32 Kbytes of RAM.
 
 <img src="https://www.st.com/bin/ecommerce/api/image.PF258515.en.feature-description-include-personalized-no-cpn-large.jpg" width="320" align="right">
 
