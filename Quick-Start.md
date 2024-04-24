@@ -64,6 +64,7 @@ sudo apt install make gcc build-essential gcc-multilib curl libmpc-dev python
 ***For Arch***:
 ```
 sudo pacman -S make gcc-multilib cpio qemu
+yay -S python2-bin
 ```
 
 ## Cross-compiler installation
