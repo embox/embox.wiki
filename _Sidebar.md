@@ -43,6 +43,7 @@
 * RISC-V
   * [[QEMU RISC-V emulator]]
   * [[MAiX BiT]]
+  * [[Vostok_VG015_DEV]]
 * PowerPC
   * [[QEMU PowerPC emulator]]
 * [[DLX (Microblaze)]]
