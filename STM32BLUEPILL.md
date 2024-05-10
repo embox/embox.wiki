@@ -39,7 +39,7 @@ TX    <--->   RXD0/PA10
 
 Whole things similar to this picture:
 
-<img src="https://github.com/embox/embox/wiki/images/platforms/stm32bluepillconnect.jpg" width="320" height="240">
+<img src="https://github.com/embox/embox/wiki/images/platforms/stm32_bluepillconnect.jpg" width="320" height="240">
 
 And then run:
 ```bash
