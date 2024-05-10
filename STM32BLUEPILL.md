@@ -25,7 +25,6 @@ arm-none-eabi-gdb build/base/bin/embox
 (gdb) target extended-remote :3333
 (gdb) monitor reset halt
 (gdb) load
-(gdb) monitor reset
 ```
 - Before you entry `continue` in gdb, you need to set up UART communication. You need a UART-to-USB adapter or RDC1-USB-UART adapter, then connect them this way:
 ```
