@@ -43,6 +43,7 @@ access to usb:
 ***
 
 Configure Windows for USB : [https://docs.microsoft.com/en-us/windows/wsl/connect-usb](https://yip.su/2FWz24)
+
 If you have completed the configuration using the above link, you can ignore the following content.
 
 Download and install [https://github.com/dorssel/usbipd-win/releases](https://yip.su/2FWz24)
