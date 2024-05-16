@@ -9,7 +9,7 @@ $ gcc --version
 Check if you install the related **gcc-multilib**
 
 ```bash
-$ apt-cache dumpavail | egrep ^Package | egrep gcc | egrep 'multilib$'
+$ apt list --installed | grep 'multilib'
 ```
 
 If the output didn't match up, Please update your tool-version. Read more in [quick_start](https://github.com/embox/embox/wiki/Quick-Start) 
