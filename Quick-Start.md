@@ -74,6 +74,9 @@ yay -S python2-bin
 sudo apt install gcc
 ```
 Usually, these packages are already installed for your OS. You are also required to install `gcc-multilib`.
+
+If `sudo apt install gcc-multilib` does not work, try using `sudo apt install gcc-<current_version>-multilib`.
+
 Please note, it's required to install another packages if you already set up the environment on Windows or MacOS by yourself.
 
 ***ARM***:
