@@ -53,7 +53,7 @@ You can use [Nuklear](https://github.com/vurtun/nuklear) gui library. Try templa
 
 ### Loading files to QSPI
 
-That's what command `qspi_load` is used for. It uses TFTP protocol to load files via ethernet. This command is included in template `arm/stm32f764g-discovery`.
+That's what command `qspi_load` is used for. It uses TFTP protocol to load files via ethernet. This command is included in template `platform/stm32/f7/stm32f746g-discovery`.
 
 #### Configuring host
 For most GNU/Linux distributions there are tftpd or tftpd-hpa packages, so just install one of them from your repos, for example
