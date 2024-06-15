@@ -3,6 +3,8 @@
 ### GSoC
 * [[Google Summer of Code 2020]]
 * [[Google Summer of Code 2021]]
+### [Open Source Promotion Plan (OSPP)](https://summer-ospp.ac.cn/)
+* [[OSPP 2024]]
 ### Demos
   * [[PJSIP]]
   * [[Qt]]
