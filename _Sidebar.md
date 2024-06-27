@@ -14,6 +14,7 @@
   * [[Quake3]]
   * [[HTTP Server]]
   * [[LVGL]]
+  * [[FFMPEG]]
 
 ### Supported platforms
 * [[Embox on QEMU emulator]]
