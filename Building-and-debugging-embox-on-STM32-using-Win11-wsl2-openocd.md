@@ -44,13 +44,15 @@ access to usb:
 
 Configure Windows for USB : [https://docs.microsoft.com/en-us/windows/wsl/connect-usb](https://yip.su/2FWz24)
 
+The following documentation largely overlaps with the Microsoft documentation.
+
 Download and install [https://github.com/dorssel/usbipd-win/releases](https://yip.su/2FWz24)
 
 Reboot
 
 Run PowerShell as Administrator:
 
-`usbipd wsl list`
+`usbipd list`
 
 You have to see something like this:
 
@@ -73,7 +75,7 @@ For me:
 
 `usbipd wsl attach --busid 2-2`
 
-Now you have to see after `usbipd wsl list`:
+Now you have to see after `usbipd list`:
 
 BUSID  VID:PID    DEVICE                                                        STATE
 

@@ -50,6 +50,16 @@ Framebuffer: 640x480 32bpp
 Image: 512x480; Threshold=20
 root@embox:/#
 ```
+
+To play a video file, run `imagecapture sample.avi` in Embox console
+If everythings is all right you will see
+```
+root@embox:/#imagecapture sample.avi
+[ INFO:0] VIDEOIO: Enabled backends(3, sorted by priority): FFMPEG(1000); CV_IMAGES(990); CV_MJPEG(980)
+Video file opened successfully
+root@embox:/#
+```
+
 And also you will see borders in qemu graphic screen
 ![](https://raw.githubusercontent.com/wiki/embox/embox/images/opencv-on-qemu.jpg)
 

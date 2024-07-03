@@ -25,7 +25,6 @@ arm-none-eabi-gdb build/base/bin/embox
 (gdb) target extended-remote :3333
 (gdb) monitor reset halt
 (gdb) load
-(gdb) monitor reset
 ```
 - Before you entry `continue` in gdb, you need to set up UART communication. You need a UART-to-USB adapter or RDC1-USB-UART adapter, then connect them this way:
 ```
@@ -39,7 +38,7 @@ TX    <--->   RXD0/PA10
 
 Whole things similar to this picture:
 
-<img src="https://github.com/embox/embox/wiki/images/platforms/stm32bluepillconnect.jpg" width="320" height="240">
+<img src="https://github.com/embox/embox/wiki/images/platforms/stm32_bluepillconnect.jpg" width="320" height="240">
 
 And then run:
 ```bash

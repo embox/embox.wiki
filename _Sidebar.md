@@ -3,6 +3,8 @@
 ### GSoC
 * [[Google Summer of Code 2020]]
 * [[Google Summer of Code 2021]]
+### [Open Source Promotion Plan (OSPP)](https://summer-ospp.ac.cn/)
+* [[OSPP 2024]]
 ### Demos
   * [[PJSIP]]
   * [[Qt]]
@@ -12,6 +14,7 @@
   * [[Quake3]]
   * [[HTTP Server]]
   * [[LVGL]]
+  * [[FFMPEG]]
 
 ### Supported platforms
 * [[Embox on QEMU emulator]]
@@ -73,6 +76,7 @@
 * [[iec61850]]
 * [[C Plus Plus]]
 * [[GY 30 I2C light sensor on STM32]]
+* [[STM32FLASHER]]
 
 ### Development
 * [[Autotest]]

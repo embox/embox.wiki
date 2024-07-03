@@ -53,7 +53,7 @@ You can use [Nuklear](https://github.com/vurtun/nuklear) gui library. Try templa
 
 ### Loading files to QSPI
 
-That's what command `qspi_load` is used for. It uses TFTP protocol to load files via ethernet. This command is included in template `arm/stm32f764g-discovery`.
+That's what command `qspi_load` is used for. It uses TFTP protocol to load files via ethernet. This command is included in template `platform/stm32/f7/stm32f746g-discovery`.
 
 #### Configuring host
 For most GNU/Linux distributions there are tftpd or tftpd-hpa packages, so just install one of them from your repos, for example
@@ -70,9 +70,9 @@ Root directory probably will be /var/lib/tftpboot or /srv/tftp, copy file to thi
 
 #### Configuring STM32F7Discovery
 
-1. Load template for `stm32f764g-discovery`:
+1. Load template for `stm32f746g-discovery`:
 ```
-    make confload-arm/stm32f764g-discovery
+    make confload-platform/stm32/f7/stm32f746g-discovery
 ```
 2. Build it and load to stm32f7 (look start of this page for details)
 3. In Embox console execute the following command (assume host has IP 192.168.2.1 and file name is `target_file.bin`)
