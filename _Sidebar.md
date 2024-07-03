@@ -76,6 +76,7 @@
 * [[iec61850]]
 * [[C Plus Plus]]
 * [[GY 30 I2C light sensor on STM32]]
+* [[STM32FLASHER]]
 
 ### Development
 * [[Autotest]]
