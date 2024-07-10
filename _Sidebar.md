@@ -39,6 +39,7 @@
   * [[Bochs simulator]]
   * [[Platform Bifferboard]]
   * [[Platform PC]]
+  * [[QEMU Multi-Processor]]
 * MIPS
   * [[QEMU MIPS emulator]]
   * [[Platform Baikal-T1 BFK]]
