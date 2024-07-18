@@ -5,7 +5,7 @@ There is OpenCV port on Embox. It is tested on qemu-system-arm with 'integrator-
 
 'Canny' filter example to detect edges (source code is `project/opencv/cmds/edges.cpp` in Embox) is used by default for all platform. So you should run 
 ```
-   edges fruits.png 20
+	edges fruits.png 20
 ```
 in Embox console if the command is not started automaticaly.
 
@@ -34,7 +34,7 @@ make: *** [Makefile:40: all] Error 2
 
 For fixing just call 'make' ones again
 ```
-   make
+	make
 ```
 
 2. Run Embox through auto_qemu script
@@ -51,7 +51,10 @@ Image: 512x480; Threshold=20
 root@embox:/#
 ```
 
-To play a video file, run `imagecapture sample.avi` in Embox console
+And also you will see borders in qemu graphic screen
+![](https://raw.githubusercontent.com/wiki/embox/embox/images/opencv-on-qemu.jpg)
+
+4. To play a video file, run `imagecapture sample.avi` in Embox console
 If everythings is all right you will see
 ```
 root@embox:/#imagecapture sample.avi
@@ -59,9 +62,13 @@ root@embox:/#imagecapture sample.avi
 Video file opened successfully
 root@embox:/#
 ```
-
-And also you will see borders in qemu graphic screen
-![](https://raw.githubusercontent.com/wiki/embox/embox/images/opencv-on-qemu.jpg)
+#### Note:
+To run video player demo, ffmpeg must be enabled in the build. Go to mods.conf and change:
+```
+	include third_party.lib.opencv.opencv_with_ffmpeg
+	include third_party.lib.opencv.all
+	//include third_party.lib.opencv.opencv_without_ffmpeg
+```
 
 ## [[OpenCV on STM32]]
 Here you can see how to run [[OpenCV on STM32]]
