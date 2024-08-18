@@ -1,6 +1,7 @@
 ## Get cross-compiler
 ### Linux
-You can download prebuild cross-compiler for some Linux distributives from [https://www.sifive.com/software](https://www.sifive.com/software).
+It's high recommend to install to build from source code [here](https://github.com/riscv-collab/riscv-gnu-toolchain), using **multilib**.
+You can also download prebuild cross-compiler for some Linux distributives from [https://www.sifive.com/software](https://www.sifive.com/software).
 
 For ubuntu (debian):
 
@@ -15,7 +16,7 @@ setup PATH enviroment
 `PATH="/opt/riscv64-unknown-elf-gcc-8.2.0-2019.05.3-x86_64-linux-ubuntu14/bin:"$PATH`
 
 ### macOS
- You should do the same as for Linux, but of cause install appropriate cross-compiler
+If you have troubles when builing the source code. Here is the [official installation](https://github.com/riscv-software-src/homebrew-riscv) method using [Homebrew](http://brew.sh/)
 
 ## Get QEMU
 
