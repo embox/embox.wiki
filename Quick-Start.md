@@ -59,7 +59,7 @@ yay -S python2-bin
 ```
 ***For fedora***:
 ```
-sudo dnf install make gcc build-essential gcc-multilib curl libmpc-dev python
+sudo dnf install make gcc cpio qemu patch curl python
 ```
 ## Cross-compiler installation (Ubuntu for example)
 
