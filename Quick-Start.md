@@ -8,7 +8,16 @@ git clone https://github.com/embox/embox
 ```
 Or download as an archive from: [https://github.com/embox/embox/releases](https://github.com/embox/embox/releases)
 
-## Work on Windows or MacOS
+## Work on MacOS
+### Please follow the next recomendations:
+Install a **Homebrew** package management tool from the [Homebrew](https://brew.sh/) offical page
+
+just run the following command, **brew** is smart enough for installing dependence
+```
+brew install i686-elf-binutils i686-elf-gcc awk cpio qemu python
+```
+
+## Work on Windows
 ### Please follow the next recomendations:
 Download an actual version of PowerShell:
 
@@ -22,38 +31,20 @@ Open PowerShell as an administrator and install WSL2 (please pay your attention 
 In other way Embox won't run on Windows.
 
 
-### Download Ubuntu from Microsoft Store
+### Download one linux distribution from Microsoft Store
 Check your version of WSL the next way: insert the command below in PowerShell:
 ```
 wsl -l -v
 ```
-Run the commands below in command line of Ubuntu for installing necessary programs:
-```
-sudo apt update
-sudo apt install qemu-system-x86 curl unzip make gcc gcc-10-multilib python3 python-is-python3
-```
-Clone version of embox to yourself (use https or ssh):
-```
-git clone <https://github.com/embox/embox.git>
-git clone <git@github.com:embox/embox.git>
-```
 
-Open the directory of the embox project:
-```
-cd embox
-```
-Run the next three commands:
-```
-make confload-x86/qemu
-make
-./scripts/qemu/auto_qemu
-```
 P.S.: If you have any problems with running Embox on Windows -- please check a correctness of the inserted commands.
 If it's correct -- you can use the recommendations from the article (the link is below):
 
 [How to solve problems with WSL](https://learn.microsoft.com/en-us/windows/wsl/troubleshooting)
 
-## Enviroment Settings
+After finished installing linux distribution, you can jump to the [Linux distributions](#Linux-distributions) part
+
+## Linux distributions
 Minimal required packages: *make*, *gcc*, (cross-compiler for target platform. see "Cross-compiler installation").
 Optional packages which are recomended to install at once: *build-essential*, *gcc-multilib*, *curl*, *libmpc-dev*, *python*.
 
@@ -66,47 +57,58 @@ sudo apt install make gcc build-essential gcc-multilib curl libmpc-dev python
 sudo pacman -S make gcc-multilib cpio qemu
 yay -S python2-bin
 ```
+***For fedora***:
+```
+sudo dnf install make gcc build-essential gcc-multilib curl libmpc-dev python
+```
+## Cross-compiler installation (Ubuntu for example)
 
-## Cross-compiler installation
-
-***x86***:
+- For running embox on ***x86*** arch:
 ```
 sudo apt install gcc
 ```
-Usually, these packages are already installed for your OS. You are also required to install `gcc-multilib`.
+> Usually, these packages are already installed for your OS. Make sure you installed the `gcc` with relating `gcc-multilib`
+> If `sudo apt install gcc-multilib` does not work, try using `sudo apt install gcc-<current_version>-multilib`.
+>
+> **If you are MacOS user**: The system `gcc` maybe links to `clang` which not supports. You **Must uncomment** or manually **add** the content in `conf/build.conf`:
+>
+> ```
+> CROSS_COMPILE = i686-elf-
+> ```
 
-If `sudo apt install gcc-multilib` does not work, try using `sudo apt install gcc-<current_version>-multilib`.
-
-Please note, it's required to install another packages if you already set up the environment on Windows or MacOS by yourself.
-
-***ARM***:
+- For running embox on ***ARM*** arch:
 ```
+# ubuntu
 sudo apt install arm-none-eabi-gcc
 ```
-***Or for Debian***:
 ```
+# Debian
 sudo apt install gcc-arm-none-eabi
 ```
-You can also download the archive with ARM cross-tools from: [https://launchpad.net/gcc-arm-embedded](https://launchpad.net/gcc-arm-embedded)
-Extract files from archive and set *PATH* enviroment variable:
-```
-export PATH=$PATH:<path to toolchain>/gcc-arm-none-eabi-<version>/bin
-```
+> You can also download the archive with ARM cross-tools from: [https://launchpad.net/gcc-arm-embedded](https://launchpad.net/gcc-arm-embedded)
+> Extract files from archive and set *PATH* enviroment variable:
+> ```
+> export PATH=$PATH:<path to toolchain>/gcc-arm-none-eabi-<version>/bin
+> ```
 
-***SPARC, Microblaze, MIPS, PowerPC, MSP430***:
-You can try to use some cross-compiler based on gcc in case if you already have a suitable one.
+- For running embox on ***SPARC, Microblaze, MIPS, PowerPC, MSP430***:
 
-But it would be better if you will use our project for cross-compiler installation:
+> You can try to use some cross-compiler based on gcc in case if you already have a suitable one.
+> 
+> But it would be better if you will use our project for cross-compiler installation:
 [https://github.com/embox/crosstool](https://github.com/embox/crosstool)
+> 
+> You can use already ready-to-use archives from:
+> [https://github.com/embox/crosstool/releases](https://github.com/embox/crosstool/releases)
 
-You can use already ready-to-use archives from:
-[https://github.com/embox/crosstool/releases](https://github.com/embox/crosstool/releases)
+- For running embox on ***RISCV***
+> You can set enviroment by following the page: [[QEMU RISC-V emulator]]
 
-Or you can build cross-compiler with the script in the project's root folder:
+- You can also build cross-compiler with the script in the project's root folder:
 ```
 ./crosstool.sh ARCH
 ```
-As the result ***ARCH-elf-toolchain.tar.bz2*** archive will be created. Then you need to extract files from the archive and set up 'PATH' enviroment variable.
+> As the result ***ARCH-elf-toolchain.tar.bz2*** archive will be created. Then you need to extract files from the archive and set up 'PATH' enviroment variable.
 
 ## QEMU installation
 Supported CPU architectures: `x86`, `ARM`, `MIPS`, `Sparc`, `PPC`, `Microblaze`.
