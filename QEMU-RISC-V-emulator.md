@@ -1,9 +1,11 @@
 ## Get cross-compiler
 ### Linux
-It's high recommend to install to build from source code [here](https://github.com/riscv-collab/riscv-gnu-toolchain), using **multilib**.
+
+**It's highly recommended to install to build from source code [here](https://github.com/riscv-collab/riscv-gnu-toolchain).** To configure with **multilib**.
+
 You can also download prebuild cross-compiler for some Linux distributives from [https://www.sifive.com/software](https://www.sifive.com/software).
 
-For ubuntu (debian):
+### Ubuntu (debian):
 
 `wget https://static.dev.sifive.com/dev-tools/riscv64-unknown-elf-gcc-8.2.0-2019.05.3-x86_64-linux-ubuntu14.tar.gz`
 
@@ -20,8 +22,12 @@ If you have troubles when builing the source code. Here is the [official install
 
 ## Get QEMU
 
-### Build
-`wget https://download.qemu.org/qemu-4.2.0.tar.xz`
+### Build binary from source code
+
+Get source code:
+```
+git clone https://github.com/qemu/qemu.git
+```
 
 And configure as described on [QEMU wiki page](https://wiki.qemu.org/Documentation/Platforms/RISCV)
 
@@ -31,14 +37,19 @@ build
 
 `make`
 
-### Install binary on Linux
+### Install pre-build binary on Linux distributions
 
 You can download appropriate version from [https://www.sifive.com/software](https://www.sifive.com/software) section "Prebuilt RISC‑V GCC Toolchain and Emulator" 
 
-### Install on macOS
-You can install QEMU with support RISC-V as described on [officail qemu site](https://www.qemu.org/download/#macos)
+or use package management tool. (apt, dnf, pacman .etc)
 
-May be required to set up PATH environment or call qemu with full path.
+### Install pre-build binary on macOS
+You can install QEMU with support RISC-V as described on [officail qemu site](https://www.qemu.org/download/#macos), which requires to set up PATH environment to where qemu is installed.
+
+or just using **brew** command (which will automaticly install qemu with all archs)
+```
+brew install qemu
+```
 
 qemu-system-riscv32 supports 'sifive_e' from version 4.1.0
 
