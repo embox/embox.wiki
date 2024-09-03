@@ -11,8 +11,7 @@ $ make confload-x86/smp
 For example if you want 4 cpus
 
 ```
-@Runlevel(2) include embox.arch.x86.kernel.smp(max_supported_cores=4)
-@Runlevel(2) include embox.arch.x86.kernel.cpu(cpu_count=4)
+@Runlevel(1) include embox.arch.x86.kernel.cpu(cpu_count=4)
 ```
 
 - Then start compiling and running. **Take care of the `-smp N` option, N is the number of total cores**
