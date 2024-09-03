@@ -6,7 +6,9 @@ Running Multi-Processor on Embox based on the QEMU environment which you can fin
 $ make confload-x86/smp
 ```
 
-- By default there are **2** cores, But it can be configured by editing `conf/mods.conf`, **Be sure that `cpu_count` is greater than or equal to `max_supported_cores`** (e.g. Add to 4 cores)
+- By default there are **2** cores, it can be configured by editing `conf/mods.conf` You can modify option `cpu_count` to total cpu number you want, but the Max CPU number by now is **8**.
+
+For example if you want 4 cpus
 
 ```
 @Runlevel(2) include embox.arch.x86.kernel.smp(max_supported_cores=4)
