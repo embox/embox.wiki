@@ -48,6 +48,7 @@
   * [[QEMU RISC-V emulator]]
   * [[MAiX BiT]]
   * [[Vostok_VG015_DEV]]
+  * [[MIKRON_MIK32_DEV]]
   * [[QEMU RISC-V Multi-Processor]]
 * PowerPC
   * [[QEMU PowerPC emulator]]
