@@ -108,6 +108,7 @@
 * [[Troubleshooting]]
 * [[QEMU with GRUB2 and Syslinux]]
 * [[LKL subsystem]]
+* [[Beremiz]]
 
 ### [[Mybuild]] - build system
 * [[Mybuild Build sequence]]
