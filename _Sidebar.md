@@ -44,6 +44,7 @@
   * [[QEMU MIPS emulator]]
   * [[Platform Baikal-T1 BFK]]
   * [[Platform duinomite]]
+  * [[Platform Ralink rt5350]]
 * RISC-V
   * [[QEMU RISC-V emulator]]
   * [[MAiX BiT]]
