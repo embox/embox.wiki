@@ -17,8 +17,8 @@ These examples can be launched through two Qt plugins
 ## Qt on QEMU
 ### Build
 You should choose one of prepared templates for examples:
-* project/qt4/arm_qemu - `make confload project/qt4/arm_qemu`
-* project/qt4/x86_qemu - `make project/qt4/x86_qemu`
+* project/qt4/arm_qemu - `make confload-project/qt4/arm_qemu`
+* project/qt4/x86_qemu - `make confload-project/qt4/x86_qemu`
 
 to choose what plugin you want to use (vnc or emboxfb) you have to keep uncommented one of follow lines:
 ```
