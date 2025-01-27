@@ -45,8 +45,5 @@ python3.9 -m venv ./.venv
 
 ## Run Beremiz
 ```shell
-cd <path_to_embox>
-```
-```shell
-./scripts/beremiz.sh <path_to_beremiz>
+./.venv/bin/python ./Beremiz.py
 ```
