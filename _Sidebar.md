@@ -5,6 +5,7 @@
 * [[Google Summer of Code 2021]]
 ### [Open Source Promotion Plan (OSPP)](https://summer-ospp.ac.cn/)
 * [[OSPP 2024]]
+* [[OSPP 2025]]
 ### Demos
   * [[PJSIP]]
   * [[Qt]]
