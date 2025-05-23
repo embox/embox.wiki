@@ -111,6 +111,7 @@
 * [[QEMU with GRUB2 and Syslinux]]
 * [[LKL subsystem]]
 * [[Beremiz]]
+* [[4diac Forte]]
 
 ### [[Mybuild]] - build system
 * [[Mybuild Build sequence]]
