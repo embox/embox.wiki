@@ -48,6 +48,7 @@
   * [[Platform Ralink rt5350]]
 * RISC-V
   * [[QEMU RISC-V emulator]]
+  * [[QEMU emulator in S-mode with SBI]]
   * [[MAiX BiT]]
   * [[Vostok_VG015_DEV]]
   * [[MIKRON_MIK32_DEV]]
