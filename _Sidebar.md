@@ -16,6 +16,7 @@
   * [[HTTP Server]]
   * [[LVGL]]
   * [[FFMPEG]]
+  * [[Nanomodbus]]
 
 ### Supported platforms
 * [[Embox on QEMU emulator]]
