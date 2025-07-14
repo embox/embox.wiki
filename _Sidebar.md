@@ -16,8 +16,7 @@
   * [[HTTP Server]]
   * [[LVGL]]
   * [[FFMPEG]]
-  * [[ISM43362 wifi module ]]
-
+  * [[ISM43362 wifi module]]
   * [[Nanomodbus]]
 
 ### Supported platforms
