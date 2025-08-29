@@ -24,6 +24,12 @@ wget -O milandr_openocd.zip https://support.milandr.ru/upload/iblock/039/m3ba46b
 ```
 
 ### Unpack the archive
+```
+unzip milandr_openocd.zip
+```
+```
+cd openocd_mdr_patch
+```
 
 ### Apply patches
 ```
@@ -34,7 +40,7 @@ git apply --verbose openocd_mdr.patch
 
 ```
    ./bootstrap
-   ./configure
+   ./configure --disable-werror
 ```
 
 ### build
