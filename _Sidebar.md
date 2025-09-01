@@ -12,6 +12,7 @@
   * [[Nuklear]]
   * [[OpenCV]]
   * [[Mesa3D]]
+  * [[Tflite‐micro-:-Hello-World-example]]
   * [[Quake3]]
   * [[HTTP Server]]
   * [[LVGL]]
