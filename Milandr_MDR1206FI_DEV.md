@@ -6,17 +6,6 @@ install prerequisites
 `sudo apt-get install automake libtool libusb-1.0-0 libusb-1.0-0-dev`
 
 
-
-
-### Clone OpenOCD
-clone original openocd repo
-
-`git clone https://github.com/openocd-org/openocd.git`
-
-### switch to revision v0.12.0
-
-`git checkout tags/v0.12.0`
-
 ### Download openocd patches
 Download openocd patches for mdr1206fi from ([https://support.milandr.ru/products/mikrokontrollery_i_protsessory/mdr1206fi/](https://support.milandr.ru/products/mikrokontrollery_i_protsessory/mdr1206fi/) )
 ```
@@ -25,15 +14,26 @@ wget -O milandr_openocd.zip https://support.milandr.ru/upload/iblock/039/m3ba46b
 
 ### Unpack the archive
 ```
-unzip milandr_openocd.zip
+unzip milandr_openocd.zip -d milandr_openocd
 ```
+### Clone OpenOCD
+clone original openocd repo
+
+`git clone https://github.com/openocd-org/openocd.git`
+### Move to the folder
 ```
-cd openocd_mdr_patch
+cd openocd
 ```
+
+### switch to revision v0.12.0
+
+`git checkout tags/v0.12.0`
+
+
 
 ### Apply patches
 ```
-git apply --verbose openocd_mdr.patch
+git apply --verbose  ../milandr_openocd/openocd_mdr_patch/openocd_mdr.patch
 ```
 
 ### Configure
