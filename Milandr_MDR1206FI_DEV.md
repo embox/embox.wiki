@@ -71,8 +71,8 @@ load
 continue
 ```
 
-Open terminal on /dev/ttsUSB1 with 115200 baudrate
-`sudo minicom -D /dev/ttyUSB1`
+Open terminal on /dev/ttyUSB1 with 115200 baudrate
+`sudo minicom -D /dev/ttyUSB1 -b 115200`
 
 
 
