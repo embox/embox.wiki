@@ -56,6 +56,7 @@
   * [[Vostok_VG015_DEV]]
   * [[MIKRON_MIK32_DEV]]
   * [[Milandr_MDR1206FI_DEV]]
+  * [[Milandr_EVU_BA]]
   * [[QEMU RISC-V Multi-Processor]]
 * PowerPC
   * [[QEMU PowerPC emulator]]
