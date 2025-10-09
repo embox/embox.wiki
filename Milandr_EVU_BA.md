@@ -3,7 +3,7 @@ configuration
 
 openocd
 
-`./bin/openocd -f ~/work/baikal/mcu-sdk-linux-1.3/Tools/OpenOCD/share/openocd/scripts/board/bmcu_evu-ba.cfg`
+`./bin/openocd -f ./share/openocd/scripts/board/bmcu_evu-ba.cfg`
 
 gdb
 connect
