@@ -2,12 +2,14 @@ configuration
 `make confload-platform/baikal/evu_ba`
 
 openocd
-
-`./bin/openocd -f ./share/openocd/scripts/board/bmcu_evu-ba.cfg`
-
+```
+./bin/openocd -f ./share/openocd/scripts/board/bmcu_evu-ba.cfg
+```
 gdb
 connect
-`tar ext:3336`
+```
+tar ext:3336
+```
 
 load
 ```
