@@ -17,4 +17,5 @@ load
 ```
 
 breakpoints
-hardware breakpoints are used `hb`
+hardware breakpoints are used
+`hb`
