@@ -36,7 +36,7 @@ make -j5
 ```
 ### run
 ```bash
-./scripts/qemu/auto_qemu
+./scripts/qemu/auto_qemu_with_sd_card
 ```
 
 
