@@ -85,6 +85,9 @@
   * [[USB gadget on STM32]]
   * [[Using USB on qemu]]
 * [[iec61850]]
+* [[Beremiz]]
+* [[4diac Forte]]
+* [[Ardupilot]]
 * [[C Plus Plus]]
 * [[GY 30 I2C light sensor on STM32]]
 * [[STM32FLASHER]]
@@ -116,8 +119,6 @@
 * [[Troubleshooting]]
 * [[QEMU with GRUB2 and Syslinux]]
 * [[LKL subsystem]]
-* [[Beremiz]]
-* [[4diac Forte]]
 
 ### [[Mybuild]] - build system
 * [[Mybuild Build sequence]]
