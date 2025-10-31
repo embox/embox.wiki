@@ -48,7 +48,7 @@ forte_add_sourcefile_hcpp(LED_ON) # Add it for each FB
 
 ```
 
-More about creating your FBs [HERE](https://github.com/eclipse-4diac/4diac-documentation/blob/main/src/tutorials/createOwnTypes.adoc).
+More about creating your FBs [HERE](https://github.com/eclipse-4diac/4diac-documentation/blob/main/src/tutorials/createowntypes.adoc).
 
 ## Usage
 
