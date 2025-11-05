@@ -50,3 +50,9 @@ source path/to/venv/bin/activate
 mavproxy.py --out 10.0.2.16:14550 --master tcp:10.0.2.16:5760 --sitl 10.0.2.16:5501 --map --console
 ```
 
+### commands
+```
+mode guided
+arm throttle
+takeoff 40
+```
