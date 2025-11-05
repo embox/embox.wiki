@@ -49,6 +49,7 @@
   * [[Platform Baikal-T1 BFK]]
   * [[Platform duinomite]]
   * [[Platform Ralink rt5350]]
+  * [[Platform KOMDIV64]]
 * RISC-V
   * [[QEMU RISC-V emulator]]
   * [[QEMU emulator in S-mode with SBI]]
