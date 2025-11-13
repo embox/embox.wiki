@@ -4,7 +4,7 @@ Use
 ```
 make -j(nproc) GEN_LINKER_MAP=y
 ```
-to generate map
+to genarate map
 then
 
 For example, to determine how much memory consume each POOL in the system you should use
