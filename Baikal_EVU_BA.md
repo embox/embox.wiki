@@ -1,24 +1,26 @@
-configuration
-`make confload-platform/baikal/evu_ba`
+## configuration
+```
+make confload-platform/baikal/evu_ba
+```
 
-openocd
+## openocd
 ```
 ./bin/openocd -f ./share/openocd/scripts/board/bmcu_evu-ba.cfg
 ```
-gdb
-connect
+## gdb
+### connect
 ```
 tar ext:3336
 ```
 
-load
+### load
 ```
 monitor bmcu_clocks_25mhz
 monitor bmcu_flash_erase
 load
 ```
 
-breakpoints
+### breakpoints
 hardware breakpoints are used
 ```
 hb
