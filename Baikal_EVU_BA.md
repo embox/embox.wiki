@@ -5,6 +5,7 @@ make confload-platform/baikal/evu_ba
 
 ## openocd
 ```
+cd <path to SDK>/mcu-sdk-linux-1.3/Tools/OpenOCD/
 ./bin/openocd -f ./share/openocd/scripts/board/bmcu_evu-ba.cfg
 ```
 ## gdb
