@@ -2,7 +2,7 @@
 
 #### Clone ArduPilot repository (Embox fork)
 ```shell
-git clone --recurse-submodules https://github.com/embox/ardupilot.git
+git clone --recurse-submodules git@github.com:embox/ardupilot.git
 ```
 ```shell
 cd ardupilot
