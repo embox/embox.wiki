@@ -1,0 +1,32 @@
+## Required QEMU
+* https://github.com/espressif/qemu
+
+## Compiling QEMU
+Information on how to compile this QEMU can be found at:
+
+https://github.com/espressif/esp-toolchain-docs/tree/main/qemu/esp32 
+
+in the "Compiling QEMU" section.
+
+## Run
+
+The path must be specified before QEMU, which you downloaded from the link above.
+
+```
+make confload-platform/espressif/esp32c3
+make
+~/qemu/build/qemu-system-riscv32 -M esp32c3 -kernel ~/embox/build/base/bin/embox
+```
+
+## Run with gdb
+
+The path must be specified before QEMU, which you downloaded from the link above.
+
+First terminal:
+```
+~/qemu/build/qemu-system-riscv32 -M esp32c3 -kernel ~/embox/build/base/bin/embox -nographic -S -gdb tcp::1234
+```
+Second terminal:
+```
+gdb-multiarch ./build/base/bin/embox
+```
