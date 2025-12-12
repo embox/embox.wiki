@@ -7,6 +7,17 @@ Information on how to compile this QEMU can be found at:
 https://github.com/espressif/esp-toolchain-docs/tree/main/qemu/esp32 
 
 in the "Compiling QEMU" section.
+```
+./configure --target-list=xtensa-softmmu,riscv32-sotfmmu \
+    --enable-gcrypt \
+    --enable-slirp \
+    --enable-debug \
+    --enable-sdl \
+    --disable-strip --disable-user \
+    --disable-capstone --disable-vnc \
+    --disable-gtk
+```
+
 
 ## Run
 
