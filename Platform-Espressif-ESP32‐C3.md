@@ -45,7 +45,7 @@ First terminal:
 ```
 AUTOQEMU_PREFIX=<path_to_espressif_qemu_dir>/build/ ./scripts/qemu/auto_qemu -s -S
 ```
-
+or
 ```
 ~/qemu/build/qemu-system-riscv32 -M esp32c3 -kernel ~/embox/build/base/bin/embox -nographic -S -gdb tcp::1234
 ```
