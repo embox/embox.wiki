@@ -26,6 +26,14 @@ The path must be specified before QEMU, which you downloaded from the link above
 ```
 make confload-platform/espressif/esp32c3
 make
+```
+
+run qemu 
+```
+AUTOQEMU_PREFIX=<path_to_espressif_qemu_dir>/build/ ./scripts/qemu/auto_qemu
+```
+or
+```
 ~/qemu/build/qemu-system-riscv32 -M esp32c3 -kernel ~/embox/build/base/bin/embox
 ```
 
@@ -34,6 +42,10 @@ make
 The path must be specified before QEMU, which you downloaded from the link above.
 
 First terminal:
+```
+AUTOQEMU_PREFIX=<path_to_espressif_qemu_dir>/build/ ./scripts/qemu/auto_qemu -s -S
+```
+
 ```
 ~/qemu/build/qemu-system-riscv32 -M esp32c3 -kernel ~/embox/build/base/bin/embox -nographic -S -gdb tcp::1234
 ```
