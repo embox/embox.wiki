@@ -53,3 +53,38 @@ Second terminal:
 ```
 gdb-multiarch ./build/base/bin/embox
 ```
+
+## Installing ESP-IDF
+```
+git clone https://github.com/espressif/esp-idf.git
+```
+```
+source ~/esp-idf/export.sh
+```
+```
+mkdir -p ~/esp && cd ~/esp
+```
+```
+cp -r $IDF_PATH/examples/get-started/hello_world .
+```
+```
+cd hello_world
+```
+```
+idf.py set-target esp32c3
+```
+```
+idf.py build
+```
+```
+cd build
+```
+```
+esptool --chip esp32c3 merge-bin --pad-to-size 4MB -o flash_image.bin @flash_args
+```
+
+## Running ESP-IDF on QEMU
+
+```
+~/qemu/build/qemu-system-riscv32 -nographic -machine esp32c3 -drive file=$(pwd)/flash_image.bin,if=mtd,format=raw
+```
