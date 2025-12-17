@@ -59,6 +59,7 @@
   * [[Milandr_MDR1206FI_DEV]]
   * [[Baikal_EVU_BA]]
   * [[QEMU RISC-V Multi-Processor]]
+  * [[ESP32-C3]]
 * PowerPC
   * [[QEMU PowerPC emulator]]
 * [[DLX (Microblaze)]]
