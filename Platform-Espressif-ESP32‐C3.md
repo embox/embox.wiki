@@ -87,6 +87,6 @@ esptool --chip esp32c3 merge-bin --pad-to-size 4MB -o flash_image.bin @flash_arg
 
 ```
 ~/qemu/build/qemu-system-riscv32 -nographic \
-    -machine esp32 \
+    -machine esp32c3 \
     -drive file=flash_image.bin,if=mtd,format=raw
 ```
