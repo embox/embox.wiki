@@ -1,0 +1,1 @@
+https://github.com/embox/embox/wiki/Platform-Espressif-ESP32%E2%80%90C3
