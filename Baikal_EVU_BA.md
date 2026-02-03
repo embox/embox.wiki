@@ -1,3 +1,5 @@
+Documentation for Baikal-U MCU [https://www.baikalelectronics.ru/about/press-center/news/4905/](https://www.baikalelectronics.ru/about/press-center/news/4905/)
+ 
 ## configuration
 ```
 make confload-platform/baikal/evu_ba
