@@ -88,4 +88,5 @@ You can solve this problem with stlink-tools:
 ```
 sudo apt install stlink-tools
 st-flash erase
+st-flash --connect-under-reset erase
 ```
