@@ -30,7 +30,7 @@ To use SPI devices, add an SPI bus driver to `mods.conf`. For example, for sabre
 ```
 include embox.driver.spi.imx6_ecspi
 
-/* there is an 'sst25vf016b' flash device on this bus */
+
 @Runlevel(1) include embox.driver.spi.imx6_ecspi1(
 base_addr=0x02008000, pins_group=1)
 
