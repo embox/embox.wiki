@@ -42,6 +42,6 @@ More here [[Arducopter-HAL-Embox]]
 
 Run embox with ardupilot:
 ```
-AUTOQEMU_PREFIX=../qemu/build/ ./scripts/qemu/auto_qemu -device bmp280,bus=i2c-bus.0,address=0x76
+AUTOQEMU_PREFIX=path/to/qemu/build/ ./scripts/qemu/auto_qemu -device bmp280,bus=i2c-bus.0,address=0x76
 ```
 
