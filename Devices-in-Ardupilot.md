@@ -1,6 +1,6 @@
 # I2C
 
-To use I2C devices, add an I2C bus driver to `mods.conf`. For example, for sabrelight:
+To use I2C devices, add an I2C bus driver to `mods.conf`. For example, for sabrelite:
 
 ```
 include embox.driver.i2c.imx_i2c(log_level="LOG_ERR")
