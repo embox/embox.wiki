@@ -37,7 +37,8 @@ make ext_conf EXT_PROJECT_PATH=<path_to_ArduPilot>
 
 #### Load ArduPilot configuration
 ```shell
-make confload-ext_project/ArdupilotEmbox/embox_nucleo_f429zi
+make confload-ext_project/ArdupilotEmbox/embox_vostok_vg015_dev # for vg015
+make confload-ext_project/ArdupilotEmbox/embox_nucleo_f429zi # for nucleo-f429zi
 ```
 
 #### Build Embox in [ArduPilot venv](#Activate-ArduPilot-venv)
@@ -61,6 +62,9 @@ make -j$(nproc)
  (gdb) monitor reset
  (gdb) continue
  ```
+#### Load Embox on VG015
+
+[[Vostok_vg015_dev]]
 
 #### Run QGroundControl
 ```
