@@ -12,7 +12,7 @@ base_addr=0x21A0000, irq_num=68, i2c_pins_select=0)
 base_addr=0x21A4000, irq_num=69, i2c_pins_select=1)
 ```
 
-Then enable the driver in `ardupilot/libraries/AP_HAL/boards/embox.h`. Example:
+Then enable the driver in `embox/conf/ardupilot_conf.h`. Example:
 
 ```
 #define AP_BARO_ENABLED 1
@@ -48,7 +48,7 @@ cs_port=2, cs_pin=20, dev_name="mpu6000")
 Make sure to remember the `dev_name`, as it will be used later.
 
 Finally, enable the device in  
-`ardupilot/libraries/AP_HAL/boards/embox.h`:
+`embox/conf/ardupilot_conf.h`:
 
 ```
 #define HAL_INS_PROBE_LIST
