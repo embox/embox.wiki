@@ -73,6 +73,9 @@
 * Audio
   * [[AUDIO on STM32]]
   * [[PJSIP on STM32]]
+* CAN
+  * [[CAN on qemu]]
+  * [[MCP2515]]
 * FPGA
   * [[DE0 Nano SoC]]
 * FS
