@@ -6,7 +6,6 @@
 ### [Open Source Promotion Plan (OSPP)](https://summer-ospp.ac.cn/)
 * [[OSPP 2024]]
 * [[OSPP 2025]]
-* [[OSPP 2026]]
 ### Demos
   * [[PJSIP]]
   * [[Qt]]
