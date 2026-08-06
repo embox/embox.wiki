@@ -35,7 +35,7 @@ And
 
 Configure and build embox:
 ```
-make confload-ext_project/ArdupilotEmbox/embox_sabrelight
+make confload-ext_project/ArdupilotEmbox/embox_sabrelite
 make -j16
 ```
 More here [[Arducopter-HAL-Embox]]

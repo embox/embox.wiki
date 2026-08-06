@@ -25,7 +25,7 @@ Then enable the driver in `embox/conf/ardupilot_conf.h`. Example:
 
 # SPI
 
-To use SPI devices, add an SPI bus driver to `mods.conf`. For example, for sabrelight:
+To use SPI devices, add an SPI bus driver to `mods.conf`. For example, for sabrelite:
 
 ```
 include embox.driver.spi.imx6_ecspi
