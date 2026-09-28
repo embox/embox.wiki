@@ -39,6 +39,10 @@ Short command for uploading of Embox image with openocd (for stm32f1xx and st-li
 ```
 openocd -f interface/stlink.cfg -f target/stm32<xxx>.cfg -c init -c "reset halt" -c "flash write_image erase build/base/bin/embox"
 ```
+If you have error with st-link error with connecting to target, you can try this (reset st-link):
+```
+sudo openocd -s /usr/local/share/openocd/scripts/ -f "interface/stlink.cfg" -f "target/stm32f7x.cfg" -c "reset_config srst_only srst_nogate connect_assert_srst"
+```
 After successful uploading you will see something like this:
 ```
 wrote 125952 bytes from file build/base/bin/embox in 6.773030s (18.160 KiB/s)
