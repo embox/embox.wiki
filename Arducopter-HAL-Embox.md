@@ -40,6 +40,11 @@ make ext_conf EXT_PROJECT_PATH=<path_to_ArduPilot>
 make confload-ext_project/ArdupilotEmbox/embox_arm_qemu
 ```
 
+(if for a Gazebo)
+```shell
+make confload-ext_project/ArdupilotEmbox/embox_sim_arm_qemu_gazebo
+```
+
 #### Build Embox in [ArduPilot venv](#Activate-ArduPilot-venv)
 ```shell
 make -j$(nproc)
@@ -71,3 +76,25 @@ https://docs.qgroundcontrol.com/master/en/qgc-user-guide/getting_started/downloa
 ```
 ./QGroundControl-x86_64.AppImage
 ```
+
+## Run Gazebo
+
+#### Install ArduPilot Gazebo
+https://github.com/ArduPilot/ardupilot_gazebo
+
+Replace in ardupilot_gazebo/models/iris_with_gimbal/model.sdf
+```c
+<fdm_addr>127.0.0.1</fdm_addr>
+```
+for
+```c
+<fdm_addr>10.0.2.10</fdm_addr>
+```
+
+#### Run Gazebo
+```shell
+cd ardupilot_gazebo
+gz sim -v4 -r iris_runway.sdf
+```
+
+
